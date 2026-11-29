@@ -1,0 +1,472 @@
+{
+  "date": "2026-11-29",
+  "headline": "Falcons release Tua Tagovailoa",
+  "ticker": [
+    "Falcons release Tua",
+    "Wizards fire Brian Keefe",
+    "Oilers 3, Kraken 2 (OT)",
+    "Bucks 119, Thunder 111",
+    "Morejon to Jays, $115M (rep.)"
+  ],
+  "top": [
+    {
+      "league": "nfl",
+      "headline": "Falcons release Tua Tagovailoa",
+      "summary": "The Falcons and Tagovailoa agreed to part ways, and the team announced his release Saturday. The 28-year-old played three snaps for Atlanta this season and goes on waivers. GM Ian Cunningham said the team felt it was the best path forward after talks with his representatives.",
+      "source": "Pro Football Rumors",
+      "url": "https://www.profootballrumors.com/2026/11/falcons-release-qb-tua-tagovailoa"
+    },
+    {
+      "league": "nba",
+      "headline": "Wizards fire Brian Keefe after 7-13 start",
+      "summary": "Washington fired Keefe hours after a 116-91 home loss to Orlando. Assistant Adam Caporn will coach the rest of the season. The Wizards trailed by at least 30 at halftime for a second straight game, which ESPN says no team had done before.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say"
+    },
+    {
+      "league": "mlb",
+      "headline": "Blue Jays land Morejon on record reliever deal (reported)",
+      "summary": "Left-hander Adrian Morejon agreed to a five-year, $115 million deal with Toronto with no opt-outs, per ESPN's Jeff Passan and USA Today's Bob Nightengale. It is the largest guarantee ever for a reliever, topping Edwin Díaz's five-year, $102 million deal with the Mets in 2022. San Diego gets draft-pick compensation after he turned down its qualifying offer.",
+      "source": "MLB Trade Rumors",
+      "url": "https://www.mlbtraderumors.com/2026/11/blue-jays-to-sign-adrian-morejon.html"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Falcons cut Tua Tagovailoa; Loveland may dodge IR after all",
+      "stories": [
+        {
+          "headline": "Falcons release Tua Tagovailoa",
+          "summary": "The Falcons and Tagovailoa agreed to part ways, and the team announced his release Saturday. The 28-year-old played three snaps for Atlanta this season and goes on waivers. GM Ian Cunningham said the team felt it was the best path forward after talks with his representatives.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/11/falcons-release-qb-tua-tagovailoa"
+        },
+        {
+          "headline": "Bears' Colston Loveland expected to avoid IR",
+          "summary": "After a second opinion on his sprained MCL, Loveland is expected to stay off injured reserve, ESPN's Adam Schefter reported. Friday's reports had him headed to IR. The 9-2 Bears list him as week to week.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-28"
+        },
+        {
+          "headline": "49ers lose RT Colton McKivitz for the season",
+          "summary": "San Francisco lost its starting right tackle for the year, and Vederian Lowe will start in his place. Austen Pleasants came off IR to serve as the swing tackle. The 9-1 49ers host Seattle on Sunday with Mac Jones at quarterback.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/11/minor-nfl-transactions-11-28-26"
+        },
+        {
+          "headline": "Rams' injury list grows before Thursday trip to Kansas City",
+          "summary": "Sean McVay said Davante Adams (hamstring) won't have his practice window opened this week. Tight end Davis Allen (ankle) and lineman Bill Murray (torn Achilles) went on IR, and Tyler Higbee has a chest contusion. The 7-4 Rams play the Chiefs on Thursday.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-28"
+        },
+        {
+          "headline": "Broncos lift J.K. Dobbins suspension",
+          "summary": "Denver reinstated Dobbins and waived running back Cody Schrader to make room. He rejoins an 8-3 team coming off its Black Friday loss in Pittsburgh.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/11/minor-nfl-transactions-11-28-26"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Falcons released QB Tua Tagovailoa; signed S Delarrin Turner-Yell from the practice squad",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-28"
+        },
+        {
+          "text": "Broncos lifted RB J.K. Dobbins' suspension and waived RB Cody Schrader",
+          "url": "https://www.profootballrumors.com/2026/11/minor-nfl-transactions-11-28-26"
+        },
+        {
+          "text": "Rams placed TE Davis Allen (ankle) and G Bill Murray (Achilles) on IR; signed WR Brennan Presley from the practice squad and TE Jack Stoll off the 49ers' practice squad",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-28"
+        },
+        {
+          "text": "49ers activated T Austen Pleasants from IR and waived LB Tatum Bethune",
+          "url": "https://www.profootballrumors.com/2026/11/minor-nfl-transactions-11-28-26"
+        },
+        {
+          "text": "Raiders placed G Jackson Powers-Johnson and DT Tim Keenan on IR, activated DE Patrick Johnson, waived WR Cody White",
+          "url": "https://www.profootballrumors.com/2026/11/minor-nfl-transactions-11-28-26"
+        },
+        {
+          "text": "Patriots placed WR A.J. Brown (hamstring) on IR and activated G Alijah Vera-Tucker",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-28"
+        },
+        {
+          "text": "Ravens signed WR Gage Larvadain and TE Nick Vannett from the practice squad",
+          "url": "https://www.profootballrumors.com/2026/11/minor-nfl-transactions-11-28-26"
+        },
+        {
+          "text": "Bengals activated WR Andrei Iosivas (thumb) from IR and waived S Russ Yeast",
+          "url": "https://www.profootballrumors.com/2026/11/minor-nfl-transactions-11-28-26"
+        },
+        {
+          "text": "Browns activated RB Raheim Sanders (hip) from IR and waived RB Jaleel McLaughlin",
+          "url": "https://www.profootballrumors.com/2026/11/minor-nfl-transactions-11-28-26"
+        },
+        {
+          "text": "Buccaneers placed CB Benjamin Morrison on IR",
+          "url": "https://www.profootballrumors.com/2026/11/minor-nfl-transactions-11-28-26"
+        },
+        {
+          "text": "Jets activated DT T'Vondre Sweat, Colts CB Cam Taylor-Britt and Dolphins LB Ronnie Harrison from IR",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-28"
+        },
+        {
+          "text": "Steelers released WR Marquez Valdes-Scantling from the practice squad",
+          "url": "https://www.profootballrumors.com/2026/11/nfl-practice-squad-updates-11-28-26"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Wizards fire Brian Keefe; Bucks beat the Thunder but lose Myles Turner to a knee sprain",
+      "stories": [
+        {
+          "headline": "Wizards fire Brian Keefe after 7-13 start",
+          "summary": "Washington fired Keefe hours after a 116-91 home loss to Orlando. Assistant Adam Caporn will coach the rest of the season. The Wizards trailed by at least 30 at halftime for a second straight game, which ESPN says no team had done before.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say"
+        },
+        {
+          "headline": "Bucks beat Thunder; Myles Turner leaves with knee sprain",
+          "summary": "Milwaukee won 119-111 behind a career-high 30 points from Kel'el Ware and a season-high 28 from Ryan Rollins. Oklahoma City fell to 10-10. Turner sprained his right knee late in the third quarter and didn't return; the Bucks say they'll know more in the coming days.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910049"
+        },
+        {
+          "headline": "Rockets rout short-handed 76ers",
+          "summary": "Houston beat Philadelphia 131-93 for its third straight win and shot a season-high 59%. The 76ers played without LeBron James, Joel Embiid and Jaylen Brown. Alperen Sengun scored 21 and Amen Thompson added 20.",
+          "source": "AP",
+          "url": "https://abcnews.com/Sports/wireStory/rockets-rout-short-handed-76ers-131-93-alperen-138508672"
+        },
+        {
+          "headline": "NBA sets added games for 22 non-Cup teams",
+          "summary": "Each team that missed the Cup knockout round gets two more games to reach 82, on Dec. 6, 7 and 10. Among them: Lakers at Thunder on Dec. 6.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/nba-announces-schedule-updates-for-non-cup-qualifiers.html"
+        },
+        {
+          "headline": "Zach LaVine denies report he wants out of Sacramento",
+          "summary": "LaVine pushed back on a Chicago Sun-Times report that he wants to leave the 2-16 Kings. He is earning nearly $49 million on an expiring contract, which makes him a natural trade name either way.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/zach-lavine-denies-report-that-he-wants-to-leave-kings.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Magic",
+          "awayScore": 116,
+          "home": "Wizards",
+          "homeScore": 91,
+          "note": ""
+        },
+        {
+          "away": "Nets",
+          "awayScore": 118,
+          "home": "Hornets",
+          "homeScore": 116,
+          "note": "Close"
+        },
+        {
+          "away": "Pacers",
+          "awayScore": 107,
+          "home": "Bulls",
+          "homeScore": 108,
+          "note": "Close"
+        },
+        {
+          "away": "Thunder",
+          "awayScore": 111,
+          "home": "Bucks",
+          "homeScore": 119,
+          "note": ""
+        },
+        {
+          "away": "76ers",
+          "awayScore": 93,
+          "home": "Rockets",
+          "homeScore": 131,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Kel'el Ware",
+          "team": "Bucks",
+          "line": "30 PTS · 13 REB · 12-16 FG",
+          "note": "A career high in scoring in the win over Oklahoma City."
+        },
+        {
+          "name": "Coby White",
+          "team": "Hornets",
+          "line": "37 PTS",
+          "note": "Led a rally from 27 down, but Charlotte lost 118-116."
+        },
+        {
+          "name": "Matas Buzelis",
+          "team": "Bulls",
+          "line": "22 PTS",
+          "note": "Scored the go-ahead basket with 55.1 seconds left and got a hand on Aaron Nesmith's last shot."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Wizards fired coach Brian Keefe; assistant Adam Caporn named interim coach",
+          "url": "https://www.hoopsrumors.com/2026/11/wizards-fire-head-coach-brian-keefe.html"
+        },
+        {
+          "text": "Bucks C Myles Turner diagnosed with a sprained right knee",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/myles-turner-knee-will-not-return-saturday"
+        },
+        {
+          "text": "G League suspended Wizards two-way C Felix Okpara five games for punching Rob Dillingham",
+          "url": "https://www.hoopsrumors.com/2026/11/felix-okpara-suspended-five-games-for-g-league-punch.html"
+        },
+        {
+          "text": "Grizzlies signed C Lawson Lovering to a 10-day hardship contract",
+          "url": "https://www.hoopsrumors.com/2026/11/grizzlies-sign-lawson-lovering-to-10-day-hardship-deal.html"
+        },
+        {
+          "text": "Bulls' Josh Giddey (right ankle soreness) missed his first game of the season",
+          "url": "https://www.hoopsrumors.com/2026/11/bulls-notes-williams-giddey-swain-trade-market.html"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Oilers snap a five-game skid in OT at Seattle; Heiskanen has five points for Dallas",
+      "stories": [
+        {
+          "headline": "Oilers rally late to end five-game skid",
+          "summary": "Edmonton trailed Seattle 2-0 in the third period and won 3-2 in overtime. Evan Bouchard tied it with 9.2 seconds left in regulation, and Leon Draisaitl scored 10 seconds into overtime. Connor McDavid also scored for the Oilers, who had gone 0-4-1 in their previous five.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/edmonton-oilers-seattle-kraken-game-recap-november-28-2026"
+        },
+        {
+          "headline": "Heiskanen sets career high with five points",
+          "summary": "Miro Heiskanen had a goal and four assists as the Stars beat the Mammoth 7-4. Jason Robertson had two goals and two assists, and Mikko Rantanen scored twice. Dallas had lost its previous two.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/utah-mammoth-dallas-stars-game-recap-november-28-2026"
+        },
+        {
+          "headline": "Nelson hat trick extends Avalanche win streak to four",
+          "summary": "Brock Nelson had three goals and an assist in a 6-3 win over San Jose. Colorado has won four straight and five of six, a night after its late comeback in Minnesota.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/san-jose-sharks-colorado-avalanche-game-recap-november-28-2026"
+        },
+        {
+          "headline": "Injuries pile up: Hedman, Tanev, Grubauer, Stone",
+          "summary": "Victor Hedman missed Tampa Bay's game in Florida after leaving Friday's game in the first period. Toronto put Chris Tanev on injured reserve and Seattle did the same with goalie Philipp Grubauer. Mark Stone sat out for Vegas and is still being evaluated.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-28-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Canadiens",
+          "awayScore": 2,
+          "home": "Golden Knights",
+          "homeScore": 6,
+          "note": ""
+        },
+        {
+          "away": "Lightning",
+          "awayScore": 2,
+          "home": "Panthers",
+          "homeScore": 1,
+          "note": "Close"
+        },
+        {
+          "away": "Predators",
+          "awayScore": 3,
+          "home": "Red Wings",
+          "homeScore": 2,
+          "note": "Close"
+        },
+        {
+          "away": "Jets",
+          "awayScore": 1,
+          "home": "Devils",
+          "homeScore": 2,
+          "note": "Close"
+        },
+        {
+          "away": "Flames",
+          "awayScore": 0,
+          "home": "Rangers",
+          "homeScore": 1,
+          "note": "OT"
+        },
+        {
+          "away": "Maple Leafs",
+          "awayScore": 2,
+          "home": "Penguins",
+          "homeScore": 3,
+          "note": "OT"
+        },
+        {
+          "away": "Senators",
+          "awayScore": 2,
+          "home": "Hurricanes",
+          "homeScore": 3,
+          "note": "Close"
+        },
+        {
+          "away": "Capitals",
+          "awayScore": 4,
+          "home": "Blues",
+          "homeScore": 1,
+          "note": ""
+        },
+        {
+          "away": "Islanders",
+          "awayScore": 2,
+          "home": "Flyers",
+          "homeScore": 1,
+          "note": "Close"
+        },
+        {
+          "away": "Mammoth",
+          "awayScore": 4,
+          "home": "Stars",
+          "homeScore": 7,
+          "note": ""
+        },
+        {
+          "away": "Sharks",
+          "awayScore": 3,
+          "home": "Avalanche",
+          "homeScore": 6,
+          "note": ""
+        },
+        {
+          "away": "Ducks",
+          "awayScore": 4,
+          "home": "Kings",
+          "homeScore": 5,
+          "note": "Close"
+        },
+        {
+          "away": "Oilers",
+          "awayScore": 3,
+          "home": "Kraken",
+          "homeScore": 2,
+          "note": "OT"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Miro Heiskanen",
+          "team": "Stars",
+          "line": "1 G · 4 A",
+          "note": "A career-high five points in the 7-4 win over Utah."
+        },
+        {
+          "name": "Brock Nelson",
+          "team": "Avalanche",
+          "line": "3 G · 1 A",
+          "note": "Hat trick as Colorado won its fourth straight."
+        },
+        {
+          "name": "Jonathan Korpisalo",
+          "team": "Rangers",
+          "line": "30 SV · 1.000",
+          "note": "Blanked Calgary in a 1-0 overtime win."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Maple Leafs placed D Chris Tanev on IR and activated D Nick Blankenburg",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-28-2026"
+        },
+        {
+          "text": "Kraken placed G Philipp Grubauer (upper body) on IR; recalled G Nikke Kokko on emergency basis",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-28-2026"
+        },
+        {
+          "text": "Canucks placed C Elias Pettersson (upper body) on IR retroactive to Nov. 19; recalled F Chase Wouters",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-28-2026"
+        },
+        {
+          "text": "Ducks activated F Ryan Poehling from LTIR; sent F Nico Myatovic to San Diego",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-28-2026"
+        },
+        {
+          "text": "Lightning recalled F Lucas Mercuri; F Pontus Holmberg out four weeks (lower body)",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-28-2026"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Blue Jays give Adrian Morejon a record $115M for a reliever; Mets lock up Carson Benge",
+      "stories": [
+        {
+          "headline": "Blue Jays land Morejon on record reliever deal (reported)",
+          "summary": "Left-hander Adrian Morejon agreed to a five-year, $115 million deal with Toronto with no opt-outs, per ESPN's Jeff Passan and USA Today's Bob Nightengale. It is the largest guarantee ever for a reliever, topping Edwin Díaz's five-year, $102 million deal with the Mets in 2022. San Diego gets draft-pick compensation after he turned down its qualifying offer.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/11/blue-jays-to-sign-adrian-morejon.html"
+        },
+        {
+          "headline": "Mets keep spending: Benge extension, Vesia deal (reported)",
+          "summary": "The Mets agreed to an eight-year, $130 million extension with outfielder Carson Benge, with $10 million deferred and a $26 million club option for a ninth year. They also agreed with lefty reliever Alex Vesia on three years and $39 million. Benge, last season's NL Rookie of the Year runner-up, joins A.J. Ewing, extended a day earlier, in a long-term outfield core.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/11/mets-carson-benge-agree-to-extension.html"
+        },
+        {
+          "headline": "Padres seen as Suzuki frontrunners",
+          "summary": "Sportsnet reported the Padres appeared to be frontrunners for Seiya Suzuki, with ESPN calling the Yankees late entrants. The Athletic reported he has five-year offers. He is MLBTR's top remaining free agent and is known to want more than Teruaki Sato's $120 million.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/11/the-latest-on-seiya-suzukis-market.html"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Blue Jays agree with LHP Adrian Morejon, 5 yrs/$115M, no opt-outs (reported)",
+          "url": "https://www.mlbtraderumors.com/2026/11/blue-jays-to-sign-adrian-morejon.html"
+        },
+        {
+          "text": "Mets agree to extension with OF Carson Benge, 8 yrs/$130M, $26M club option for a 9th year (reported)",
+          "url": "https://www.mlbtraderumors.com/2026/11/mets-carson-benge-agree-to-extension.html"
+        },
+        {
+          "text": "Mets agree with LHP Alex Vesia, 3 yrs/$39M (reported)",
+          "url": "https://www.mlbtraderumors.com/2026/11/mets-to-sign-alex-vesia.html"
+        },
+        {
+          "text": "Mets announce extension with CF A.J. Ewing, 8 yrs/$95M through 2034",
+          "url": "https://www.mlbtraderumors.com/2026/11/mets-carson-benge-agree-to-extension.html"
+        },
+        {
+          "text": "Mets sign OF Leody Taveras, minor league deal (reported)",
+          "url": "https://www.mlbtraderumors.com/2026/11/mets-to-sign-leody-taveras-to-minor-league-deal.html"
+        },
+        {
+          "text": "Twins agree with UT Edmundo Sosa, 2 yrs/$17.5M, opt-out after 2027 (reported)",
+          "url": "https://www.mlbtraderumors.com/2026/11/twins-to-sign-edmundo-sosa.html"
+        },
+        {
+          "text": "Reds agree with RHP Frankie Montas, 1 yr/$5M plus incentives (reported)",
+          "url": "https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html"
+        },
+        {
+          "text": "Guardians make LHP Foster Griffin's 3 yr/$48M return official",
+          "url": "https://www.mlbtraderumors.com/2026/11/guardians-to-sign-foster-griffin.html"
+        },
+        {
+          "text": "Guardians DFA INF José Tena",
+          "url": "https://www.mlbtraderumors.com/2026/11/guardians-designate-jose-tena-for-assignment.html"
+        }
+      ]
+    }
+  ]
+}

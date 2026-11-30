@@ -1,0 +1,518 @@
+{
+  "date": "2026-11-30",
+  "headline": "Browns fear torn ACL for Deshaun Watson",
+  "ticker": [
+    "Watson hurt; ACL feared",
+    "Raiders 16, Browns 13",
+    "49ers 20, Seahawks 17",
+    "MLB lockout looms Tue.",
+    "Padres add Suzuki, King"
+  ],
+  "top": [
+    {
+      "league": "nfl",
+      "headline": "Browns fear torn ACL for Deshaun Watson",
+      "summary": "Watson was carted off late in Sunday night's 16-13 loss to the Raiders and admitted to University Hospitals in Cleveland. Per Cleveland.com, the Browns fear a torn ACL and possibly more damage to his left knee. He is in the last year of his contract, and Shedeur Sanders would presumably start next week against the Bengals.",
+      "source": "Pro Football Talk",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-deshaun-watson-hospitalized-browns-fear-torn-acl-and-more-damage-in-his-knee"
+    },
+    {
+      "league": "mlb",
+      "headline": "MLB lockout expected when CBA expires Tuesday night",
+      "summary": "MLB and the MLBPA are scheduled to meet Monday in Scottsdale, Ariz., their fifth session in two weeks, and people on the union side expect nothing to come of it. Rob Manfred says owners won't approve a deal without a salary cap and floor; the union refuses any cap. The agreement expires at 11:59 p.m. ET Tuesday, and MLB has already sued the union in federal court seeking a ruling that a lockout is legal.",
+      "source": "USA Today (via Reuters Connect)",
+      "url": "https://lufkindailynews.com/news_reuters/national/bleak-outlook-of-negotiations-as-clock-ticks-toward-mlb-lockout-nothing-will-happen/article_03439935-a224-5cc2-ae59-ccf3c443c32f.html"
+    },
+    {
+      "league": "nfl",
+      "headline": "Mac Jones, nine sacks carry 49ers past Seahawks",
+      "summary": "With Brock Purdy out with an ankle injury, Jones made his first start of the season and went 18 of 35 for 225 yards and two touchdowns as San Francisco came back from 17-3 to win 20-17. The 49ers had nine sacks, their most in a game since 1989. They are 10-1 with a three-game NFC West lead; Seattle falls to 6-5.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/recap?gameId=401873091"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Watson feared lost for the year; 49ers sack Seattle nine times to reach 10-1",
+      "stories": [
+        {
+          "headline": "Browns fear torn ACL for Deshaun Watson",
+          "summary": "Watson was carted off late in Sunday night's 16-13 loss to the Raiders and admitted to University Hospitals in Cleveland. Per Cleveland.com, the Browns fear a torn ACL and possibly more damage to his left knee. He is in the last year of his contract, and Shedeur Sanders would presumably start next week against the Bengals.",
+          "source": "Pro Football Talk",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-deshaun-watson-hospitalized-browns-fear-torn-acl-and-more-damage-in-his-knee"
+        },
+        {
+          "headline": "Mac Jones, nine sacks carry 49ers past Seahawks",
+          "summary": "With Brock Purdy out with an ankle injury, Jones made his first start of the season and went 18 of 35 for 225 yards and two touchdowns as San Francisco came back from 17-3 to win 20-17. The 49ers had nine sacks, their most in a game since 1989. They are 10-1 with a three-game NFC West lead; Seattle falls to 6-5.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873091"
+        },
+        {
+          "headline": "Texans beat Ravens in OT; Baltimore's playoff hopes nearly gone",
+          "summary": "Ka'imi Fairbairn hit a 57-yard field goal in overtime for a 26-23 Houston win after a Ravens field-goal try was blocked late in regulation. The Texans are still alive after an 0-4 start. ESPN Analytics gives Baltimore a 0.5% chance at the playoffs after its eighth loss.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50634590/week-12-sunday-games-takeaways-questions-2026"
+        },
+        {
+          "headline": "Gipson's punt-return TD caps Giants' comeback in Indy",
+          "summary": "Xavier Gipson returned a punt 67 yards for the go-ahead score in a 34-30 win at Indianapolis, after scoring earlier on a 49-yard run. The Giants are 7-3-1, and Next Gen Stats puts their NFC East title odds at 74%, up from 63%.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games"
+        },
+        {
+          "headline": "Jets' David Bailey sets team rookie sack record, then hurts knee",
+          "summary": "Bailey had two sacks in a 23-12 win at Miami to reach 11.5, breaking Hugh Douglas' 1995 team rookie record and tying for the NFL lead. He hurt his right knee late and is scheduled for an MRI Monday, though he says he feels 'pretty good.'",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50639481/david-bailey-hurts-knee-setting-jets-rookie-sack-record"
+        }
+      ],
+      "scoresLabel": "Week 12",
+      "scores": [
+        {
+          "away": "Packers",
+          "awayScore": 13,
+          "home": "Rams",
+          "homeScore": 26,
+          "note": ""
+        },
+        {
+          "away": "Bears",
+          "awayScore": 39,
+          "home": "Lions",
+          "homeScore": 35,
+          "note": "Close"
+        },
+        {
+          "away": "Eagles",
+          "awayScore": 39,
+          "home": "Cowboys",
+          "homeScore": 38,
+          "note": "Upset"
+        },
+        {
+          "away": "Chiefs",
+          "awayScore": 10,
+          "home": "Bills",
+          "homeScore": 13,
+          "note": "Close"
+        },
+        {
+          "away": "Broncos",
+          "awayScore": 5,
+          "home": "Steelers",
+          "homeScore": 27,
+          "note": "Upset"
+        },
+        {
+          "away": "Saints",
+          "awayScore": 9,
+          "home": "Bengals",
+          "homeScore": 19,
+          "note": ""
+        },
+        {
+          "away": "Ravens",
+          "awayScore": 23,
+          "home": "Texans",
+          "homeScore": 26,
+          "note": "OT"
+        },
+        {
+          "away": "Giants",
+          "awayScore": 34,
+          "home": "Colts",
+          "homeScore": 30,
+          "note": "Close"
+        },
+        {
+          "away": "Jets",
+          "awayScore": 23,
+          "home": "Dolphins",
+          "homeScore": 12,
+          "note": ""
+        },
+        {
+          "away": "Falcons",
+          "awayScore": 14,
+          "home": "Vikings",
+          "homeScore": 28,
+          "note": ""
+        },
+        {
+          "away": "Titans",
+          "awayScore": 20,
+          "home": "Jaguars",
+          "homeScore": 37,
+          "note": ""
+        },
+        {
+          "away": "Patriots",
+          "awayScore": 35,
+          "home": "Chargers",
+          "homeScore": 10,
+          "note": ""
+        },
+        {
+          "away": "Commanders",
+          "awayScore": 27,
+          "home": "Cardinals",
+          "homeScore": 17,
+          "note": ""
+        },
+        {
+          "away": "Seahawks",
+          "awayScore": 17,
+          "home": "49ers",
+          "homeScore": 20,
+          "note": "Upset"
+        },
+        {
+          "away": "Raiders",
+          "awayScore": 16,
+          "home": "Browns",
+          "homeScore": 13,
+          "note": "Upset"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Rhamondre Stevenson",
+          "team": "Patriots",
+          "line": "18-109-3 · 4 REC · 31 YDS · 1 TD",
+          "note": "Four touchdowns in a 35-10 rout of the Chargers, joining Randy Moss and Jonas Gray as the only Patriots to score four in a game."
+        },
+        {
+          "name": "Malachi Fields",
+          "team": "Giants",
+          "line": "4-140-1",
+          "note": "Averaged 35 yards a catch in the 34-30 shootout win at Indianapolis."
+        },
+        {
+          "name": "Jonathan Taylor",
+          "team": "Colts",
+          "line": "21-133-2",
+          "note": "His first 100-yard game since November 2025, in a loss to the Giants."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Jets activated DT T'Vondre Sweat (knee) from IR",
+          "url": "https://www.profootballrumors.com/2026/11/jets-activate-dt-tvondre-sweat-off-ir"
+        },
+        {
+          "text": "Texans made T Blake Fisher inactive for Week 12 after an alleged incident involving an online influencer; no arrest has been made",
+          "url": "https://www.profootballrumors.com/2026/11/texans-t-blake-fisher-inactive-for-week-12"
+        },
+        {
+          "text": "Commanders targeting Week 14 for WR Brandon Aiyuk's debut; a one-year deal is planned once he's game-ready",
+          "url": "https://www.profootballrumors.com/2026/11/unclear-when-wr-brandon-aiyuk-will-make-commanders-debut"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Giannis scores 36 off the bench; Wembanyama drops 40 on Boston",
+      "stories": [
+        {
+          "headline": "Giannis comes off the bench, scores 36 in Heat win at Cleveland",
+          "summary": "Antetokounmpo was pulled from the starting lineup shortly before tip-off for the first time in 11 years. He was listed with left Achilles discomfort, while he and Erik Spoelstra said he just needed more time to warm up after a short night's sleep. He finished with 36 points, 9 rebounds and 4 assists in a 124-119 win, Miami's ninth in 10 games.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/giannis-antetokounmpo-decision-come-off-042008186.html"
+        },
+        {
+          "headline": "Wembanyama scores 40, blocks 7 as Spurs rout Celtics",
+          "summary": "Victor Wembanyama had 40 points, 10 rebounds and 7 blocks on 13-of-23 shooting in a 126-105 win. The Spurs shot 52% from the field. Boston has lost six of its last seven.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/game/_/gameId/401910052/celtics-spurs"
+        },
+        {
+          "headline": "Hawks rout Knicks for sixth straight win",
+          "summary": "Atlanta never trailed in a 132-108 win at Madison Square Garden, leading by as many as 30 with eight players in double figures. AP called it the longest active win streak in the NBA, and it came without CJ McCollum (calf).",
+          "source": "ESPN (AP)",
+          "url": "https://www.espn.com/nba/recap?gameId=401910056"
+        },
+        {
+          "headline": "Blazers lose Avdija to quad contusion as Morant returns",
+          "summary": "Deni Avdija, Portland's leading scorer at 24.9 points a game, left late in the first half against New Orleans and will be reevaluated. Ja Morant returned from a 15-game absence and scored 14 of his points in the fourth quarter of the 112-109 win.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50640065/avdija-departs-blazers-game-pelicans-injury"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Nuggets",
+          "awayScore": 105,
+          "home": "Raptors",
+          "homeScore": 118,
+          "note": "Upset"
+        },
+        {
+          "away": "Heat",
+          "awayScore": 124,
+          "home": "Cavaliers",
+          "homeScore": 119,
+          "note": "Upset"
+        },
+        {
+          "away": "Celtics",
+          "awayScore": 105,
+          "home": "Spurs",
+          "homeScore": 126,
+          "note": ""
+        },
+        {
+          "away": "Lakers",
+          "awayScore": 103,
+          "home": "Grizzlies",
+          "homeScore": 95,
+          "note": ""
+        },
+        {
+          "away": "Suns",
+          "awayScore": 105,
+          "home": "Jazz",
+          "homeScore": 112,
+          "note": ""
+        },
+        {
+          "away": "Hawks",
+          "awayScore": 132,
+          "home": "Knicks",
+          "homeScore": 108,
+          "note": "Upset"
+        },
+        {
+          "away": "Pelicans",
+          "awayScore": 109,
+          "home": "Trail Blazers",
+          "homeScore": 112,
+          "note": "Close"
+        },
+        {
+          "away": "Magic",
+          "awayScore": 108,
+          "home": "Pistons",
+          "homeScore": 101,
+          "note": ""
+        },
+        {
+          "away": "Clippers",
+          "awayScore": 103,
+          "home": "Warriors",
+          "homeScore": 105,
+          "note": "Close"
+        },
+        {
+          "away": "Timberwolves",
+          "awayScore": 116,
+          "home": "Kings",
+          "homeScore": 98,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Victor Wembanyama",
+          "team": "Spurs",
+          "line": "40 PTS · 10 REB · 7 BLK · 13-23 FG",
+          "note": "Scored 40 with seven blocks in a 21-point win over Boston."
+        },
+        {
+          "name": "Scottie Barnes",
+          "team": "Raptors",
+          "line": "41 PTS · 10 REB",
+          "note": "Tied his career high as Toronto beat Denver for the first time since March 2023."
+        },
+        {
+          "name": "Giannis Antetokounmpo",
+          "team": "Heat",
+          "line": "36 PTS · 9 REB · 4 AST · 13-23 FG",
+          "note": "A Heat franchise record for points off the bench, per the NBA."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Jazz signed G Cam Thomas to a two-year contract (per ESPN's Shams Charania)",
+          "url": "https://www.rotowire.com/basketball/news.php"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Blackhawks win fifth straight, upsetting the Wild",
+      "stories": [
+        {
+          "headline": "Blackhawks win fifth straight, knock off Wild",
+          "summary": "Teuvo Teravainen had two goals and an assist, and Wyatt Kaiser broke a 2-2 tie late in the third in his return from a three-game suspension. Chicago (11-14-2) has its first five-game win streak since February 2023 and is 7-1-1 in its last nine after a 4-13-1 start. Minnesota (18-5-6) has lost four of five.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/chicago-blackhawks-having-fun-turning-season-around-with-fifth-straight-win"
+        },
+        {
+          "headline": "Bowness steps away from Blue Jackets again",
+          "summary": "Columbus says coach Rick Bowness, 71, will be away for the next few days after a setback in his recovery from a recent ailment. Assistant Don Granato runs the bench Monday at Pittsburgh. Bowness also missed three games from Nov. 12 to 17.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/rick-bowness-away-from-columbus-blue-jackets-after-setback-in-recovery"
+        },
+        {
+          "headline": "Michkov out again amid Flyers 'internal team matter'",
+          "summary": "Matvei Michkov was scratched with illness Saturday, a day after the team held him out for an 'internal team matter' that multiple reports tied to an incident with a teammate. GM Daniel Briere said it is 'going to stay within the family.' Michkov leads Philadelphia with 11 goals but has one in his past 11 games.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/matvei-michkov-philadelphia-flyers-back-in-lineup-tonight-against-islanders"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Wild",
+          "awayScore": 2,
+          "home": "Blackhawks",
+          "homeScore": 3,
+          "note": "Upset"
+        },
+        {
+          "away": "Canucks",
+          "awayScore": 3,
+          "home": "Bruins",
+          "homeScore": 4,
+          "note": "OT"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Teuvo Teravainen",
+          "team": "Blackhawks",
+          "line": "2 G · 1 A",
+          "note": "Scored twice in the first period and set up Kaiser's late winner."
+        },
+        {
+          "name": "Morgan Geekie",
+          "team": "Bruins",
+          "line": "1 G · 1 A",
+          "note": "Scored the power-play winner 2:47 into overtime."
+        },
+        {
+          "name": "Spencer Knight",
+          "team": "Blackhawks",
+          "line": "21 SV · .913",
+          "note": "Is 6-1-1 with a .921 save percentage over his last eight starts."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Blue Jackets: coach Rick Bowness away for the next few days; assistant Don Granato runs the bench",
+          "url": "https://www.nhl.com/news/rick-bowness-away-from-columbus-blue-jackets-after-setback-in-recovery"
+        },
+        {
+          "text": "Canucks placed C Elias Pettersson on IR (retroactive to Nov. 19) and recalled F Chase Wouters",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-29-2026"
+        },
+        {
+          "text": "Blackhawks placed Patrick Kane (lower body) on IR, retroactive to Nov. 25",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-29-2026"
+        },
+        {
+          "text": "Maple Leafs placed D Chris Tanev (lower body) on IR and activated D Nick Blankenburg",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-29-2026"
+        },
+        {
+          "text": "Kraken placed G Philipp Grubauer (upper body) on IR and recalled G Nikke Kokko on an emergency basis",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-29-2026"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · lockout looms Tuesday night; Padres spree",
+      "stories": [
+        {
+          "headline": "MLB lockout expected when CBA expires Tuesday night",
+          "summary": "MLB and the MLBPA are scheduled to meet Monday in Scottsdale, Ariz., their fifth session in two weeks, and people on the union side expect nothing to come of it. Rob Manfred says owners won't approve a deal without a salary cap and floor; the union refuses any cap. The agreement expires at 11:59 p.m. ET Tuesday, and MLB has already sued the union in federal court seeking a ruling that a lockout is legal.",
+          "source": "USA Today (via Reuters Connect)",
+          "url": "https://lufkindailynews.com/news_reuters/national/bleak-outlook-of-negotiations-as-clock-ticks-toward-mlb-lockout-nothing-will-happen/article_03439935-a224-5cc2-ae59-ccf3c443c32f.html"
+        },
+        {
+          "headline": "Padres go on a Sunday-night spree before the freeze",
+          "summary": "San Diego reportedly agreed with Seiya Suzuki (5 years, $110M), Michael King (4 years, $108M, opt-out after two) and Bryan Abreu (3 years, $37.5M), and added Shane Bieber and Ty France on undisclosed terms. Suzuki turned down a qualifying offer, so the Padres give up their second- and fifth-highest 2027 picks plus $1M in international pool money.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-to-sign-seiya-suzuki.html"
+        },
+        {
+          "headline": "Yankees land Luis Arraez for three years, $45M (reported)",
+          "summary": "The three-time batting champion agreed with New York, per ESPN's Jeff Passan. Arraez hit .310 in 2026 between the Giants and Phillies and joins a lineup that hit .235 as a team, 26th in MLB. He brings contact, not power.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/mlb/story/_/id/50637818/sources-free-agent-luis-arraez-yankees-reach-deal"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Padres agreed with OF Seiya Suzuki, 5 yr/$110M (reported)",
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-to-sign-seiya-suzuki.html"
+        },
+        {
+          "text": "Padres re-signed RHP Michael King, 4 yr/$108M with an opt-out after Year 2 (reported)",
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html"
+        },
+        {
+          "text": "Padres signed RP Bryan Abreu, 3 yr/$37.5M (reported)",
+          "url": "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/"
+        },
+        {
+          "text": "Padres signed RHP Shane Bieber and brought back 1B Ty France, terms undisclosed (reported)",
+          "url": "https://www.click2houston.com/sports/2026/11/30/padres-sign-suzuki-bieber-abreu-and-retain-king-france-in-free-agency-flurry-ap-source-says/"
+        },
+        {
+          "text": "Yankees agreed with IF Luis Arraez, 3 yr/$45M (reported)",
+          "url": "https://www.espn.com/mlb/story/_/id/50637818/sources-free-agent-luis-arraez-yankees-reach-deal"
+        },
+        {
+          "text": "Rangers agreed with LHP Shota Imanaga, 3 yr/$51M per ESPN (reported)",
+          "url": "https://www.espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
+        },
+        {
+          "text": "Rangers signed CF Cedric Mullins (1 yr/$3.75M) and OF/1B Luke Raley (1 yr, about $2M) (reported)",
+          "url": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-cedric-mullins.html"
+        },
+        {
+          "text": "Mets agreed with OF Carson Benge on an 8 yr/$130M extension (reported)",
+          "url": "https://www.mlbtraderumors.com/2026/11/mets-carson-benge-agree-to-extension.html"
+        },
+        {
+          "text": "Mets signed LHP Alex Vesia, 3 yr/$39M",
+          "url": "https://www.mlbtraderumors.com/2026/11/mets-to-sign-alex-vesia.html"
+        },
+        {
+          "text": "White Sox signed RHP Nick Martinez, 2 yr/$44M (reported)",
+          "url": "https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html"
+        },
+        {
+          "text": "Braves brought back RHP Tyler Mahle, 2 yr/$40M (reported), and re-signed UTIL Mauricio Dubón, 3 yr/$30M",
+          "url": "https://www.mlbtraderumors.com/2026/11/braves-re-sign-mauricio-dubon.html"
+        },
+        {
+          "text": "Twins signed INF Edmundo Sosa, 2 yr/$17.5M",
+          "url": "https://www.mlbtraderumors.com/transactions"
+        },
+        {
+          "text": "Reds signed RHP Frankie Montas, 1 yr/$5M plus incentives",
+          "url": "https://www.mlbtraderumors.com/transactions"
+        },
+        {
+          "text": "Guardians made LHP Foster Griffin's 3 yr/$48M deal official and DFA'd INF José Tena",
+          "url": "https://www.mlbtraderumors.com/transactions"
+        },
+        {
+          "text": "Blue Jays DFA'd C Shawn Ross after making the Jazz Chisholm Jr. deal official",
+          "url": "https://www.mlbtraderumors.com/2026/11/blue-jays-designate-shawn-ross-for-assignment.html"
+        }
+      ]
+    }
+  ]
+}

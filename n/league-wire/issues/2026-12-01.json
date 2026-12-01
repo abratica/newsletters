@@ -1,0 +1,1148 @@
+{
+  "date": "2026-12-01",
+  "headline": "MLB lockout expected at midnight after final talks stall",
+  "ticker": [
+    "MLB lockout due at midnight",
+    "Watson out for season",
+    "Panthers 38, Bucs 20",
+    "Bucks 132, Spurs 125",
+    "Blackhawks win 6th straight"
+  ],
+  "powerRankingsDay": true,
+  "top": [
+    {
+      "league": "mlb",
+      "headline": "MLB lockout expected at midnight after final talks stall",
+      "summary": "MLB and the players' union met for three hours Monday in Scottsdale, their 24th session this year, and swapped proposals that did not touch the core economics. Players still reject the salary cap owners want. The CBA expires at 11:59 p.m. ET Tuesday, owners are expected to lock players out immediately, and the AP reports no significant economic movement is expected before mid-February.",
+      "source": "Associated Press (via Sportsnet)",
+      "url": "https://www.sportsnet.ca/mlb/article/mlb-mlbpa-hold-cba-talks-in-arizona-on-eve-of-lockout/"
+    },
+    {
+      "league": "nfl",
+      "headline": "Browns' Deshaun Watson out for the season",
+      "summary": "Browns quarterback Deshaun Watson fractured his left tibial plateau and damaged ligaments in his left knee in Sunday night's 16-13 loss to the Raiders. The Browns confirmed Monday he will miss the rest of the season. Shedeur Sanders is in line to start Sunday against the Bengals.",
+      "source": "NBC New York",
+      "url": "https://www.nbcnewyork.com/news/sports/nfl/deshaun-watson-browns-torn-acl-injury-update-shedeur-sanders/6577359/"
+    },
+    {
+      "league": "nfl",
+      "headline": "Hubbard runs for 198 as Panthers rout Bucs",
+      "summary": "Chuba Hubbard ran for 198 yards and three touchdowns in Carolina's 38-20 win at Tampa Bay on Monday night. Bryce Young threw for 304 yards and two touchdowns, and Jalen Coker caught six passes for 162 yards and a score. The Panthers (6-5) moved three games ahead of the Buccaneers (3-8) in the NFC South.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/recap/_/gameId/401873094"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Watson's season is over; Hubbard runs for 198 as Carolina routs Tampa on Monday night",
+      "stories": [
+        {
+          "headline": "Hubbard runs for 198 as Panthers rout Bucs",
+          "summary": "Chuba Hubbard ran for 198 yards and three touchdowns in Carolina's 38-20 win at Tampa Bay on Monday night. Bryce Young threw for 304 yards and two touchdowns, and Jalen Coker caught six passes for 162 yards and a score. The Panthers (6-5) moved three games ahead of the Buccaneers (3-8) in the NFC South.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873094"
+        },
+        {
+          "headline": "Browns' Deshaun Watson out for the season",
+          "summary": "Browns quarterback Deshaun Watson fractured his left tibial plateau and damaged ligaments in his left knee in Sunday night's 16-13 loss to the Raiders. The Browns confirmed Monday he will miss the rest of the season. Shedeur Sanders is in line to start Sunday against the Bengals.",
+          "source": "NBC New York",
+          "url": "https://www.nbcnewyork.com/news/sports/nfl/deshaun-watson-browns-torn-acl-injury-update-shedeur-sanders/6577359/"
+        },
+        {
+          "headline": "MRI on Jets rookie David Bailey's knee comes back clean",
+          "summary": "An MRI on David Bailey's right knee came back fine, according to sources. Bailey was hurt late in Sunday's 23-12 win over the Dolphins, when he had two sacks to reach 11.5 on the season. He is expected to be available after the Jets' bye, against Denver on Dec. 13.",
+          "source": "ESPN",
+          "url": "https://www.espn.ph/nfl/story/_/id/50648607/mri-jets-olb-david-bailey-knee-comes-back-fine"
+        },
+        {
+          "headline": "Jaguars lose Walker Little and Jarrian Jones for the season",
+          "summary": "Jaguars coach Liam Coen said left tackle Walker Little and cornerback Jarrian Jones are out for the season with knee injuries from Sunday's game against the Titans. Little had taken over at left tackle after Anton Harrison was lost for the year. Cole Van Lanen will move from right tackle to left tackle.",
+          "source": "NBC Sports (ProFootballTalk)",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-announce-walker-little-and-jarrian-jones-suffered-season-ending-knee-injuries"
+        },
+        {
+          "headline": "Bills and 49ers reach 10 wins atop playoff picture",
+          "summary": "Buffalo and San Francisco are both 10-1 and hold the No. 1 seeds in the AFC and NFC. The Rams' win over the Packers moved them into the final NFC wild-card spot. Carolina holds the NFC's No. 4 seed as NFC South leader at 6-5.",
+          "source": "CBS Sports",
+          "url": "https://cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-bills-49ers-10-wins-rams-patriots-wild-card"
+        }
+      ],
+      "scoresLabel": "Week 12",
+      "scores": [
+        {
+          "away": "Packers",
+          "awayScore": 13,
+          "home": "Rams",
+          "homeScore": 26,
+          "note": ""
+        },
+        {
+          "away": "Bears",
+          "awayScore": 39,
+          "home": "Lions",
+          "homeScore": 35,
+          "note": "Close"
+        },
+        {
+          "away": "Eagles",
+          "awayScore": 39,
+          "home": "Cowboys",
+          "homeScore": 38,
+          "note": "Upset"
+        },
+        {
+          "away": "Chiefs",
+          "awayScore": 10,
+          "home": "Bills",
+          "homeScore": 13,
+          "note": "Close"
+        },
+        {
+          "away": "Broncos",
+          "awayScore": 5,
+          "home": "Steelers",
+          "homeScore": 27,
+          "note": "Upset"
+        },
+        {
+          "away": "Saints",
+          "awayScore": 9,
+          "home": "Bengals",
+          "homeScore": 19,
+          "note": ""
+        },
+        {
+          "away": "Ravens",
+          "awayScore": 23,
+          "home": "Texans",
+          "homeScore": 26,
+          "note": "OT"
+        },
+        {
+          "away": "Giants",
+          "awayScore": 34,
+          "home": "Colts",
+          "homeScore": 30,
+          "note": "Close"
+        },
+        {
+          "away": "Jets",
+          "awayScore": 23,
+          "home": "Dolphins",
+          "homeScore": 12,
+          "note": ""
+        },
+        {
+          "away": "Falcons",
+          "awayScore": 14,
+          "home": "Vikings",
+          "homeScore": 28,
+          "note": ""
+        },
+        {
+          "away": "Titans",
+          "awayScore": 20,
+          "home": "Jaguars",
+          "homeScore": 37,
+          "note": ""
+        },
+        {
+          "away": "Patriots",
+          "awayScore": 35,
+          "home": "Chargers",
+          "homeScore": 10,
+          "note": ""
+        },
+        {
+          "away": "Commanders",
+          "awayScore": 27,
+          "home": "Cardinals",
+          "homeScore": 17,
+          "note": ""
+        },
+        {
+          "away": "Seahawks",
+          "awayScore": 17,
+          "home": "49ers",
+          "homeScore": 20,
+          "note": "Upset"
+        },
+        {
+          "away": "Raiders",
+          "awayScore": 16,
+          "home": "Browns",
+          "homeScore": 13,
+          "note": "Upset"
+        },
+        {
+          "away": "Panthers",
+          "awayScore": 38,
+          "home": "Buccaneers",
+          "homeScore": 20,
+          "note": "Upset"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Chuba Hubbard",
+          "team": "Panthers",
+          "line": "25-198-3",
+          "note": "Ran for 198 yards and three scores against Tampa Bay, which entered Monday with the NFL's top-ranked run defense."
+        },
+        {
+          "name": "Jalen Coker",
+          "team": "Panthers",
+          "line": "6-162-1",
+          "note": "Caught a 45-yard pass to set up a touchdown and later scored on a 15-yard catch in the Monday night win."
+        },
+        {
+          "name": "Rhamondre Stevenson",
+          "team": "Patriots",
+          "line": "18-109-3 · 4 REC · 31 YDS · 1 TD",
+          "note": "Four touchdowns in a 35-10 rout of the Chargers, joining Randy Moss and Jonas Gray as the only Patriots to score four in a game."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Browns: QB Deshaun Watson ruled out for the season (fractured left tibial plateau, knee ligament damage); surgery scheduled Monday.",
+          "url": "https://www.nbcnewyork.com/news/sports/nfl/deshaun-watson-browns-torn-acl-injury-update-shedeur-sanders/6577359/"
+        },
+        {
+          "text": "Dolphins: WR Malik Washington (torn ACL) out for the season; coach Jeff Hafley said he will be placed on injured reserve.",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-nov-30"
+        },
+        {
+          "text": "Jaguars: LT Walker Little and CB Jarrian Jones out for the season with knee injuries.",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-announce-walker-little-and-jarrian-jones-suffered-season-ending-knee-injuries"
+        },
+        {
+          "text": "Practice squad moves (Nov. 30): Bills sign QB Clayton Tune; Bears sign RB Dameon Pierce; Steelers sign WR Isaiah Hodgins; 49ers sign TE Josiah Deguara; Titans release K Matthew Wright; Lions place DE Anthony Lucas on IR.",
+          "url": "https://www.profootballrumors.com/2026/11/nfl-practice-squad-updates-11-30-26"
+        }
+      ],
+      "powerRankings": {
+        "sources": [
+          "FOX Sports",
+          "Sporting News",
+          "Bleacher Report",
+          "Arizona Republic"
+        ],
+        "teams": [
+          {
+            "team": "49ers",
+            "rank": 1,
+            "prev": 2,
+            "avg": 1.5
+          },
+          {
+            "team": "Bills",
+            "rank": 2,
+            "prev": 1,
+            "avg": 1.5
+          },
+          {
+            "team": "Bears",
+            "rank": 3,
+            "prev": 4,
+            "avg": 3.0
+          },
+          {
+            "team": "Chiefs",
+            "rank": 4,
+            "prev": 3,
+            "avg": 4.25
+          },
+          {
+            "team": "Lions",
+            "rank": 5,
+            "prev": 7,
+            "avg": 5.75
+          },
+          {
+            "team": "Jaguars",
+            "rank": 6,
+            "prev": 6,
+            "avg": 6.0
+          },
+          {
+            "team": "Bengals",
+            "rank": 7,
+            "prev": 8,
+            "avg": 6.5
+          },
+          {
+            "team": "Broncos",
+            "rank": 8,
+            "prev": 5,
+            "avg": 8.25
+          },
+          {
+            "team": "Vikings",
+            "rank": 9,
+            "prev": 9,
+            "avg": 8.5
+          },
+          {
+            "team": "Giants",
+            "rank": 10,
+            "prev": 11,
+            "avg": 10.25
+          },
+          {
+            "team": "Rams",
+            "rank": 11,
+            "prev": 12,
+            "avg": 11.0
+          },
+          {
+            "team": "Seahawks",
+            "rank": 12,
+            "prev": 10,
+            "avg": 12.0
+          },
+          {
+            "team": "Steelers",
+            "rank": 13,
+            "prev": 16,
+            "avg": 13.25
+          },
+          {
+            "team": "Packers",
+            "rank": 14,
+            "prev": 13,
+            "avg": 14.0
+          },
+          {
+            "team": "Panthers",
+            "rank": 15,
+            "prev": 15,
+            "avg": 15.5
+          },
+          {
+            "team": "Patriots",
+            "rank": 16,
+            "prev": 20,
+            "avg": 16.0
+          },
+          {
+            "team": "Texans",
+            "rank": 17,
+            "prev": 17,
+            "avg": 17.5
+          },
+          {
+            "team": "Browns",
+            "rank": 18,
+            "prev": 14,
+            "avg": 17.75
+          },
+          {
+            "team": "Commanders",
+            "rank": 19,
+            "prev": 19,
+            "avg": 18.0
+          },
+          {
+            "team": "Raiders",
+            "rank": 20,
+            "prev": 22,
+            "avg": 20.0
+          },
+          {
+            "team": "Cowboys",
+            "rank": 21,
+            "prev": 18,
+            "avg": 21.25
+          },
+          {
+            "team": "Eagles",
+            "rank": 22,
+            "prev": 26,
+            "avg": 22.0
+          },
+          {
+            "team": "Buccaneers",
+            "rank": 23,
+            "prev": 21,
+            "avg": 23.0
+          },
+          {
+            "team": "Ravens",
+            "rank": 24,
+            "prev": 23,
+            "avg": 24.25
+          },
+          {
+            "team": "Jets",
+            "rank": 25,
+            "prev": 27,
+            "avg": 25.0
+          },
+          {
+            "team": "Falcons",
+            "rank": 26,
+            "prev": 25,
+            "avg": 26.0
+          },
+          {
+            "team": "Saints",
+            "rank": 27,
+            "prev": 24,
+            "avg": 26.5
+          },
+          {
+            "team": "Colts",
+            "rank": 28,
+            "prev": 29,
+            "avg": 28.25
+          },
+          {
+            "team": "Cardinals",
+            "rank": 29,
+            "prev": 28,
+            "avg": 28.75
+          },
+          {
+            "team": "Titans",
+            "rank": 30,
+            "prev": 30,
+            "avg": 29.5
+          },
+          {
+            "team": "Dolphins",
+            "rank": 31,
+            "prev": 31,
+            "avg": 31.25
+          },
+          {
+            "team": "Chargers",
+            "rank": 32,
+            "prev": 32,
+            "avg": 31.75
+          }
+        ]
+      }
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "The 3-18 Bucks beat the Spurs with Wembanyama out; Wizards lose Caporn's debut",
+      "stories": [
+        {
+          "headline": "Bucks beat Spurs with Wembanyama sidelined",
+          "summary": "Milwaukee beat San Antonio 132-125, scoring 43 points in the first quarter and making a season-high 20 3-pointers. Ryan Rollins scored 21 and Kel'el Ware added 20. Wembanyama sat out to manage a lower back injury on the second night of a back-to-back, and Dylan Harper also sat. The Bucks have the East's worst record but have won consecutive games for the first time this season.",
+          "source": "Associated Press (via KSAT)",
+          "url": "https://www.ksat.com/sports/2026/12/01/rollins-ware-pace-bucks-to-132-125-win-over-spurs-with-wembanyama-sidelined/"
+        },
+        {
+          "headline": "Wizards lose first game under interim coach Adam Caporn",
+          "summary": "Washington lost 115-103 at Charlotte on Monday in Caporn's first game. The Wizards fired Brian Keefe on Saturday night after a 7-13 start. Washington has lost three straight and 11 of its last 14. Caporn said the effort was not good enough.",
+          "source": "Associated Press (via Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nba/articles/wizards-interim-coach-adam-caporn-054325139.html"
+        },
+        {
+          "headline": "Rockets rally past Lakers for fourth straight win",
+          "summary": "Houston beat Los Angeles 110-105 after trailing 96-86 with six minutes left. Alperen Sengun had 27 points and 8 assists, and Luka Doncic scored 26 for the Lakers. The Rockets are 16-5 and 11-1 at home, and the Lakers are also 16-5.",
+          "source": "Yardbarker",
+          "url": "https://www.yardbarker.com/nba/articles/rockets_beat_lakers_110_105_as_sengun_scores_27/s1_17668_44644564"
+        },
+        {
+          "headline": "Short-handed Pistons beat short-handed Nuggets",
+          "summary": "Detroit beat Denver 112-99 as John Collins scored a season-high 33 points. Cade Cunningham missed a fourth straight game with a knee injury, and Jalen Duren was also out. Denver played without Jamal Murray, Christian Braun, Aaron Gordon and DeMar DeRozan. Nikola Jokic had 28 points and 18 rebounds in the loss.",
+          "source": "Associated Press (via ClickOnDetroit)",
+          "url": "https://www.clickondetroit.com/sports/2026/12/01/john-collins-scores-season-high-33-points-and-banged-up-pistons-beat-short-handed-nuggets-112-99/"
+        },
+        {
+          "headline": "Grizzlies' Cameron Boozer out about a month",
+          "summary": "Memphis rookie Cameron Boozer has a right ankle sprain from last Thursday's game against Golden State and will miss about a month. The No. 3 pick averages 16.6 points and leads the team with 9.2 rebounds per game. He is the early betting favorite for Rookie of the Year. The Nets also said guard Nolan Traore will miss 8-10 weeks with a hamstring strain.",
+          "source": "NBC Sports (via Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nba/articles/2026-27-nba-news-injury-172732817.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Wizards",
+          "awayScore": 103,
+          "home": "Hornets",
+          "homeScore": 115,
+          "note": ""
+        },
+        {
+          "away": "Nuggets",
+          "awayScore": 99,
+          "home": "Pistons",
+          "homeScore": 112,
+          "note": ""
+        },
+        {
+          "away": "Thunder",
+          "awayScore": 109,
+          "home": "Nets",
+          "homeScore": 101,
+          "note": ""
+        },
+        {
+          "away": "Lakers",
+          "awayScore": 105,
+          "home": "Rockets",
+          "homeScore": 110,
+          "note": "Close"
+        },
+        {
+          "away": "Celtics",
+          "awayScore": 125,
+          "home": "Mavericks",
+          "homeScore": 101,
+          "note": ""
+        },
+        {
+          "away": "Spurs",
+          "awayScore": 125,
+          "home": "Bucks",
+          "homeScore": 132,
+          "note": "Upset"
+        },
+        {
+          "away": "Pelicans",
+          "awayScore": 113,
+          "home": "Kings",
+          "homeScore": 105,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Zion Williamson",
+          "team": "Pelicans",
+          "line": "34 PTS · 12 REB · 5 AST",
+          "note": "His first 30-point game of the season led a 113-105 win at Sacramento."
+        },
+        {
+          "name": "John Collins",
+          "team": "Pistons",
+          "line": "33 PTS · FG 12-17",
+          "note": "He scored a season-high 33 and made 6 of 9 threes while playing center in a 112-99 win over Denver."
+        },
+        {
+          "name": "Nikola Jokic",
+          "team": "Nuggets",
+          "line": "28 PTS · 18 REB · 5 AST",
+          "note": "His 18 rebounds matched his season best, but a short-handed Denver lost at Detroit."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Jazz signed Cam Thomas to a two-year deal (non-guaranteed for 2027-28) and waived center Tony Bradley; the moves were reported Nov. 29 and made official Nov. 30.",
+          "url": "https://www.hoopsrumors.com/2026/11/jazz-to-sign-cam-thomas-waive-tony-bradley.html"
+        },
+        {
+          "text": "Mavericks assigned center Moussa Cisse to the G League's Texas Legends.",
+          "url": "https://www.hoopsrumors.com/2026/11/steins-latest-keefe-jenkins-lavine-cisse-bates-highsmith.html"
+        }
+      ],
+      "powerRankings": {
+        "sources": [
+          "NBC Sports (2026-11-30)",
+          "CBS Sports (2026-11-25)",
+          "ESPN (2026-11-25)"
+        ],
+        "teams": [
+          {
+            "team": "Spurs",
+            "rank": 1,
+            "prev": 1,
+            "avg": 1.0
+          },
+          {
+            "team": "Lakers",
+            "rank": 2,
+            "prev": 2,
+            "avg": 2.33
+          },
+          {
+            "team": "Timberwolves",
+            "rank": 3,
+            "prev": 4,
+            "avg": 3.67
+          },
+          {
+            "team": "76ers",
+            "rank": 4,
+            "prev": 3,
+            "avg": 4.33
+          },
+          {
+            "team": "Rockets",
+            "rank": 5,
+            "prev": 5,
+            "avg": 5.33
+          },
+          {
+            "team": "Knicks",
+            "rank": 6,
+            "prev": 9,
+            "avg": 6.67
+          },
+          {
+            "team": "Heat",
+            "rank": 7,
+            "prev": 7,
+            "avg": 6.67
+          },
+          {
+            "team": "Trail Blazers",
+            "rank": 8,
+            "prev": 11,
+            "avg": 9.33
+          },
+          {
+            "team": "Hawks",
+            "rank": 9,
+            "prev": 14,
+            "avg": 9.33
+          },
+          {
+            "team": "Grizzlies",
+            "rank": 10,
+            "prev": 12,
+            "avg": 9.67
+          },
+          {
+            "team": "Celtics",
+            "rank": 11,
+            "prev": 6,
+            "avg": 10.67
+          },
+          {
+            "team": "Nuggets",
+            "rank": 12,
+            "prev": 8,
+            "avg": 11.0
+          },
+          {
+            "team": "Pistons",
+            "rank": 13,
+            "prev": 10,
+            "avg": 11.0
+          },
+          {
+            "team": "Thunder",
+            "rank": 14,
+            "prev": 13,
+            "avg": 14.33
+          },
+          {
+            "team": "Mavericks",
+            "rank": 15,
+            "prev": 16,
+            "avg": 15.33
+          },
+          {
+            "team": "Suns",
+            "rank": 16,
+            "prev": 17,
+            "avg": 16.67
+          },
+          {
+            "team": "Cavaliers",
+            "rank": 17,
+            "prev": 15,
+            "avg": 17.33
+          },
+          {
+            "team": "Magic",
+            "rank": 18,
+            "prev": 19,
+            "avg": 18.0
+          },
+          {
+            "team": "Warriors",
+            "rank": 19,
+            "prev": 18,
+            "avg": 18.33
+          },
+          {
+            "team": "Raptors",
+            "rank": 20,
+            "prev": 20,
+            "avg": 20.0
+          },
+          {
+            "team": "Wizards",
+            "rank": 21,
+            "prev": 21,
+            "avg": 20.67
+          },
+          {
+            "team": "Pacers",
+            "rank": 22,
+            "prev": 22,
+            "avg": 23.33
+          },
+          {
+            "team": "Pelicans",
+            "rank": 23,
+            "prev": 25,
+            "avg": 23.33
+          },
+          {
+            "team": "Bulls",
+            "rank": 24,
+            "prev": 27,
+            "avg": 23.67
+          },
+          {
+            "team": "Clippers",
+            "rank": 25,
+            "prev": 23,
+            "avg": 25.0
+          },
+          {
+            "team": "Hornets",
+            "rank": 26,
+            "prev": 24,
+            "avg": 25.67
+          },
+          {
+            "team": "Jazz",
+            "rank": 27,
+            "prev": 28,
+            "avg": 27.0
+          },
+          {
+            "team": "Nets",
+            "rank": 28,
+            "prev": 26,
+            "avg": 27.67
+          },
+          {
+            "team": "Bucks",
+            "rank": 29,
+            "prev": 30,
+            "avg": 28.67
+          },
+          {
+            "team": "Kings",
+            "rank": 30,
+            "prev": 29,
+            "avg": 29.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Hurricanes blank the Rangers to stretch their point streak; Blackhawks win six straight",
+      "stories": [
+        {
+          "headline": "Hurricanes blank Rangers, push point streak to 10",
+          "summary": "Carolina beat the Rangers 5-0 at Madison Square Garden. Brandon Bussi made 30 saves for his first shutout of the season. The Hurricanes have won five straight, are 9-0-1 in their last 10 and improved to 21-3-3.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/carolina-hurricanes-new-york-rangers-game-recap-november-30-2026"
+        },
+        {
+          "headline": "Blackhawks win sixth straight, longest streak since 2019",
+          "summary": "Chicago came from behind to beat Winnipeg 3-2. Anton Frondell scored the go-ahead goal at 2:46 of the third period. It is Chicago's longest win streak since a seven-game run in 2019, and the team is 8-1-1 in its last 10.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/chicago-blackhawks-winnipeg-jets-game-recap-november-30-2026"
+        },
+        {
+          "headline": "Canadiens' skid hits five after OT loss in Utah",
+          "summary": "Vincent Trocheck scored at 3:52 of overtime and Karel Vejmelka made 31 saves as Utah won 1-0. Montreal has lost five straight (0-4-1). It is 0-3-1 since acquiring Dylan Larkin from Detroit on Nov. 22.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/montreal-canadiens-utah-mammoth-game-recap-november-30-2026"
+        },
+        {
+          "headline": "Senators rally late to beat Predators",
+          "summary": "Ottawa erased a 2-0 deficit and won 3-2 on Nikolas Matinpalo's goal with 1:23 left. Steven Stamkos scored his 638th goal, two short of Dave Andreychuk for 16th all-time. Ottawa's nine comeback wins are second in the league behind New Jersey's 10.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/ottawa-senators-nashville-predators-game-recap-november-30-2026"
+        },
+        {
+          "headline": "Penguins place Andrei Kuzmenko on waivers",
+          "summary": "Pittsburgh put forward Andrei Kuzmenko on waivers Monday. The team said the goal is to give him a fresh opportunity with another club. He is on a one-year deal worth $5 million.",
+          "source": "The Hockey News (via Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nhl/articles/former-canucks-winger-placed-waivers-200016640.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Senators",
+          "awayScore": 3,
+          "home": "Predators",
+          "homeScore": 2,
+          "note": "Close"
+        },
+        {
+          "away": "Hurricanes",
+          "awayScore": 5,
+          "home": "Rangers",
+          "homeScore": 0,
+          "note": ""
+        },
+        {
+          "away": "Blue Jackets",
+          "awayScore": 5,
+          "home": "Penguins",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Flyers",
+          "awayScore": 2,
+          "home": "Maple Leafs",
+          "homeScore": 3,
+          "note": "Close"
+        },
+        {
+          "away": "Blackhawks",
+          "awayScore": 3,
+          "home": "Jets",
+          "homeScore": 2,
+          "note": "Close"
+        },
+        {
+          "away": "Canadiens",
+          "awayScore": 0,
+          "home": "Mammoth",
+          "homeScore": 1,
+          "note": "OT"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Karel Vejmelka",
+          "team": "Mammoth",
+          "line": "31 SV · 1.000",
+          "note": "Stopped all 31 shots for his third shutout of the season in a 1-0 OT win over Montreal."
+        },
+        {
+          "name": "Brandon Bussi",
+          "team": "Hurricanes",
+          "line": "30 SV · 1.000",
+          "note": "First shutout of the season; he is 4-0-0 with two shutouts in four career games against the Rangers."
+        },
+        {
+          "name": "Taylor Hall",
+          "team": "Hurricanes",
+          "line": "0 G · 3 A",
+          "note": "His three assists included his 800th NHL point, in his 1,007th game."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Penguins placed F Andrei Kuzmenko on waivers (Nov. 30)",
+          "url": "https://sports.yahoo.com/nhl/articles/former-canucks-winger-placed-waivers-200016640.html"
+        },
+        {
+          "text": "Islanders placed F Anthony Duclair on IR (lower body, out 4-6 weeks); recalled F Pierre Engvall from AHL Hamilton",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-30-2026"
+        },
+        {
+          "text": "Capitals placed D Jakob Chychrun on IR (upper body); recalled D Justin Holl from AHL Hershey",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-november-30-2026"
+        }
+      ],
+      "powerRankings": {
+        "sources": [
+          "NHL.com Super 16 (2026-11-26)",
+          "The Hockey News (2026-11-26)",
+          "Daily Faceoff (2026-11-30)",
+          "TSN (2026-11-30)"
+        ],
+        "teams": [
+          {
+            "team": "Hurricanes",
+            "rank": 1,
+            "prev": 1,
+            "avg": 1.0
+          },
+          {
+            "team": "Wild",
+            "rank": 2,
+            "prev": 2,
+            "avg": 2.25
+          },
+          {
+            "team": "Devils",
+            "rank": 3,
+            "prev": 6,
+            "avg": 4.5
+          },
+          {
+            "team": "Avalanche",
+            "rank": 4,
+            "prev": 11,
+            "avg": 5.5
+          },
+          {
+            "team": "Stars",
+            "rank": 5,
+            "prev": 5,
+            "avg": 5.5
+          },
+          {
+            "team": "Senators",
+            "rank": 6,
+            "prev": 8,
+            "avg": 6.75
+          },
+          {
+            "team": "Oilers",
+            "rank": 7,
+            "prev": 3,
+            "avg": 7.25
+          },
+          {
+            "team": "Lightning",
+            "rank": 8,
+            "prev": 4,
+            "avg": 7.25
+          },
+          {
+            "team": "Golden Knights",
+            "rank": 9,
+            "prev": 9,
+            "avg": 7.75
+          },
+          {
+            "team": "Bruins",
+            "rank": 10,
+            "prev": 10,
+            "avg": 9.5
+          },
+          {
+            "team": "Panthers",
+            "rank": 11,
+            "prev": 12,
+            "avg": 10.75
+          },
+          {
+            "team": "Predators",
+            "rank": 12,
+            "prev": 13,
+            "avg": 12.25
+          },
+          {
+            "team": "Canadiens",
+            "rank": 13,
+            "prev": 7,
+            "avg": 14.25
+          },
+          {
+            "team": "Jets",
+            "rank": 14,
+            "prev": 18,
+            "avg": 14.33
+          },
+          {
+            "team": "Islanders",
+            "rank": 15,
+            "prev": 15,
+            "avg": 15.5
+          },
+          {
+            "team": "Mammoth",
+            "rank": 16,
+            "prev": 16,
+            "avg": 15.67
+          },
+          {
+            "team": "Blues",
+            "rank": 17,
+            "prev": 17,
+            "avg": 15.75
+          },
+          {
+            "team": "Rangers",
+            "rank": 18,
+            "prev": 14,
+            "avg": 16.25
+          },
+          {
+            "team": "Sabres",
+            "rank": 19,
+            "prev": 19,
+            "avg": 18.33
+          },
+          {
+            "team": "Kraken",
+            "rank": 20,
+            "prev": 22,
+            "avg": 20.0
+          },
+          {
+            "team": "Kings",
+            "rank": 21,
+            "prev": 28,
+            "avg": 21.33
+          },
+          {
+            "team": "Capitals",
+            "rank": 22,
+            "prev": 21,
+            "avg": 21.67
+          },
+          {
+            "team": "Flyers",
+            "rank": 23,
+            "prev": 24,
+            "avg": 23.33
+          },
+          {
+            "team": "Ducks",
+            "rank": 24,
+            "prev": 20,
+            "avg": 23.67
+          },
+          {
+            "team": "Red Wings",
+            "rank": 25,
+            "prev": 26,
+            "avg": 24.67
+          },
+          {
+            "team": "Blackhawks",
+            "rank": 26,
+            "prev": 31,
+            "avg": 27.33
+          },
+          {
+            "team": "Flames",
+            "rank": 27,
+            "prev": 25,
+            "avg": 27.67
+          },
+          {
+            "team": "Maple Leafs",
+            "rank": 28,
+            "prev": 30,
+            "avg": 27.67
+          },
+          {
+            "team": "Sharks",
+            "rank": 29,
+            "prev": 23,
+            "avg": 28.0
+          },
+          {
+            "team": "Penguins",
+            "rank": 30,
+            "prev": 27,
+            "avg": 28.33
+          },
+          {
+            "team": "Blue Jackets",
+            "rank": 31,
+            "prev": 29,
+            "avg": 30.0
+          },
+          {
+            "team": "Canucks",
+            "rank": 32,
+            "prev": 32,
+            "avg": 32.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · CBA expires tonight; lockout expected after last talks stall",
+      "stories": [
+        {
+          "headline": "MLB lockout expected at midnight after final talks stall",
+          "summary": "MLB and the players' union met for three hours Monday in Scottsdale, their 24th session this year, and swapped proposals that did not touch the core economics. Players still reject the salary cap owners want. The CBA expires at 11:59 p.m. ET Tuesday, owners are expected to lock players out immediately, and the AP reports no significant economic movement is expected before mid-February.",
+          "source": "Associated Press (via Sportsnet)",
+          "url": "https://www.sportsnet.ca/mlb/article/mlb-mlbpa-hold-cba-talks-in-arizona-on-eve-of-lockout/"
+        },
+        {
+          "headline": "Skubal leaves union leadership group days after record Mets deal",
+          "summary": "Tarik Skubal came off the MLBPA's eight-man executive subcommittee Monday, and the Rockies' David Peterson replaced him. On X, Skubal blamed a \"miscommunication\" during the subcommittee election and said he wanted to keep serving. Five days earlier he signed a nine-year, $450 million deal with the Mets, a record for a pitcher. The AP reported that under the owners' proposed cap he would have been limited to about $214 million over five seasons.",
+          "source": "Associated Press (via Sportsnet)",
+          "url": "https://www.sportsnet.ca/mlb/article/mlb-mlbpa-hold-cba-talks-in-arizona-on-eve-of-lockout/"
+        },
+        {
+          "headline": "Teams rush to finish deals before the transaction freeze",
+          "summary": "Monday brought a wave of signings, including the Rays' reported three-year, $60 million extension for Drew Rasmussen and the Dodgers' reported two-year, $34 million deal with Clay Holmes. The Phillies reportedly added Gleyber Torres and Daulton Varsho on one-year, $12 million deals. A lockout would freeze all transactions. As of Monday evening, the AP counted 41 of 183 free agents signed, for more than $1.6 billion.",
+          "source": "ESPN",
+          "url": "https://espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Rays: RHP Drew Rasmussen, 3-yr/$60M extension (reported)",
+          "url": "https://espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
+        },
+        {
+          "text": "Dodgers: RHP Clay Holmes, 2-yr/$34M (reported)",
+          "url": "https://espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
+        },
+        {
+          "text": "Phillies: Gleyber Torres, 1-yr/$12M (reported)",
+          "url": "https://espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
+        },
+        {
+          "text": "Phillies: Daulton Varsho, 1-yr/$12M (reported)",
+          "url": "https://espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
+        },
+        {
+          "text": "Rays: LHP Matthew Boyd, 1-yr/$13M (reported)",
+          "url": "https://espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
+        },
+        {
+          "text": "Twins: RHP Taj Bradley, 5-yr/$72M extension (reported, pending physical)",
+          "url": "https://sports.yahoo.com/mlb/articles/twins-pitcher-taj-bradley-agree-233524608.html"
+        },
+        {
+          "text": "Twins: LHP Steven Okert, 1-yr/$7M plus 2028 club option (reported)",
+          "url": "https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html"
+        },
+        {
+          "text": "Mariners acquire INF Jose Caballero from Yankees for RHP Michael Rucker and prospect Nathan Taylor (reported)",
+          "url": "https://www.spokesman.com/stories/2026/nov/30/mariners-bring-back-versatile-infielder-jose-cabal/"
+        },
+        {
+          "text": "Marlins: Javier Sanoja, 7-yr/$65M extension (reported)",
+          "url": "https://www.cbssports.com/mlb/news/mlb-live-updates-rumors-free-agency-trades-news-cba-negotiations-lockout/live/"
+        },
+        {
+          "text": "Giants: RHP Kenley Jansen, 1-yr/$9M (reported)",
+          "url": "https://www.mlbdatawarehouse.com/news-feed-november-30-2026/"
+        },
+        {
+          "text": "Yankees: RHP Paul Blackburn, 2-yr/$12M (reported)",
+          "url": "https://espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
+        },
+        {
+          "text": "Royals: OF Myles Straw, terms undisclosed (reported)",
+          "url": "https://www.mlbtraderumors.com/2026/11/royals-to-sign-myles-straw.html"
+        },
+        {
+          "text": "Nationals: LHP Taylor Hearn, major league deal",
+          "url": "https://sports.yahoo.com/mlb/articles/washington-nationals-sign-lhp-taylor-222500008.html"
+        },
+        {
+          "text": "Pirates: LHP JP Sears, 1-yr/$1.75M (reported)",
+          "url": "https://espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
+        },
+        {
+          "text": "Athletics: Isiah Kiner-Falefa, terms undisclosed (reported)",
+          "url": "https://espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
+        },
+        {
+          "text": "Marlins: Ildemaro Vargas, 1-yr/$3M (reported)",
+          "url": "https://espn.com/mlb/story/_/id/50328768/free-agency-tracker-offseason-trades-moves-2026-2027"
+        }
+      ]
+    }
+  ]
+}

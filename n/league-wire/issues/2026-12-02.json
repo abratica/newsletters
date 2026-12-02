@@ -1,0 +1,453 @@
+{
+  "date": "2026-12-02",
+  "headline": "MLB locks out players as CBA expires",
+  "ticker": [
+    "MLB lockout begins",
+    "Padres land Jarren Duran",
+    "Cowboys waive Von Miller",
+    "Bulls 123, Knicks 117",
+    "Devils win 5th straight"
+  ],
+  "top": [
+    {
+      "league": "mlb",
+      "headline": "MLB locks out players as CBA expires",
+      "summary": "Owners locked out the players at 12:01 a.m. ET Wednesday, minutes after the collective bargaining agreement expired. It is baseball's 10th work stoppage and its first since 2021-22. Rob Manfred said the lockout is meant to move the sides toward each other; the union said owners are holding the game hostage in pursuit of a salary cap.",
+      "source": "AP (via WUSF)",
+      "url": "https://www.wusf.org/2026-12-02/mlb-locks-out-its-players-in-salary-cap-fight-that-risks-2027-season"
+    },
+    {
+      "league": "nfl",
+      "headline": "Saints shut down Tyler Shough; Spencer Rattler to start",
+      "summary": "Shough separated his throwing shoulder on a scramble against the Bengals, and the injury could end his season. Spencer Rattler starts in Week 13, his first start since Week 8 of last season. New Orleans is 3-8, and coach Kellen Moore's job security is in question.",
+      "source": "Pro Football Rumors",
+      "url": "https://profootballrumors.com/2026/12/shoulder-injury-to-shut-down-saints-tyler-shough"
+    },
+    {
+      "league": "nba",
+      "headline": "Haliburton returns as Siakam's 38 sinks Cavs",
+      "summary": "Tyrese Haliburton played for the first time since straining a hamstring on Oct. 26, scoring 12 points with 6 assists in the first half before sitting the second. Pascal Siakam scored a season-high 38 in Indiana's 124-107 win at Cleveland. The Pacers went 4-12 without Haliburton, and Rick Carlisle said they will phase in his minutes.",
+      "source": "ESPN (AP)",
+      "url": "https://www.espn.com/nba/recap?gameId=401910068"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Saints lose Tyler Shough, maybe for the season; Cowboys waive Von Miller",
+      "stories": [
+        {
+          "headline": "Saints shut down Tyler Shough; Spencer Rattler to start",
+          "summary": "Shough separated his throwing shoulder on a scramble against the Bengals, and the injury could end his season. Spencer Rattler starts in Week 13, his first start since Week 8 of last season. New Orleans is 3-8, and coach Kellen Moore's job security is in question.",
+          "source": "Pro Football Rumors",
+          "url": "https://profootballrumors.com/2026/12/shoulder-injury-to-shut-down-saints-tyler-shough"
+        },
+        {
+          "headline": "Cowboys waive Von Miller",
+          "summary": "Dallas cut the 37-year-old pass rusher, who signed a one-year, $5.5 million deal in August. He had one sack in 12 games and played a career-low 26% of defensive snaps. A claiming team would owe him $459K.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/12/cowboys-waive-olb-von-miller"
+        },
+        {
+          "headline": "Daniel Jones lands on Falcons' practice squad",
+          "summary": "Atlanta signed Jones to its practice squad after the Colts waived him. He had thrown a league-worst 13 interceptions in 11 games. Kevin Stefanski says Michael Penix Jr. will finish the season as the starter.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/12/falcons-qb-daniel-jones-agree-to-deal"
+        },
+        {
+          "headline": "Lions bring in Bobby Wagner for a visit",
+          "summary": "Detroit hosted the 14-year veteran linebacker, unsigned since his Commanders contract expired. The Lions are thin at linebacker: Jack Campbell has a serious neck injury, rookie Jimmy Rolder has missed most of the season, and Malcolm Rodriguez hurt his ankle on Thanksgiving.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/12/lions-hosting-bobby-wagner-on-visit"
+        },
+        {
+          "headline": "Steelers' Derrick Harmon back on IR",
+          "summary": "The second-year defensive tackle returns to injured reserve with a recurring foot injury and will miss at least four games, including Sunday night against the Texans. The 7-4 Steelers hold the AFC's No. 6 seed.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/12/steelers-dt-derrick-harmon-heading-back-to-ir"
+        }
+      ],
+      "standouts": [],
+      "moves": [
+        {
+          "text": "Cowboys waive OLB Von Miller, activate CB Devin Moore from IR, waive DB Juanyeh Thomas, sign G Elijah Klein off the Lions' practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/cowboys-waive-olb-von-miller"
+        },
+        {
+          "text": "Falcons sign QB Daniel Jones to the practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/falcons-qb-daniel-jones-agree-to-deal"
+        },
+        {
+          "text": "WR Jauan Jennings clears waivers after his Vikings release; Vikings claim WR Cody White from the Raiders",
+          "url": "https://www.profootballrumors.com/2026/12/vikings-waive-wr-jauan-jennings"
+        },
+        {
+          "text": "Seahawks place backup QB Drew Lock on IR (elbow)",
+          "url": "https://www.profootballrumors.com/2026/12/seahawks-to-place-drew-lock-on-ir"
+        },
+        {
+          "text": "Steelers place DT Derrick Harmon back on IR (foot)",
+          "url": "https://www.profootballrumors.com/2026/12/steelers-dt-derrick-harmon-heading-back-to-ir"
+        },
+        {
+          "text": "Raiders OL Jackson Powers-Johnson out for the season (torn Achilles)",
+          "url": "https://www.profootballrumors.com/2026/12/raiders-ol-jackson-powers-johnson-suffers-achilles-tear"
+        },
+        {
+          "text": "Giants to waive S Jason Pinnock",
+          "url": "https://www.profootballrumors.com/2026/12/giants-to-waive-s-jason-pinnock"
+        },
+        {
+          "text": "Bears waive CB Isaac Yiadom; Texans waive CB Ja'Marcus Ingram",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Haliburton returns as Siakam's 38 sinks Cleveland; Bulls rally from 17 down to beat the Knicks",
+      "stories": [
+        {
+          "headline": "Haliburton returns as Siakam's 38 sinks Cavs",
+          "summary": "Tyrese Haliburton played for the first time since straining a hamstring on Oct. 26, scoring 12 points with 6 assists in the first half before sitting the second. Pascal Siakam scored a season-high 38 in Indiana's 124-107 win at Cleveland. The Pacers went 4-12 without Haliburton, and Rick Carlisle said they will phase in his minutes.",
+          "source": "ESPN (AP)",
+          "url": "https://www.espn.com/nba/recap?gameId=401910068"
+        },
+        {
+          "headline": "Bulls erase 17-point deficit, beat Knicks for 4th straight",
+          "summary": "Matas Buzelis and Jalen Smith scored 26 apiece as Chicago won 123-117 after trailing by 17 in the third quarter. The Bulls' bench outscored New York's 57-21. Chicago (8-12) has won seven of 10 since a 1-9 start; the Knicks have lost three straight.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50661102/bulls-continue-turnaround-double-digit-comeback-win-vs-knicks"
+        },
+        {
+          "headline": "Giannis, Klay lift Heat, end Hawks' six-game streak",
+          "summary": "Giannis Antetokounmpo had 27 points, 9 rebounds and 5 assists, including the go-ahead layup with 54 seconds left, in Miami's 105-100 win. Klay Thompson added 27 on 7-of-16 from three and sits one 3-pointer behind Ray Allen for third all-time. Antetokounmpo and Victor Wembanyama were named Players of the Month.",
+          "source": "AP (via Sports Capitol DC)",
+          "url": "https://www.sportscapitoldc.com/2026/12/01/heat-keep-rolling-at-home-snap-hawks-6-game-win-streak/"
+        },
+        {
+          "headline": "76ers, Rockets, Spurs share NBA's best record",
+          "summary": "Philadelphia closed on a 15-2 run to beat Memphis 103-97 behind Tyrese Maxey's 29. Houston held off Toronto 119-114 for its fifth straight win despite 39 from Scottie Barnes. Both are now tied with San Antonio for the league's best record.",
+          "source": "Field Level Media",
+          "url": "https://fieldlevelmedia.com/nba/nba-roundup-clippers-take-down-suns-to-end-7-game-skid/"
+        },
+        {
+          "headline": "Kings' Doug Christie in the 'danger zone'",
+          "summary": "The Athletic's Sam Amick reports Sacramento's coach has \"officially entered the danger zone\" with the Kings at 2-18. Associate head coach Mike Woodson would likely be the interim if the team makes a change.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/kings-doug-christie-in-danger-zone.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Pacers",
+          "awayScore": 124,
+          "home": "Cavaliers",
+          "homeScore": 107,
+          "note": ""
+        },
+        {
+          "away": "Grizzlies",
+          "awayScore": 97,
+          "home": "76ers",
+          "homeScore": 103,
+          "note": ""
+        },
+        {
+          "away": "Hawks",
+          "awayScore": 100,
+          "home": "Heat",
+          "homeScore": 105,
+          "note": "Close"
+        },
+        {
+          "away": "Knicks",
+          "awayScore": 117,
+          "home": "Bulls",
+          "homeScore": 123,
+          "note": "Upset"
+        },
+        {
+          "away": "Raptors",
+          "awayScore": 114,
+          "home": "Rockets",
+          "homeScore": 119,
+          "note": "Close"
+        },
+        {
+          "away": "Clippers",
+          "awayScore": 104,
+          "home": "Suns",
+          "homeScore": 94,
+          "note": ""
+        },
+        {
+          "away": "Jazz",
+          "awayScore": 114,
+          "home": "Warriors",
+          "homeScore": 110,
+          "note": "Close"
+        },
+        {
+          "away": "Timberwolves",
+          "awayScore": 113,
+          "home": "Trail Blazers",
+          "homeScore": 104,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Pascal Siakam",
+          "team": "Pacers",
+          "line": "38 PTS",
+          "note": "A season high, as he and T.J. McConnell drove a 19-6 fourth-quarter run in Cleveland."
+        },
+        {
+          "name": "Scottie Barnes",
+          "team": "Raptors",
+          "line": "39 PTS · 9 AST",
+          "note": "Scored 12 in the fourth quarter, but Toronto lost 119-114 in Houston."
+        },
+        {
+          "name": "Giannis Antetokounmpo",
+          "team": "Heat",
+          "line": "27 PTS · 9 REB · 5 AST",
+          "note": "His go-ahead layup with 54 seconds left gave Miami its seventh straight home win."
+        }
+      ],
+      "moves": []
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Avalanche and Devils win five straight; Kaprizov's OT winner gets him to 50 points in 30 games",
+      "stories": [
+        {
+          "headline": "Kaprizov's OT winner gets him to 50 points faster than any Wild player",
+          "summary": "Kirill Kaprizov scored 47 seconds into overtime as Minnesota won 5-4 at Anaheim, ending a three-game skid. He has 50 points in 30 games, the fastest any Wild player has reached 50. Ducks rookie defenseman Stian Solberg had 3 goals and 2 assists, including the tying goal with three seconds left.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/minnesota-wild-anaheim-ducks-game-recap-december-1-2026"
+        },
+        {
+          "headline": "Avalanche win fifth straight on Bergeron's night in Boston",
+          "summary": "Cale Makar scored twice and Gabriel Landeskog had a goal and two assists in Colorado's 6-3 win, on the night Boston retired Patrice Bergeron's No. 37. Colorado (17-7-3) has points in 10 of its last 11 games.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/colorado-avalanche-boston-bruins-game-recap-december-1-2026"
+        },
+        {
+          "headline": "Devils win fifth straight but lose Bratt to injury",
+          "summary": "Nico Hischier and Connor Brown each had a goal and an assist as New Jersey beat San Jose 5-2, going 3-for-5 on the power play. The Devils are 20-8-0. Jesper Bratt left with an injury and did not return.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/san-jose-sharks-new-jersey-devils-game-recap-december-1-2026"
+        },
+        {
+          "headline": "McDavid extends point streak as Oilers rally past Sabres",
+          "summary": "Edmonton came back from 2-0 down to beat Buffalo 3-2 in a shootout. Connor McDavid had a goal and an assist and scored in the shootout, stretching his point streak to six games. Leon Draisaitl scored his NHL-leading 26th goal.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/buffalo-sabres-edmonton-oilers-game-recap-december-1-2026"
+        },
+        {
+          "headline": "Hutson scores again as Capitals blank Canucks",
+          "summary": "Cole Hutson scored for the fourth straight game and Logan Thompson made 23 saves for his first shutout of the season in a 3-0 win. Hutson leads NHL rookie defensemen with 9 goals and 20 points. Vancouver (6-22-2) has lost five straight.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/vancouver-canucks-washington-capitals-game-recap-december-1-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Sabres",
+          "awayScore": 2,
+          "home": "Oilers",
+          "homeScore": 3,
+          "note": "SO"
+        },
+        {
+          "away": "Golden Knights",
+          "awayScore": 3,
+          "home": "Kings",
+          "homeScore": 4,
+          "note": "SO"
+        },
+        {
+          "away": "Wild",
+          "awayScore": 5,
+          "home": "Ducks",
+          "homeScore": 4,
+          "note": "OT"
+        },
+        {
+          "away": "Flames",
+          "awayScore": 3,
+          "home": "Red Wings",
+          "homeScore": 1,
+          "note": ""
+        },
+        {
+          "away": "Canucks",
+          "awayScore": 0,
+          "home": "Capitals",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Panthers",
+          "awayScore": 6,
+          "home": "Islanders",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Sharks",
+          "awayScore": 2,
+          "home": "Devils",
+          "homeScore": 5,
+          "note": ""
+        },
+        {
+          "away": "Avalanche",
+          "awayScore": 6,
+          "home": "Bruins",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Stars",
+          "awayScore": 4,
+          "home": "Kraken",
+          "homeScore": 2,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Stian Solberg",
+          "team": "Ducks",
+          "line": "3 G · 2 A",
+          "note": "Matched the Ducks' record for points in a game by a rookie defenseman, including the tying goal with three seconds left in a 5-4 OT loss."
+        },
+        {
+          "name": "Wyatt Johnston",
+          "team": "Stars",
+          "line": "3 G · 0 A",
+          "note": "The fifth hat trick of his career, the last into an empty net, in a 4-2 win at Seattle."
+        },
+        {
+          "name": "Logan Thompson",
+          "team": "Capitals",
+          "line": "23 SV · 1.000",
+          "note": "Made 13 of his saves in the third period for his first shutout of the season."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Andrei Kuzmenko cleared waivers after the Penguins placed him there",
+          "url": "https://sports.yahoo.com/nhl/articles/major-waiver-controversy-brewing-pittsburgh-204909094.html"
+        },
+        {
+          "text": "Senators placed G Jonas Johansson on waivers for mutual contract termination",
+          "url": "https://www.montrealhockeyfanatics.com/nhl/news/goalie-placed-on-waivers-for-contract-termination-as-canadiens-make-their-decision-on-andrei-kuzmenko"
+        },
+        {
+          "text": "Canucks placed F Filip Chytil (upper body) on IR; Mammoth placed D Mikhail Sergachev (lower body) on IR",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-1-2026"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Owners lock out players as CBA expires over salary-cap standoff",
+      "stories": [
+        {
+          "headline": "MLB locks out players as CBA expires",
+          "summary": "Owners locked out the players at 12:01 a.m. ET Wednesday, minutes after the collective bargaining agreement expired. It is baseball's 10th work stoppage and its first since 2021-22. Rob Manfred said the lockout is meant to move the sides toward each other; the union said owners are holding the game hostage in pursuit of a salary cap.",
+          "source": "AP (via WUSF)",
+          "url": "https://www.wusf.org/2026-12-02/mlb-locks-out-its-players-in-salary-cap-fight-that-risks-2027-season"
+        },
+        {
+          "headline": "Salary cap is the central divide",
+          "summary": "MLB's proposal would add a cap in 2028 with a projected ceiling of $258.2M and a floor of $180.2M. The union wants a $300M luxury-tax threshold and a $1.5M minimum salary, and interim MLBPA executive director Bruce Meyer called the cap \"the nuclear bomb.\" No further meetings were scheduled as of Tuesday night.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap"
+        },
+        {
+          "headline": "What the lockout freezes",
+          "summary": "Major league trades, free-agent signings, waivers, arbitration and the major league phase of the Rule 5 draft are frozen, and teams cannot contact 40-man roster players. Minor league deals are unaffected. The Winter Meetings in San Diego were reportedly canceled.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/major-league-baseball-to-implement-lockout-when-cba-expires.html"
+        },
+        {
+          "headline": "Padres land Jarren Duran, extend Mason Miller before freeze",
+          "summary": "San Diego acquired outfielder Jarren Duran from Boston for prospects Alex Conover, Ryan Lynch and Kannon Kemp, and gave closer Mason Miller a six-year, $83M extension. The Padres also signed Shane Bieber and Ty France, capping what MLBTR says was nearly $400M in spending over three days.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/padres-to-acquire-jarren-duran.html"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Padres acquire OF Jarren Duran from Red Sox for Alex Conover, Ryan Lynch, Kannon Kemp",
+          "url": "https://www.mlbtraderumors.com/2026/12/padres-to-acquire-jarren-duran.html"
+        },
+        {
+          "text": "Padres: Mason Miller, 6-yr/$83M extension (opt-out after 4 seasons)",
+          "url": "https://www.mlbtraderumors.com/"
+        },
+        {
+          "text": "Padres: Ty France, 6-yr/$45M (reported)",
+          "url": "https://www.mlbtraderumors.com/"
+        },
+        {
+          "text": "Padres: Shane Bieber, 1-yr/$6M (reported)",
+          "url": "https://www.mlbtraderumors.com/"
+        },
+        {
+          "text": "Tigers: Kevin Gausman, 1-yr/$25M",
+          "url": "https://www.mlbtraderumors.com/"
+        },
+        {
+          "text": "Brewers: Michael Soroka, 1-yr/$16.5M (reported)",
+          "url": "https://www.mlbtraderumors.com/2026/12/brewers-to-sign-michael-soroka.html"
+        },
+        {
+          "text": "Nationals: Nick Pivetta, 1-yr/$10M (reported)",
+          "url": "https://www.espn.com/mlb/story/_/id/50659382/free-agent-nick-pivetta-signs-nationals"
+        },
+        {
+          "text": "Phillies: Ramón Laureano, 1-yr/$10M (pending physical)",
+          "url": "https://www.mlbtraderumors.com/"
+        },
+        {
+          "text": "Reds: Tyler Stephenson, 3-yr/$30M re-sign (reported)",
+          "url": "https://www.cbssports.com/fantasy/baseball/news/fantasy-baseball-offseason-tracker-padres-snag-jarren-duran-in-a-trade-nick-pivetta-goes-to-the-nationals/"
+        },
+        {
+          "text": "Cardinals: Pete Fairbanks, 1-yr/$4M, up to $10M (reported)",
+          "url": "https://sports.yahoo.com/mlb/articles/cardinals-land-109-save-closer-020545245.html"
+        },
+        {
+          "text": "Marlins: Randal Grichuk, 1-yr/$5M",
+          "url": "https://www.mlbtraderumors.com/"
+        },
+        {
+          "text": "Blue Jays acquire RHP Carson Seymour from Giants for LHP Brendan Cellucci",
+          "url": "https://ca.news.yahoo.com/blue-jays-last-minute-trade-023157179.html"
+        },
+        {
+          "text": "Pirates: C Connor Wong, 1-yr/$1.225M",
+          "url": "https://www.mlbtraderumors.com/"
+        },
+        {
+          "text": "Tigers: Davis Schneider, minor league deal (reported)",
+          "url": "https://sports.yahoo.com/mlb/articles/toronto-blue-jays-world-series-041613320.html"
+        }
+      ]
+    }
+  ]
+}

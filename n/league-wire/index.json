@@ -1,6 +1,17 @@
 {
   "issues": [
     {
+      "date": "2026-12-02",
+      "headline": "MLB locks out players as CBA expires",
+      "ticker": [
+        "MLB lockout begins",
+        "Padres land Jarren Duran",
+        "Cowboys waive Von Miller",
+        "Bulls 123, Knicks 117",
+        "Devils win 5th straight"
+      ]
+    },
+    {
       "date": "2026-12-01",
       "headline": "MLB lockout expected at midnight after final talks stall",
       "ticker": [

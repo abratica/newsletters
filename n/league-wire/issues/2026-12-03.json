@@ -1,0 +1,369 @@
+{
+  "date": "2026-12-03",
+  "headline": "Suns send Jalen Green to Pelicans for Dejounte Murray",
+  "ticker": [
+    "Suns deal Green for Murray",
+    "Von Miller lands with Giants",
+    "Edvinsson gets offer sheet",
+    "Nets 119, Thunder 111",
+    "Rule 5 draft on hold"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "Suns send Jalen Green to Pelicans for Dejounte Murray",
+      "summary": "Phoenix is trading Green to New Orleans for Murray, a second-round pick, a second-round swap and $3 million in cash, per ESPN's sources. Green, 24, is averaging career lows in points and efficiency, and the Suns' Booker-Green-Brooks-Bridges-Ighodaro lineup was the league's worst five-man unit at minus-68. Murray, 30, asked out of New Orleans on Nov. 13, so the Pelicans get younger and move a player who wanted to leave.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray"
+    },
+    {
+      "league": "nfl",
+      "headline": "Giants claim Von Miller off waivers from Dallas",
+      "summary": "The 7-3-1 Giants claimed Miller on Wednesday, a day after the division-rival Cowboys waived him, and cut QB Jake Haener to make room. Miller, 37, has one sack this season, but his 139.5 career sacks lead all active players. New York is thin on the edge with Brian Burns and Chauncey Golston out, and it visits Dallas in Week 17.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers"
+    },
+    {
+      "league": "nhl",
+      "headline": "Kraken hand Red Wings' Edvinsson a $19M offer sheet",
+      "summary": "Seattle signed restricted free agent defenseman Simon Edvinsson to a two-year, $19 million offer sheet hours before the deadline that would have kept him out this season. Detroit has a week to match or take Seattle's first-, second- and third-round picks. Edvinsson asked for a trade and Todd McLellan has said his time in Detroit is over, so matching would be awkward for the 10-13-3 Red Wings.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/simon-edvinsson-signs-two-year-offer-sheet-with-seattle-kraken"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Von Miller stays in the NFC East with the Giants; Broncos cut J.K. Dobbins; Chiefs-Rams open Week 13 tonight",
+      "stories": [
+        {
+          "headline": "Giants claim Von Miller off waivers from Dallas",
+          "summary": "The 7-3-1 Giants claimed Miller on Wednesday, a day after the division-rival Cowboys waived him, and cut QB Jake Haener to make room. Miller, 37, has one sack this season, but his 139.5 career sacks lead all active players. New York is thin on the edge with Brian Burns and Chauncey Golston out, and it visits Dallas in Week 17.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers"
+        },
+        {
+          "headline": "Broncos cut J.K. Dobbins a week after suspending him",
+          "summary": "Denver waived Dobbins on Wednesday with a noninjury settlement, a week after suspending him for conduct detrimental to the team. He had 324 rushing yards and was owed $1.33 million in guarantees. Sean Payton kept the details private, and rookie Jonah Coleman has taken over the backfield.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50666481/broncos-rb-jk-dobbins-process-parting-ways"
+        },
+        {
+          "headline": "Giants eye Dobbins as their RB room thins",
+          "summary": "The New York Post reports the Giants have a \"measure of interest\" in Dobbins, who is on waivers until Thursday afternoon. John Harbaugh coached him in Baltimore. Cam Skattebo (calf) missed Wednesday's practice, and Tyrone Tracy Jr. was designated to return from IR.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/12/giants-interested-in-j-k-dobbins-tyrone-tracy-designated-for-return"
+        },
+        {
+          "headline": "Lions sign Bobby Wagner to practice squad",
+          "summary": "A day after his visit, Detroit signed the 36-year-old six-time first-team All-Pro to its practice squad. The Lions have Jack Campbell (neck) and Jimmy Rolder (hamstring) on IR, and Malcolm Rodriguez's ankle makes him uncertain for Atlanta.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50663787/sources-6-all-pro-lb-bobby-wagner-signing-lions"
+        },
+        {
+          "headline": "TNF: Walker back for Chiefs at Rams; Tucker kicks",
+          "summary": "Kenneth Walker III returns tonight after missing three games with a groin strain. The 8-3 Chiefs are without G Trey Smith and RT Jaylon Moore and have benched Harrison Butker, whose nine misses are tied for the league lead, for Justin Tucker. The 7-4 Rams have ruled out only OL Coleman Shelton.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams"
+        }
+      ],
+      "standouts": [],
+      "moves": [
+        {
+          "text": "Giants claim OLB Von Miller off waivers from Cowboys; waive QB Jake Haener",
+          "url": "https://www.espn.com/nfl/story/_/id/50667780/giants-claim-pass-rusher-von-miller-waivers"
+        },
+        {
+          "text": "Broncos waive RB J.K. Dobbins (noninjury settlement)",
+          "url": "https://www.espn.com/nfl/story/_/id/50666481/broncos-rb-jk-dobbins-process-parting-ways"
+        },
+        {
+          "text": "Lions sign LB Bobby Wagner to practice squad",
+          "url": "https://www.espn.com/nfl/story/_/id/50663787/sources-6-all-pro-lb-bobby-wagner-signing-lions"
+        },
+        {
+          "text": "Panthers activate RB Jonathon Brooks; place WR Xavier Legette on IR",
+          "url": "https://www.foxsports.com/articles/nfl/panthers-activate-rb-jonathon-brooks-send-wr-xavier-legette-to-ir-again"
+        },
+        {
+          "text": "Steelers S DeShon Elliott headed to IR, likely out for the season",
+          "url": "https://sports.yahoo.com/nfl/articles/steelers-deshon-elliott-headed-ir-175415368.html"
+        },
+        {
+          "text": "Giants designate RB Tyrone Tracy Jr. to return from IR",
+          "url": "https://www.profootballrumors.com/2026/12/giants-interested-in-j-k-dobbins-tyrone-tracy-designated-for-return"
+        },
+        {
+          "text": "Practice squads: Cowboys sign WR Marquez Valdes-Scantling; Eagles sign RB A.J. Dillon; Seahawks release QB Adrian Martinez",
+          "url": "https://www.profootballrumors.com/2026/12/nfl-practice-squad-update-12-2-26"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Suns trade Jalen Green to New Orleans for Dejounte Murray; Wolves erase 24 down to beat the Clippers at the buzzer",
+      "stories": [
+        {
+          "headline": "Suns send Jalen Green to Pelicans for Dejounte Murray",
+          "summary": "Phoenix is trading Green to New Orleans for Murray, a second-round pick, a second-round swap and $3 million in cash, per ESPN's sources. Green, 24, is averaging career lows in points and efficiency, and the Suns' Booker-Green-Brooks-Bridges-Ighodaro lineup was the league's worst five-man unit at minus-68. Murray, 30, asked out of New Orleans on Nov. 13, so the Pelicans get younger and move a player who wanted to leave.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50670615/sources-suns-trading-jalen-green-pels-dejounte-murray"
+        },
+        {
+          "headline": "Timberwolves erase 24-point deficit, win at buzzer",
+          "summary": "Bones Hyland scored 32, including 11 in the final 2:11, and won it with a shot from behind the backboard: Minnesota 124, Clippers 122. The Wolves played without Anthony Edwards and Rudy Gobert, among others, and came back from 24 down, one point shy of the franchise record. At 17-6 they are a win from their best start ever; the Clippers are 5-16.",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/nba/timberwolves/onsi/four-things-timberwolves-box-score-clippers-01m8x3ej9k8z"
+        },
+        {
+          "headline": "Nets win in OKC behind Porter's 35",
+          "summary": "Michael Porter Jr. scored a season-high 35, 16 in the fourth, and Brooklyn out-shot Oklahoma City 18-10 from three in a 119-111 win. Shai Gilgeous-Alexander scored 33, his 10th straight 30-point game, on 25 shots. The defending champs are hovering around .500, and Ajay Mitchell left late holding his lower back and hip.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/thunder-lose-much-needed-game-041827631.html"
+        },
+        {
+          "headline": "Knicks lose fourth straight, this time to the Bucks",
+          "summary": "Milwaukee won 114-103 for its third straight, with Kyle Kuzma scoring 23 and Kel'el Ware posting 18 and 13. The Bucks outrebounded New York 51-37 while Karl-Anthony Towns sat with right Achilles soreness. The Knicks are 12-10 and keep losing to bad teams.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910080"
+        },
+        {
+          "headline": "Short-handed Sixers rout Nuggets to reach 18-5",
+          "summary": "Philadelphia played without LeBron James, Joel Embiid and Jaylen Brown and still led by 29. Tyrese Maxey had 26, 11 and 7, and VJ Edgecombe added 26. Jamal Murray scored 39 for Denver, which has lost four of five.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910077"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Nets",
+          "awayScore": 119,
+          "home": "Thunder",
+          "homeScore": 111,
+          "note": ""
+        },
+        {
+          "away": "Timberwolves",
+          "awayScore": 124,
+          "home": "Clippers",
+          "homeScore": 122,
+          "note": "Close"
+        },
+        {
+          "away": "Magic",
+          "awayScore": 104,
+          "home": "Mavericks",
+          "homeScore": 96,
+          "note": "Upset"
+        },
+        {
+          "away": "Lakers",
+          "awayScore": 129,
+          "home": "Pelicans",
+          "homeScore": 123,
+          "note": ""
+        },
+        {
+          "away": "Knicks",
+          "awayScore": 103,
+          "home": "Bucks",
+          "homeScore": 114,
+          "note": ""
+        },
+        {
+          "away": "Nuggets",
+          "awayScore": 103,
+          "home": "76ers",
+          "homeScore": 119,
+          "note": ""
+        },
+        {
+          "away": "Raptors",
+          "awayScore": 109,
+          "home": "Spurs",
+          "homeScore": 120,
+          "note": ""
+        },
+        {
+          "away": "Grizzlies",
+          "awayScore": 89,
+          "home": "Pistons",
+          "homeScore": 97,
+          "note": ""
+        },
+        {
+          "away": "Hornets",
+          "awayScore": 99,
+          "home": "Celtics",
+          "homeScore": 105,
+          "note": ""
+        },
+        {
+          "away": "Kings",
+          "awayScore": 101,
+          "home": "Suns",
+          "homeScore": 116,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Michael Porter Jr.",
+          "team": "Nets",
+          "line": "35 PTS · 7 REB · 12-23 FG",
+          "note": "A season high, with 16 in the fourth, in Brooklyn's first win over OKC since January 2024."
+        },
+        {
+          "name": "Bones Hyland",
+          "team": "Timberwolves",
+          "line": "32 PTS",
+          "note": "Scored 11 in the final 2:11 and hit the winner from behind the backboard to cap a 24-point comeback."
+        },
+        {
+          "name": "Tyrese Maxey",
+          "team": "76ers",
+          "line": "26 PTS · 11 REB · 7 AST",
+          "note": "Carried a Sixers team missing LeBron, Embiid and Brown to a 16-point win over Denver."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Suns trade Jalen Green to Pelicans for Dejounte Murray, a 2033 second-round pick and a 2032 second-round swap (ESPN also reports $3M cash to Phoenix)",
+          "url": "https://www.hoopsrumors.com/2026/12/suns-trading-jalen-green-to-pelicans-for-dejounte-murray-draft-picks.html"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Kraken offer-sheet Detroit's Simon Edvinsson; Canadiens drop a sixth straight on a light three-game night",
+      "stories": [
+        {
+          "headline": "Kraken hand Red Wings' Edvinsson a $19M offer sheet",
+          "summary": "Seattle signed restricted free agent defenseman Simon Edvinsson to a two-year, $19 million offer sheet hours before the deadline that would have kept him out this season. Detroit has a week to match or take Seattle's first-, second- and third-round picks. Edvinsson asked for a trade and Todd McLellan has said his time in Detroit is over, so matching would be awkward for the 10-13-3 Red Wings.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/simon-edvinsson-signs-two-year-offer-sheet-with-seattle-kraken"
+        },
+        {
+          "headline": "Short-handed Lightning win, Canadiens' skid hits six",
+          "summary": "Lucas Mercuri scored his first NHL goal and Sam O'Reilly added the winner in Tampa Bay's 2-1 win in Montreal, with Kucherov, Hagel, Hedman and Cirelli all out. Montreal is 0-5-1 in its last six, and Cole Caufield's tying goal with eight seconds left was waved off for a glove bat. O'Reilly left after a boarding hit from Arber Xhekaj.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/tampa-bay-lightning-montreal-canadiens-game-recap-december-2-2026"
+        },
+        {
+          "headline": "Trocheck forces a shootout, Mammoth beat Jets",
+          "summary": "Vincent Trocheck scored twice, including the tying goal with 49 seconds left, and Dylan Guenther won it in the shootout, 6-5. Utah (16-11-3) has won four of five. Winnipeg (14-11-5) has lost three straight.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/winnipeg-jets-utah-mammoth-game-recap-december-2-2026"
+        },
+        {
+          "headline": "Kindel's late goal lifts Penguins past Blues",
+          "summary": "Ben Kindel broke a 2-2 tie at 17:26 of the third and Evgeni Malkin had a goal and an assist in Pittsburgh's 3-2 win in St. Louis. The Penguins have won three of four since a five-game skid. The Blues have dropped two straight after a 5-0-1 run.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/pittsburgh-penguins-st-louis-blues-game-recap-december-2-2026"
+        },
+        {
+          "headline": "Injuries pile up: Hedman, Faksa, Kane to IR",
+          "summary": "Tampa Bay put Victor Hedman on injured reserve, and Dallas did the same with Radek Faksa, who is out weeks with a skate cut. Chicago's Patrick Kane is on IR retroactive to Nov. 25. New Jersey's Jesper Bratt is unlikely to play Thursday after taking a high stick.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-2-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Lightning",
+          "awayScore": 2,
+          "home": "Canadiens",
+          "homeScore": 1,
+          "note": "Close"
+        },
+        {
+          "away": "Penguins",
+          "awayScore": 3,
+          "home": "Blues",
+          "homeScore": 2,
+          "note": "Close"
+        },
+        {
+          "away": "Jets",
+          "awayScore": 5,
+          "home": "Mammoth",
+          "homeScore": 6,
+          "note": "SO"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Evgeni Malkin",
+          "team": "Penguins",
+          "line": "1 G · 1 A",
+          "note": "Scored on a slap shot off a faceoff win and has seven points in his past five games."
+        },
+        {
+          "name": "Ben Kindel",
+          "team": "Penguins",
+          "line": "1 G · 1 A",
+          "note": "Scored the winner late in the third and has six points in his past five games."
+        },
+        {
+          "name": "Andrei Vasilevskiy",
+          "team": "Lightning",
+          "line": "21 SV · .955",
+          "note": "Allowed one goal on 22 shots as a depleted Tampa Bay won its second straight."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Kraken sign Red Wings RFA D Simon Edvinsson to a 2-yr/$19M offer sheet; Detroit has one week to match or take Seattle's 1st-, 2nd- and 3rd-round picks",
+          "url": "https://www.nhl.com/news/simon-edvinsson-signs-two-year-offer-sheet-with-seattle-kraken"
+        },
+        {
+          "text": "Lightning place D Victor Hedman on IR; recall Nick Abruzzese and Dominic James from Syracuse (AHL)",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-2-2026"
+        },
+        {
+          "text": "Stars place F Radek Faksa on IR (skate cut); Blackhawks place F Patrick Kane on IR retroactive to Nov. 25",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-2-2026"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Union calls a cap a nonstarter; Rule 5 draft and Winter Meetings fall to the lockout",
+      "stories": [
+        {
+          "headline": "Union's Meyer: cap a nonstarter, ball in MLB's court",
+          "summary": "Interim MLBPA executive director Bruce Meyer used the lockout's first day to say players won't accept a salary cap: \"A salary cap is not a magic wand.\" He said 35 contracts signed this offseason wouldn't have been allowed under MLB's proposal, which caps payrolls at $258.2 million starting in 2028. No bargaining sessions are scheduled.",
+          "source": "Yahoo Sports / AP",
+          "url": "https://sports.yahoo.com/mlb/article/mlb-lockout-bruce-meyer-makes-clear-in-opening-remarks-that-a-salary-cap-remains-a-nonstarter-the-mlbpa-will-stand-united-and-the-ball-is-in-mlbs-court-233135401.html"
+        },
+        {
+          "headline": "Rule 5 draft postponed, Winter Meetings canceled",
+          "summary": "The major league phase of the Rule 5 draft is postponed indefinitely because of the transaction freeze, per Baseball America's J.J. Cooper. The minor league phase is still set for Dec. 9, online. The Winter Meetings are canceled, as they were in the 2021 lockout.",
+          "source": "MLB Trade Rumors (via Yardbarker)",
+          "url": "https://www.yardbarker.com/mlb/articles/rule_5_draft_postponed_indefinitely/s1_13237_44655014"
+        },
+        {
+          "headline": "MLB scrubs players from its websites",
+          "summary": "MLB.com and team sites now show no images or highlights of active players, who appear only in the stats section. The lead item on MLB.com is Rob Manfred's letter blaming the union.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/players-disappear-mlb-website-lockout-010028160.html"
+        },
+        {
+          "headline": "Over $3B spent before the freeze",
+          "summary": "CBS counts about $3.05 billion committed before the lockout, roughly $2.45 billion to free agents and $604.85 million to extensions. The Mets led at $741 million, followed by the Padres. The Angels and Astros were the only teams that added no payroll.",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/mlb/news/mlb-offseason-lockout-free-agency-spending-mets-angels-astros/"
+        }
+      ],
+      "moves": []
+    }
+  ]
+}

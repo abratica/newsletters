@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-04",
+  "headline": "Kings fire Doug Christie after 2-19 start",
+  "ticker": [
+    "Kings fire Doug Christie",
+    "Chiefs 17, Rams 10",
+    "Wings match Edvinsson sheet",
+    "Rangers 10, Sharks 3",
+    "MLBPA sets lockout stipends"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "Kings fire Doug Christie after 2-19 start",
+      "summary": "Sacramento fired Christie on Thursday with the league's worst record at 2-19. Associate coach Mike Woodson takes over as interim coach, starting Sunday at Denver. GM Scott Perry is expected to run a full search after the season, and Domantas Sabonis, Zach LaVine and Malik Monk are expected to come up in trade talks.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season"
+    },
+    {
+      "league": "nfl",
+      "headline": "Chiefs beat Rams 17-10, take AFC West lead",
+      "summary": "Kenneth Walker III's 5-yard touchdown run in the fourth quarter won it at SoFi, and Travis Kelce caught the two-point conversion. Chris Jones had two sacks. The 9-3 Chiefs are alone in first in the AFC West and have held five straight opponents to 13 points or fewer.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford"
+    },
+    {
+      "league": "nhl",
+      "headline": "Red Wings match Kraken's offer sheet for Edvinsson",
+      "summary": "Detroit matched Seattle's two-year, $19 million offer sheet for restricted free agent defenseman Simon Edvinsson, ESPN confirmed Thursday night. The Red Wings can't trade him for one calendar year. That keeps a player who left camp and asked for a trade, so the relationship stays strained.",
+      "source": "ESPN",
+      "url": "https://www.espn.com.au/nhl/story/_/id/50680158/source-red-wings-match-kraken-offer-simon-edvinsson"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Chiefs win at the Rams to take the AFC West lead; Dobbins clears waivers; Broncos pay McMillian",
+      "stories": [
+        {
+          "headline": "Chiefs beat Rams 17-10, take AFC West lead",
+          "summary": "Kenneth Walker III's 5-yard touchdown run in the fourth quarter won it at SoFi, and Travis Kelce caught the two-point conversion. Chris Jones had two sacks. The 9-3 Chiefs are alone in first in the AFC West and have held five straight opponents to 13 points or fewer.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford"
+        },
+        {
+          "headline": "Rams' streak ends; Stafford, Garrett banged up",
+          "summary": "The loss drops the Rams to 7-5 and ends a five-game winning streak. Matthew Stafford went 14 of 22 for 126 yards and stayed in after a shoulder injury, and Myles Garrett limped off with a hamstring injury. ESPN Analytics cut their playoff chances from 63% to 52%, with the 6-5 Seahawks and Packers a half-game back.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50679770/2026-nfl-week-13-rams-chiefs-mahomes-stafford"
+        },
+        {
+          "headline": "Rams face a hard closing stretch",
+          "summary": "Still ahead: at the 49ers, the Cowboys, at the Seahawks, at the Buccaneers and the Seahawks again in the finale. Brandon McManus also missed a 43-yarder, his first miss since joining the team in October.",
+          "source": "Los Angeles Times (via Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nfl/articles/rams-playoff-push-takes-hit-043058805.html"
+        },
+        {
+          "headline": "J.K. Dobbins clears waivers",
+          "summary": "No team claimed Dobbins after Denver waived him with a noninjury settlement, so he can sign anywhere. He has 324 rushing yards and three touchdowns in 10 games. The Broncos had suspended him for Week 12 for conduct detrimental to the team.",
+          "source": "ProFootballTalk (via Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nfl/articles/j-k-dobbins-clears-waivers-212319943.html"
+        },
+        {
+          "headline": "Broncos extend CB Ja'Quan McMillian",
+          "summary": "Denver gave its slot cornerback a four-year, $52 million extension through 2030. It locks up a defensive starter long term.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-3"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Chiefs",
+          "awayScore": 17,
+          "home": "Rams",
+          "homeScore": 10,
+          "note": "Close"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Patrick Mahomes",
+          "team": "Chiefs",
+          "line": "28-43 · 315 YDS · 0 TD · 2 INT",
+          "note": "Threw two picks but wasn't sacked and led the go-ahead fourth-quarter drive."
+        },
+        {
+          "name": "Blake Corum",
+          "team": "Rams",
+          "line": "19-107-0",
+          "note": "His third straight 100-yard game, including a 45-yard run to open the second half, in a 10-point night for the offense."
+        },
+        {
+          "name": "Josh Downs",
+          "team": "Chiefs",
+          "line": "8-86-0",
+          "note": "Led Kansas City in catches and receiving yards on 10 targets."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Broncos sign CB Ja'Quan McMillian to a 4-yr/$52M extension through 2030",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-3"
+        },
+        {
+          "text": "RB J.K. Dobbins clears waivers, becomes a free agent",
+          "url": "https://sports.yahoo.com/nfl/articles/j-k-dobbins-clears-waivers-212319943.html"
+        },
+        {
+          "text": "Seahawks sign QB Nick Mullens off the Jaguars' practice squad; place LS Chris Stoll on IR",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-3"
+        },
+        {
+          "text": "Bengals release OT Myles Hinton; designate CB Jalen Davis to return from IR",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-3"
+        },
+        {
+          "text": "Cardinals designate RB Jeremiyah Love to return from IR",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-3"
+        },
+        {
+          "text": "Dolphins promote WR Jalen Reagor to the active roster; sign DE BJ Ojulari to the practice squad",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-3"
+        },
+        {
+          "text": "Practice squads: Bears DB Isaac Yiadom, Cowboys S Juanyeh Thomas, Texans S Ja'Marcus Ingram, Jets EDGE Nate Lynn, Eagles RB Jaydon Blue, Jaguars QB Carter Bradley",
+          "url": "https://nfltraderumors.co/nfl-transactions-thursday-12-3-2/"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Kings fire Doug Christie at 2-19; Green-for-Murray trade is official; favorites sweep a three-game night",
+      "stories": [
+        {
+          "headline": "Kings fire Doug Christie after 2-19 start",
+          "summary": "Sacramento fired Christie on Thursday with the league's worst record at 2-19. Associate coach Mike Woodson takes over as interim coach, starting Sunday at Denver. GM Scott Perry is expected to run a full search after the season, and Domantas Sabonis, Zach LaVine and Malik Monk are expected to come up in trade talks.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season"
+        },
+        {
+          "headline": "Suns-Pelicans trade is official",
+          "summary": "The deal sending Jalen Green to New Orleans for Dejounte Murray, a future second-round pick and a second-round swap was completed Thursday. Murray joins Devin Booker in Phoenix's backcourt.",
+          "source": "Phoenix Suns On SI (via Yahoo Sports)",
+          "url": "https://sports.yahoo.com/nba/articles/suns-finalize-dejounte-murray-trade-210702108.html"
+        },
+        {
+          "headline": "Heat rally from 16 down to beat Wizards",
+          "summary": "Miami trailed 67-51 early in the third and won 125-121, with 12 fourth-quarter points from Ryan Conwell. Klay Thompson passed Ray Allen for third on the career 3-pointers list. The Heat are 14-7 and have won 14 of 17.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910086"
+        },
+        {
+          "headline": "Cavaliers end skid, and Bulls' streak",
+          "summary": "Jarrett Allen and Donovan Mitchell scored 22 each in a 116-104 win at Chicago. It snapped Cleveland's four-game losing streak and the Bulls' four-game winning streak. Evan Mobley missed his 10th straight game with a sprained toe.",
+          "source": "CBS Chicago",
+          "url": "https://www.cbsnews.com/chicago/news/cavaliers-vs-bulls-game-recap-dec-3-2026/"
+        },
+        {
+          "headline": "Pistons' Duren hurt again in rehab",
+          "summary": "Jalen Duren sprained his left ankle in a G League workout while working back from a right hamstring strain. He'll be re-evaluated in a week and has been out since Oct. 23.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/jalen-duren-suffers-ankle-sprain"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Wizards",
+          "awayScore": 121,
+          "home": "Heat",
+          "homeScore": 125,
+          "note": "Close"
+        },
+        {
+          "away": "Cavaliers",
+          "awayScore": 116,
+          "home": "Bulls",
+          "homeScore": 104,
+          "note": ""
+        },
+        {
+          "away": "Jazz",
+          "awayScore": 109,
+          "home": "Trail Blazers",
+          "homeScore": 118,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Deni Avdija",
+          "team": "Trail Blazers",
+          "line": "27 PTS · 8 REB · 10 AST",
+          "note": "Led Portland back from an 0-for-13 three-point first quarter for its fifth win in six, with Damian Lillard out."
+        },
+        {
+          "name": "Bam Adebayo",
+          "team": "Heat",
+          "line": "23 PTS · 13 REB · 9 AST",
+          "note": "A near triple-double in Miami's 16-point comeback."
+        },
+        {
+          "name": "Giannis Antetokounmpo",
+          "team": "Heat",
+          "line": "29 PTS · 13 REB",
+          "note": "Led Miami in scoring against Washington."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Kings fire head coach Doug Christie; associate coach Mike Woodson named interim",
+          "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season"
+        },
+        {
+          "text": "Suns complete trade of Jalen Green to Pelicans for Dejounte Murray",
+          "url": "https://sports.yahoo.com/nba/articles/suns-finalize-dejounte-murray-trade-210702108.html"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Detroit matches Edvinsson's offer sheet; Rangers score 10; three underdogs win, including Columbus at Carolina",
+      "stories": [
+        {
+          "headline": "Red Wings match Kraken's offer sheet for Edvinsson",
+          "summary": "Detroit matched Seattle's two-year, $19 million offer sheet for restricted free agent defenseman Simon Edvinsson, ESPN confirmed Thursday night. The Red Wings can't trade him for one calendar year. That keeps a player who left camp and asked for a trade, so the relationship stays strained.",
+          "source": "ESPN",
+          "url": "https://www.espn.com.au/nhl/story/_/id/50680158/source-red-wings-match-kraken-offer-simon-edvinsson"
+        },
+        {
+          "headline": "Rangers score 10 against Sharks",
+          "summary": "New York won 10-3, its first 10-goal game since 1998. J.T. Miller and Alexis Lafreniere had five points each, and Mika Zibanejad tied Mark Messier for fifth on the franchise points list. San Jose has allowed 21 goals in three games.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/recap/_/gameId/401892846"
+        },
+        {
+          "headline": "Blue Jackets stun Hurricanes",
+          "summary": "Kent Johnson and Charlie Coyle scored in the third and Jet Greaves made 40 saves in a 3-2 win at Carolina, a -310 favorite. The Hurricanes had won five straight and still lead the East at 21-4-3.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/recap?gameId=401892848"
+        },
+        {
+          "headline": "Wallstedt scores a goalie goal",
+          "summary": "Minnesota's Jesper Wallstedt hit the empty net from his own crease and made 20 saves in a 5-3 win at Los Angeles. He's the 19th goalie to score in NHL history. Quinn Hughes returned after six games out, and the Kings' four-game streak ended.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/minnesota-wild-los-angeles-kings-game-recap-december-3-2026"
+        },
+        {
+          "headline": "Devils win sixth straight without Bratt",
+          "summary": "Jack Hughes and Arseny Gritsyuk each had a goal and an assist, and Connor Hellebuyck made 25 saves in a 5-1 win at Ottawa, New Jersey's season-high sixth straight. Jesper Bratt will miss three games with a facial injury.",
+          "source": "Global News (Canadian Press)",
+          "url": "https://globalnews.ca/news/12178575/hughes-gritsyuk-lead-devils-past-senators-5-1"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Panthers",
+          "awayScore": 2,
+          "home": "Maple Leafs",
+          "homeScore": 1,
+          "note": "Close"
+        },
+        {
+          "away": "Devils",
+          "awayScore": 5,
+          "home": "Senators",
+          "homeScore": 1,
+          "note": "Upset"
+        },
+        {
+          "away": "Avalanche",
+          "awayScore": 4,
+          "home": "Red Wings",
+          "homeScore": 0,
+          "note": ""
+        },
+        {
+          "away": "Sharks",
+          "awayScore": 3,
+          "home": "Rangers",
+          "homeScore": 10,
+          "note": ""
+        },
+        {
+          "away": "Blue Jackets",
+          "awayScore": 3,
+          "home": "Hurricanes",
+          "homeScore": 2,
+          "note": "Upset"
+        },
+        {
+          "away": "Islanders",
+          "awayScore": 3,
+          "home": "Flyers",
+          "homeScore": 2,
+          "note": "Close"
+        },
+        {
+          "away": "Blackhawks",
+          "awayScore": 0,
+          "home": "Predators",
+          "homeScore": 6,
+          "note": ""
+        },
+        {
+          "away": "Sabres",
+          "awayScore": 4,
+          "home": "Flames",
+          "homeScore": 0,
+          "note": ""
+        },
+        {
+          "away": "Capitals",
+          "awayScore": 2,
+          "home": "Oilers",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Stars",
+          "awayScore": 3,
+          "home": "Kraken",
+          "homeScore": 4,
+          "note": "Upset"
+        },
+        {
+          "away": "Mammoth",
+          "awayScore": 1,
+          "home": "Golden Knights",
+          "homeScore": 6,
+          "note": ""
+        },
+        {
+          "away": "Wild",
+          "awayScore": 5,
+          "home": "Kings",
+          "homeScore": 3,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "J.T. Miller",
+          "team": "Rangers",
+          "line": "2 G · 3 A",
+          "note": "Tied his career high with five points in the Rangers' first 10-goal game since 1998."
+        },
+        {
+          "name": "Jet Greaves",
+          "team": "Blue Jackets",
+          "line": "40 SV · .952",
+          "note": "Stopped 40 of 42 to beat the East-leading Hurricanes."
+        },
+        {
+          "name": "Steven Stamkos",
+          "team": "Predators",
+          "line": "2 G · 1 A",
+          "note": "His 640th career goal tied Dave Andreychuk for 16th all time, and Nashville ended Chicago's six-game win streak."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Red Wings match Kraken's 2-yr/$19M offer sheet for D Simon Edvinsson",
+          "url": "https://www.espn.com.au/nhl/story/_/id/50680158/source-red-wings-match-kraken-offer-simon-edvinsson"
+        },
+        {
+          "text": "Wild activate D Quinn Hughes from IR; place F Danila Yurov on IR (upper body)",
+          "url": "https://www.prohockeyrumors.com/2026/12/wild-activate-quinn-hughes-place-danila-yurov-on-ir.html"
+        },
+        {
+          "text": "Devils recall F Lenni Hameenaho from Utica (AHL)",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-3-2026"
+        },
+        {
+          "text": "Canadiens F Lucas Condotta clears waivers, assigned to Laval (AHL)",
+          "url": "https://www.prohockeyrumors.com/2026/12/canadiens-place-lucas-condotta-on-waivers.html"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Union sets lockout stipends; Manfred says a 60-game TV clause won't move owners",
+      "stories": [
+        {
+          "headline": "MLBPA sets lockout stipends of up to $225K",
+          "summary": "Players who opt in will get $225,000 through 2028, starting with $15,000 in early January and rising to $30,000 a month from April through September. The union's board approved it unanimously, and all roughly 1,200 members are eligible. It signals the union is ready for a long fight; two days of talks in Phoenix produced no deal.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028"
+        },
+        {
+          "headline": "Manfred: 60-game TV clause won't pressure owners",
+          "summary": "Some national TV deals extend a year if 60 games are lost, and Manfred said anyone who thinks that will move owners is \"making a terrible miscalculation.\" He called a cap and floor \"many multiples more important\" than the TV extension. No bargaining sessions are scheduled.",
+          "source": "Awful Announcing (via Yahoo Sports)",
+          "url": "https://sports.yahoo.com/mlb/articles/rob-manfred-insists-mlb-owners-021027527.html"
+        }
+      ],
+      "moves": []
+    }
+  ]
+}

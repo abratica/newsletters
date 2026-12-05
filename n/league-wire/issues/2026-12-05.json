@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-05",
+  "headline": "Wembanyama scores 40, Spurs reach NBA Cup semifinals",
+  "ticker": [
+    "Spurs 129, Mavericks 122",
+    "Hawks 107, 76ers 98",
+    "Trump: let MLB sides fight",
+    "Slovis to start for Cards",
+    "Tarasenko signs with Rangers"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "Wembanyama scores 40, Spurs reach NBA Cup semifinals",
+      "summary": "Victor Wembanyama had 40 points and Dylan Harper added 31 as San Antonio won 129-122 at Dallas in the quarterfinals. The Spurs led by 17 before a late Mavericks rally. They play the Portland-Memphis winner in Tuesday's semifinal.",
+      "source": "AP via ESPN",
+      "url": "https://www.espn.com/nba/recap?gameId=401909451"
+    },
+    {
+      "league": "nba",
+      "headline": "Hawks rally from 13 down, knock 76ers out of the Cup",
+      "summary": "Aaron Wiggins scored all 18 of his points in the fourth quarter as Atlanta beat Philadelphia 107-98. The 76ers had won 13 straight clutch games. The Hawks reach the Cup semifinals for a second straight season and get the Celtics-Pistons winner.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/article/hawks-rally-from-13-point-deficit-for-107-98-win-over-76ers-in-nba-cup-quarterfinals-034940526.html"
+    },
+    {
+      "league": "mlb",
+      "headline": "Trump on MLB lockout: 'Let them fight' for now",
+      "summary": "President Trump said Friday that owners and players should settle the lockout themselves for now, adding that he'd get involved \"at the right point, if it helps.\" He also noted that every other league has a salary cap, the core issue in the dispute. No bargaining sessions are scheduled.",
+      "source": "Reuters (via Yahoo Sports)",
+      "url": "https://sports.yahoo.com/mlb/articles/baseball-let-them-fight-trump-143006216.html"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Cardinals turn to a fifth starting QB; Drew Lock needs season-ending surgery; Garrett week to week",
+      "stories": [
+        {
+          "headline": "Cardinals to start Kedon Slovis, their fifth QB in six weeks",
+          "summary": "Arizona ruled out Carson Beck (back) for a third straight game, and Slovis makes his first NFL start Sunday against the Eagles. He went 8 of 11 for 98 yards, a touchdown and an interception in relief last week. Josh Johnson, Beck, Gardner Minshew and Jacoby Brissett have also started for the 3-9 Cardinals.",
+          "source": "ProFootballTalk",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kedon-slovis-to-start-for-cardinals-carson-beck-ruled-out"
+        },
+        {
+          "headline": "Seahawks' Drew Lock to have season-ending elbow surgery",
+          "summary": "Lock will have surgery next week and should be throwing again before OTAs, per Ian Rapoport and Adam Schefter. Seattle put him on IR Tuesday. That thins the depth behind Sam Darnold for a 6-5 team in the playoff race.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-4"
+        },
+        {
+          "headline": "Rams' Myles Garrett week to week with hamstring strain",
+          "summary": "The Rams announced Garrett's diagnosis a day after he limped off in the loss to the Chiefs. Matthew Stafford \"felt good\" Friday and needed no tests on his shoulder. The 7-5 Rams play at the 49ers next with the Seahawks and Packers a half-game back.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-4"
+        },
+        {
+          "headline": "Friday reports: Purdy cleared, Shough and Goedert out",
+          "summary": "Brock Purdy is off the 49ers' injury report and will play against the Giants, while Deebo Samuel is out. Saints QB Tyler Shough (shoulder) is out and Spencer Rattler starts against Green Bay. Eagles TE Dallas Goedert is out, Falcons QB Michael Penix Jr. (back) is questionable pending an MRI, and the Chargers' Justin Herbert (concussion) is questionable after a full practice.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-4"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Jaguars place OL Walker Little and CB Jarrian Jones on IR; activate OL Patrick Mekari and S Caleb Ransaw from IR",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-4"
+        },
+        {
+          "text": "Bengals re-sign OT Myles Hinton to the practice squad after waiving him",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-4"
+        },
+        {
+          "text": "Giants sign QB Jake Haener to the practice squad; P Bryce Baringer signing to the practice squad",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-4"
+        },
+        {
+          "text": "Packers sign S Jason Pinnock to the practice squad, release LB Arron Mosby",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-4"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Spurs and Hawks reach the NBA Cup semis; Wembanyama scores 40; 76ers knocked out",
+      "stories": [
+        {
+          "headline": "Wembanyama scores 40, Spurs reach NBA Cup semifinals",
+          "summary": "Victor Wembanyama had 40 points and Dylan Harper added 31 as San Antonio won 129-122 at Dallas in the quarterfinals. The Spurs led by 17 before a late Mavericks rally. They play the Portland-Memphis winner in Tuesday's semifinal.",
+          "source": "AP via ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401909451"
+        },
+        {
+          "headline": "Hawks rally from 13 down, knock 76ers out of the Cup",
+          "summary": "Aaron Wiggins scored all 18 of his points in the fourth quarter as Atlanta beat Philadelphia 107-98. The 76ers had won 13 straight clutch games. The Hawks reach the Cup semifinals for a second straight season and get the Celtics-Pistons winner.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/article/hawks-rally-from-13-point-deficit-for-107-98-win-over-76ers-in-nba-cup-quarterfinals-034940526.html"
+        },
+        {
+          "headline": "Pacers' Quenton Jackson out 10-12 weeks",
+          "summary": "Jackson has a Jones fracture in his left foot, Rick Carlisle said Friday. The guard averages 9.1 points and took on a bigger role while Tyrese Haliburton missed 17 straight games with a hamstring injury.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50686106/pacers-quenton-jackson-10-12-weeks-foot-fracture"
+        },
+        {
+          "headline": "Embiid says injuries tested his love for the game",
+          "summary": "Joel Embiid said that in recent injury-filled years he \"just didn't want to be around basketball,\" and that being healthy has helped. He is averaging career lows in points (19.6) and field-goal percentage (39.3%), and said Philadelphia needs him dominant again to win a title.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50685355/76ers-embiid-injuries-tested-love-basketball"
+        }
+      ],
+      "scores": [
+        {
+          "away": "76ers",
+          "awayScore": 98,
+          "home": "Hawks",
+          "homeScore": 107,
+          "note": "Upset"
+        },
+        {
+          "away": "Spurs",
+          "awayScore": 129,
+          "home": "Mavericks",
+          "homeScore": 122,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Victor Wembanyama",
+          "team": "Spurs",
+          "line": "40 PTS · 6 REB · 2 AST · 13-21 FG",
+          "note": "Added two blocks to send San Antonio into the Cup semifinals."
+        },
+        {
+          "name": "Cooper Flagg",
+          "team": "Mavericks",
+          "line": "38 PTS · 7 REB · 8 AST · 13-25 FG",
+          "note": "Became the second player after LeBron James to reach 2,000 career points before turning 20."
+        },
+        {
+          "name": "Aaron Wiggins",
+          "team": "Hawks",
+          "line": "18 PTS · 7 REB · 3 AST",
+          "note": "Scored all 18 in the fourth quarter, 7 of 11 from the field, in the comeback."
+        }
+      ],
+      "moves": []
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Gauthier hits 25 goals; Celebrini's streak reaches five; Jets and Predators swap veterans; Rangers sign Tarasenko",
+      "stories": [
+        {
+          "headline": "Gauthier scores his 25th as Ducks beat Kraken",
+          "summary": "Cutter Gauthier had a goal and an assist, and seven different Ducks scored in a 7-4 win that ended a three-game skid. He is two goals behind Leon Draisaitl for the league lead after tying the NHL record with 20 goals in November.",
+          "source": "AP via ESPN",
+          "url": "https://www.espn.com/nhl/recap/_/gameId/401892858"
+        },
+        {
+          "headline": "Celebrini extends goal streak to five as Sharks win",
+          "summary": "Macklin Celebrini's power-play goal, his 15th, helped San Jose win 3-2 at the Islanders. It came a night after a 10-3 loss to the Rangers and snapped a three-game losing streak.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50690149/celebrini-extends-goal-streak-five-games-sharks-win"
+        },
+        {
+          "headline": "Jets trade Niederreiter to Predators for Lyubushkin",
+          "summary": "Winnipeg gets defenseman Ilya Lyubushkin, 32, for forward Nino Niederreiter, 34, who had no points in 12 games. Lyubushkin had played one game for Nashville since arriving from Dallas in July.",
+          "source": "AP via ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50687875/jets-acquire-ilya-lyubushkin-send-nino-niederreiter-predators"
+        },
+        {
+          "headline": "Rangers sign Tarasenko for depth",
+          "summary": "The 34-year-old free agent signed a one-year deal; terms weren't disclosed. New York has Gabe Perreault, Oliver Bjorkstrand and Joe Veleno on IR and Pavel Dorofeyev out. Tarasenko had 47 points with the Wild last season.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/vladimir-tarasenko-signs-one-year-contract-with-new-york-rangers"
+        },
+        {
+          "headline": "Leafs GM tells Nylander he won't be traded",
+          "summary": "William Nylander said GM John Chayka told him he's staying. Nylander is 12 games without a goal, and Toronto is 4-11-2 in its last 17 and seventh in the Atlantic.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/william-nylander-wont-be-traded-assured-by-maple-leafs-gm-john-chayka"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Sharks",
+          "awayScore": 3,
+          "home": "Islanders",
+          "homeScore": 2,
+          "note": "Close"
+        },
+        {
+          "away": "Blackhawks",
+          "awayScore": 0,
+          "home": "Blues",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Sabres",
+          "awayScore": 6,
+          "home": "Canucks",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Kraken",
+          "awayScore": 4,
+          "home": "Ducks",
+          "homeScore": 7,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Zach Benson",
+          "team": "Sabres",
+          "line": "2 G · 2 A",
+          "note": "Led Buffalo past Vancouver, which has lost six straight and sits last in the league."
+        },
+        {
+          "name": "Joel Hofer",
+          "team": "Blues",
+          "line": "19 SV · 1.000",
+          "note": "His third shutout of the season and 11th of his career."
+        },
+        {
+          "name": "Jimmy Snuggerud",
+          "team": "Blues",
+          "line": "2 G · 1 A",
+          "note": "Opened the scoring and added an empty-netter as St. Louis ended a two-game skid."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Jets acquire D Ilya Lyubushkin from Predators for F Nino Niederreiter",
+          "url": "https://www.espn.com/nhl/story/_/id/50687875/jets-acquire-ilya-lyubushkin-send-nino-niederreiter-predators"
+        },
+        {
+          "text": "Rangers sign F Vladimir Tarasenko to a one-year contract",
+          "url": "https://www.nhl.com/news/vladimir-tarasenko-signs-one-year-contract-with-new-york-rangers"
+        },
+        {
+          "text": "Devils place F Jesper Bratt (facial injury) on IR, move D Johnathan Kovacevic to LTIR, recall F Riley Tufte",
+          "url": "https://www.cbssports.com/fantasy/hockey/players/2879779/jesper-bratt"
+        },
+        {
+          "text": "Avalanche sign D Alex Gagne to a two-year extension",
+          "url": "https://www.espn.com/nhl/transactions"
+        },
+        {
+          "text": "Ducks activate F Leo Carlsson from IR; Sharks activate F Kiefer Sherwood from IR",
+          "url": "https://www.espn.com/nhl/transactions"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Trump says let the sides fight; lockout cancels the Winter Meetings",
+      "stories": [
+        {
+          "headline": "Trump on MLB lockout: 'Let them fight' for now",
+          "summary": "President Trump said Friday that owners and players should settle the lockout themselves for now, adding that he'd get involved \"at the right point, if it helps.\" He also noted that every other league has a salary cap, the core issue in the dispute. No bargaining sessions are scheduled.",
+          "source": "Reuters (via Yahoo Sports)",
+          "url": "https://sports.yahoo.com/mlb/articles/baseball-let-them-fight-trump-143006216.html"
+        },
+        {
+          "headline": "Lockout cancels Winter Meetings and fanfests",
+          "summary": "The major-league portion of the Winter Meetings, set for Dec. 7-9 in San Diego, is off, and the Rule 5 draft is on hold indefinitely. A limited minor-league portion goes ahead. Club fanfests are also off unless a deal comes, since players can't take part.",
+          "source": "Front Office Sports",
+          "url": "https://frontofficesports.com/article/mlb-lockout-wipes-out-fanfests-major-league-winter-meetings/"
+        },
+        {
+          "headline": "Hall of Fame Contemporary Era vote is Sunday",
+          "summary": "A 16-member committee votes on eight non-player candidates: Sandy Alderson, Dusty Baker, Bruce Bochy, Joe Maddon, Lou Piniella, Brian Sabean, Ted Turner and Bill White. Candidates need 75%. Results air on MLB Network at 8 p.m. ET Sunday.",
+          "source": "SABR",
+          "url": "https://sabr.org/latest/baseball-hall-of-fame-announces-2027-contemporary-baseball-era-ballot/"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Astros name Brad Ausmus's 2027 staff: Aaron Bates hitting coach, J.P. Martinez pitching coach, Pete Maki assistant pitching coach",
+          "url": "https://www.mlb.com/news/astros-coaching-staff-2027-season"
+        },
+        {
+          "text": "White Sox agree to a minor league deal with C Jair Camargo",
+          "url": "https://www.yardbarker.com/mlb/articles/white_sox_jair_camargo_agree_to_minor_league_deal/s1_13237_44665704"
+        },
+        {
+          "text": "Reds agree to a minor league deal with INF Orlando Arcia",
+          "url": "https://www.yardbarker.com/mlb/articles/reds_agree_to_minor_league_deal_with_orlando_arcia/s1_13237_44663876"
+        }
+      ]
+    }
+  ]
+}

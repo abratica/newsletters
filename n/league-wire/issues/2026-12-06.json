@@ -1,0 +1,363 @@
+{
+  "date": "2026-12-06",
+  "headline": "Grizzlies upset Blazers; NBA Cup semifinals set",
+  "ticker": [
+    "Grizzlies 102, Blazers 88",
+    "Hurricanes 4, Maple Leafs 3",
+    "Capitals 10, Flames 3",
+    "Herbert cleared to start",
+    "Jaguars extend Jessie Bates"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "Grizzlies upset Blazers; NBA Cup semifinals set",
+      "summary": "Memphis won 102-88 at Portland as a 3.5-point underdog, with Cam Spencer scoring 24 off the bench. The Grizzlies came in on a three-game skid; the Blazers had won five straight. Tuesday's semifinals: Celtics vs. Hawks, then Spurs vs. Grizzlies.",
+      "source": "NBA.com",
+      "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates"
+    },
+    {
+      "league": "nhl",
+      "headline": "Brind'Amour becomes fastest coach to 400 wins",
+      "summary": "Shayne Gostisbehere scored on the power play 1:49 into overtime as Carolina beat Toronto 4-3. Rod Brind'Amour is 400-186-59 in his ninth season, the fastest coach to 400 NHL wins. The Hurricanes are 22-4-3.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/toronto-maple-leafs-carolina-hurricanes-game-recap-december-5-2026"
+    },
+    {
+      "league": "nfl",
+      "headline": "Herbert cleared to start vs. Bucs",
+      "summary": "Justin Herbert cleared the concussion protocol and will start Sunday in Tampa after missing last week's loss to the Patriots. He practiced fully Thursday and Friday.",
+      "source": "ProFootballTalk",
+      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-clears-concussion-protocol-set-to-start-vs-bucs"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Week 13 Sunday: Herbert back, Penix iffy, Jaguars pay Jessie Bates",
+      "stories": [
+        {
+          "headline": "Herbert cleared to start vs. Bucs",
+          "summary": "Justin Herbert cleared the concussion protocol and will start Sunday in Tampa after missing last week's loss to the Patriots. He practiced fully Thursday and Friday.",
+          "source": "ProFootballTalk",
+          "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-clears-concussion-protocol-set-to-start-vs-bucs"
+        },
+        {
+          "headline": "Penix questionable; Dalton on deck for Falcons",
+          "summary": "Michael Penix Jr. is questionable against the Lions with a back injury that surfaced in Thursday's practice. He sat out Friday and was scheduled for an MRI. Andy Dalton took first-team reps and would start if Penix can't go.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50686132/falcons-michael-penix-getting-mri-back-iffy-vs-lions"
+        },
+        {
+          "headline": "Jaguars give Jessie Bates three-year, $66M extension",
+          "summary": "The deal includes $36.25 million guaranteed, per Ian Rapoport and Adam Schefter. Bates had been in Jacksonville only a few weeks. The Jaguars are 8-3.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+        },
+        {
+          "headline": "Seahawks rookie RB Jadarian Price tears ACL",
+          "summary": "Price tore his ACL in Thursday's practice and is out for the season, per Adam Schefter. It's the second season-ending loss of the week for 6-5 Seattle after QB Drew Lock's elbow surgery. The Seahawks host Dallas on Monday night.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+        },
+        {
+          "headline": "Aiyuk's Commanders debut on hold",
+          "summary": "Washington isn't expected to sign or elevate Brandon Aiyuk from the practice squad for Sunday's game at Tennessee. The team wants him in football shape and caught up on the playbook first, per Schefter. Week 14 against Houston is a possible target.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Jaguars sign S Jessie Bates to a three-year, $66 million extension",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+        },
+        {
+          "text": "Falcons place LB Divine Deablo on IR, sign RB Jam Miller to the 53-man roster, elevate Brian Asamoah and Darren Hall",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-place-lb-divine-deablo-on-injured-reserve"
+        },
+        {
+          "text": "Bengals elevate QB Sean Clifford as a precaution; Joe Burrow (ankle) questionable but expected to play",
+          "url": "https://sports.yahoo.com/nfl/articles/bengals-elevate-qb-practice-squad-002216842.html"
+        },
+        {
+          "text": "Texans place LB Jake Hummel on IR, sign LB Chad Muma to the active roster",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5"
+        },
+        {
+          "text": "Broncos activate RB RJ Harvey from IR; Bucs activate WR Jalen McMillan from IR and waive G Trevor Keegan",
+          "url": "https://bvmsports.com/2026/12/05/nfl-transactions-saturday-dec-5-key-roster-moves-and-ir-returns/"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Cup final four set: Grizzlies upset Portland, Celtics beat short-handed Pistons",
+      "stories": [
+        {
+          "headline": "Grizzlies upset Blazers; NBA Cup semifinals set",
+          "summary": "Memphis won 102-88 at Portland as a 3.5-point underdog, with Cam Spencer scoring 24 off the bench. The Grizzlies came in on a three-game skid; the Blazers had won five straight. Tuesday's semifinals: Celtics vs. Hawks, then Spurs vs. Grizzlies.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/emirates-nba-cup-quarterfinals-celtics-pistons-grizzlies-blazers-live-updates"
+        },
+        {
+          "headline": "Celtics pull away from short-handed Pistons in Cup quarterfinal",
+          "summary": "Boston trailed 59-51 at half in Detroit, won the third quarter 38-23 and finished it 117-103. Detroit played without Cade Cunningham (knee) and Jalen Duren. Ausar Thompson's triple-double wasn't enough.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401909452"
+        },
+        {
+          "headline": "Optimism that Kawhi Leonard returns in December",
+          "summary": "ESPN's Shams Charania reported \"belief and optimism\" that Leonard could return to the Raptors this month. He has been cleared for live contact and has missed 19 straight games since Oct. 23.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Celtics",
+          "awayScore": 117,
+          "home": "Pistons",
+          "homeScore": 103,
+          "note": ""
+        },
+        {
+          "away": "Grizzlies",
+          "awayScore": 102,
+          "home": "Trail Blazers",
+          "homeScore": 88,
+          "note": "Upset"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Cam Spencer",
+          "team": "Grizzlies",
+          "line": "24 PTS · 5 REB · 7 AST",
+          "note": "Hit five 3-pointers off the bench to lead the upset in Portland."
+        },
+        {
+          "name": "Jayson Tatum",
+          "team": "Celtics",
+          "line": "27 PTS · 6 REB · 6 AST",
+          "note": "Added three blocks as Boston took over in the second half."
+        },
+        {
+          "name": "Ausar Thompson",
+          "team": "Pistons",
+          "line": "18 PTS · 13 REB · 10 AST",
+          "note": "His second triple-double of the season, in a loss without Cunningham."
+        }
+      ],
+      "moves": []
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Brind'Amour fastest to 400 wins; Devils and Avalanche win seventh straight; Ovechkin scores in 10-3 rout",
+      "stories": [
+        {
+          "headline": "Brind'Amour becomes fastest coach to 400 wins",
+          "summary": "Shayne Gostisbehere scored on the power play 1:49 into overtime as Carolina beat Toronto 4-3. Rod Brind'Amour is 400-186-59 in his ninth season, the fastest coach to 400 NHL wins. The Hurricanes are 22-4-3.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/toronto-maple-leafs-carolina-hurricanes-game-recap-december-5-2026"
+        },
+        {
+          "headline": "Devils win seventh straight behind four points from Jack Hughes",
+          "summary": "Hughes had two goals and two assists in a 7-4 win at Pittsburgh. New Jersey is 22-8-0. Crosby, Malkin and Letang played their 1,041st game together, the most by any trio of teammates in NHL history.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/new-jersey-devils-pittsburgh-penguins-game-recap-december-5-2026"
+        },
+        {
+          "headline": "Avalanche make it seven straight without MacKinnon",
+          "summary": "Nazem Kadri won it in overtime, 4-3 over the Rangers, after T.J. Hughes tied it late in the third. Colorado is the first team since the 2012-13 Penguins to win seven straight without its 100-point scorer from the prior season. Adam Fox was a late scratch for New York (upper body).",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/colorado-avalanche-new-york-rangers-game-recap-december-5-2026"
+        },
+        {
+          "headline": "Ovechkin ends drought in Caps' 10-3 rout at Calgary",
+          "summary": "Alex Ovechkin had a goal and an assist in his 1,600th game, his first goal in 22 games. Rookie defenseman Cole Hutson had four assists. Coach Spencer Carbery was ejected in the second, and Calgary has lost five straight at home.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/washington-capitals-calgary-flames-game-recap-december-5-2026"
+        },
+        {
+          "headline": "Canucks' winless run reaches seven",
+          "summary": "Dallas won 5-2 in Vancouver as Jake Oettinger got his 200th win and Roope Hintz scored his 200th goal. The Canucks are 6-24-2 and 0-6-1 in their last seven.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/dallas-stars-vancouver-canucks-game-recap-december-5-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Panthers",
+          "awayScore": 2,
+          "home": "Canadiens",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Devils",
+          "awayScore": 7,
+          "home": "Penguins",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Red Wings",
+          "awayScore": 3,
+          "home": "Bruins",
+          "homeScore": 6,
+          "note": ""
+        },
+        {
+          "away": "Blue Jackets",
+          "awayScore": 2,
+          "home": "Predators",
+          "homeScore": 1,
+          "note": "Close"
+        },
+        {
+          "away": "Maple Leafs",
+          "awayScore": 3,
+          "home": "Hurricanes",
+          "homeScore": 4,
+          "note": "OT"
+        },
+        {
+          "away": "Avalanche",
+          "awayScore": 4,
+          "home": "Rangers",
+          "homeScore": 3,
+          "note": "OT"
+        },
+        {
+          "away": "Lightning",
+          "awayScore": 0,
+          "home": "Senators",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Flyers",
+          "awayScore": 1,
+          "home": "Wild",
+          "homeScore": 2,
+          "note": "Close"
+        },
+        {
+          "away": "Capitals",
+          "awayScore": 10,
+          "home": "Flames",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Jets",
+          "awayScore": 2,
+          "home": "Golden Knights",
+          "homeScore": 3,
+          "note": "Close"
+        },
+        {
+          "away": "Stars",
+          "awayScore": 5,
+          "home": "Canucks",
+          "homeScore": 2,
+          "note": ""
+        },
+        {
+          "away": "Mammoth",
+          "awayScore": 1,
+          "home": "Kings",
+          "homeScore": 4,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Jack Hughes",
+          "team": "Devils",
+          "line": "2 G · 2 A",
+          "note": "Scored the go-ahead goal in the third as New Jersey won its seventh straight."
+        },
+        {
+          "name": "Linus Ullmark",
+          "team": "Senators",
+          "line": "27 SV · 1.000",
+          "note": "Ottawa's first shutout of the season, 4-0 over Tampa Bay."
+        },
+        {
+          "name": "Cole Hutson",
+          "team": "Capitals",
+          "line": "0 G · 4 A",
+          "note": "Pushed his point streak to six games (11 points)."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Red Wings match Kraken's two-year, $19 million offer sheet for D Simon Edvinsson",
+          "url": "https://www.nhl.com/news/red-wings-match-kraken-offer-for-edvinsson-focused-on-repairing-relationship-says-gm-horcoff"
+        },
+        {
+          "text": "Jets acquire D Ilya Lyubushkin from Predators for F Nino Niederreiter; Winnipeg retains 31.43% of his contract",
+          "url": "https://www.nhl.com/news/winnipeg-jets-trade-nino-niederreiter-to-nashville-predators-for-ilya-lyubushkin"
+        },
+        {
+          "text": "Rangers sign F Vladimir Tarasenko to a one-year contract",
+          "url": "https://www.nhl.com/news/vladimir-tarasenko-signs-one-year-contract-with-new-york-rangers"
+        },
+        {
+          "text": "Flyers place G Dan Vladar on IR, recall G Aleksei Kolosov on emergency basis",
+          "url": "https://www.nhl.com/news/philadelphia-flyers-minnesota-wild-game-recap-december-5-2026"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · No talks scheduled; union reportedly bets owners drop the cap",
+      "stories": [
+        {
+          "headline": "Report: union thinks owners will fold on the salary cap",
+          "summary": "The Athletic's Jim Bowden reports the MLBPA believes owners will give up on a cap, either around spring training or once enough games are lost that national TV deals roll over another year. Rob Manfred says he \"can't imagine\" owners approving a CBA without a cap and floor. No bargaining sessions are scheduled.",
+          "source": "Bleacher Report (via The Athletic)",
+          "url": "https://bleacherreport.com/articles/25541635-when-mlb-players-feel-owners-will-cave-lockout-revealed-new-rumors-amid-salary-cap-debate"
+        },
+        {
+          "headline": "The money behind the standoff",
+          "summary": "Fortune counts about $2.45 billion in free-agent commitments before the lockout, led by Tarik Skubal's nine-year, $450 million deal with the Mets. MLB's reported 2028 cap and floor are $258.2 million and $180.2 million. By 2026 opening-day payrolls, 16 teams would have to add a combined $1.09 billion.",
+          "source": "Fortune",
+          "url": "https://fortune.com/2026/12/06/mlb-team-owners-2-45-billion-contracts-13-3-billion-never-again/"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Mets sign LHP Dietrich Enns and RHP Matt Canterino to minor league deals",
+          "url": "https://mlbtraderumors.com/2026/12/mets-sign-dietrich-enns-matt-canterino-to-minor-league-deals.html"
+        },
+        {
+          "text": "Twins sign RHP Ricky Vanasco to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/twins-sign-ricky-vanasco-to-minor-league-deal.html"
+        },
+        {
+          "text": "Braves sign OF Taylor Trammell to a minor league contract",
+          "url": "https://sports.yahoo.com/mlb/articles/forgotten-york-yankees-outfielder-quickly-234005653.html"
+        },
+        {
+          "text": "Giants sign C Jason Delay, RHP Javy Guerra and RHP Nick Mears to minor league deals",
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-05/giants-sign-nick-mears-to-minor-league-contract"
+        },
+        {
+          "text": "Mariners sign RHP Eiberson Castellano to a minor league deal",
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-05/mariners-sign-eiberson-castellano-to-minors-pact"
+        }
+      ]
+    }
+  ]
+}

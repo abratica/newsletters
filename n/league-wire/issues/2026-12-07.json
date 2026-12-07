@@ -1,0 +1,448 @@
+{
+  "date": "2026-12-07",
+  "headline": "Bills stopped at the 1, lose to Patriots again",
+  "ticker": [
+    "Steelers 13, Texans 10",
+    "Cardinals 39, Eagles 38",
+    "Lakers 117, Thunder 113",
+    "Wizards 115, Knicks 112",
+    "Bochy, Baker elected to HOF"
+  ],
+  "top": [
+    {
+      "league": "nfl",
+      "headline": "Bills stopped at the 1, lose to Patriots again",
+      "summary": "New England stopped Josh Allen on a fourth-and-goal sneak from the 1 late in the game and held on, 26-24, as an 8.5-point underdog. Buffalo came in 10-1, and both of its losses this season are to the Patriots. The race for the AFC's top seed is open again.",
+      "source": "Bleacher Report",
+      "url": "https://bleacherreport.com/articles/25542303-patriots-beat-bills-after-failed-allen-sneak-box-score-stats-highlights-devito-top-players"
+    },
+    {
+      "league": "nba",
+      "headline": "Lakers win at OKC; Thunder slide continues",
+      "summary": "Luka Doncic scored 27 and Austin Reaves had 26, 12 in the fourth, as the Lakers won 117-113 in Oklahoma City. Walker Kessler hit the go-ahead basket with 29 seconds left in the first meeting since the Thunder swept LA in May. The Lakers are 18-5; OKC is 11-12 with eight losses in 10, still without Chet Holmgren, Cason Wallace and Jalen Williams.",
+      "source": "AP (via ABC News)",
+      "url": "https://abcnews.com/Sports/wireStory/doncic-reaves-lead-lakers-past-thunder-117-113-138713291"
+    },
+    {
+      "league": "nhl",
+      "headline": "McDavid hits 50 assists in 32 games as Oilers win fourth straight",
+      "summary": "Connor McDavid had two assists and Leon Draisaitl a goal and two as Edmonton scored four unanswered to beat Chicago 4-2. McDavid is the third player to reach 50 assists in 32 or fewer games, and the fastest since Mario Lemieux in 1995-96. Edmonton is 21-7-4.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/edmonton-oilers-chicago-blackhawks-game-recap-december-6-2026"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Bills lose to the Patriots again; Steelers grab AFC North lead; five underdogs win",
+      "stories": [
+        {
+          "headline": "Bills stopped at the 1, lose to Patriots again",
+          "summary": "New England stopped Josh Allen on a fourth-and-goal sneak from the 1 late in the game and held on, 26-24, as an 8.5-point underdog. Buffalo came in 10-1, and both of its losses this season are to the Patriots. The race for the AFC's top seed is open again.",
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25542303-patriots-beat-bills-after-failed-allen-sneak-box-score-stats-highlights-devito-top-players"
+        },
+        {
+          "headline": "Steelers take AFC North lead on Boswell's walk-off kick",
+          "summary": "Chris Boswell hit a field goal as time expired, and Pittsburgh beat Houston 13-10 on Sunday night. Mason Rudolph went 20-of-29 for 286 yards with a touchdown and an interception. The Steelers are 8-4, level with Cincinnati but holding the tiebreaker, and 2-0 since releasing Aaron Rodgers.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50706690/steelers-beat-texans-fourth-quarter-afc-playoff-race"
+        },
+        {
+          "headline": "Cardinals edge Eagles 39-38 behind first-time starter Slovis",
+          "summary": "Kedon Slovis threw for 309 yards and three touchdowns in his first career start, and Arizona beat Philadelphia 39-38. The win ended the Cardinals' 12-game home losing streak. It's the third time this season the Eagles have blown a lead of 10 or more, and at 4-8 they're last in the NFC East.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026"
+        },
+        {
+          "headline": "Jayden Daniels hurts ankle as Commanders lose to Titans",
+          "summary": "Daniels left Washington's 27-20 loss at Tennessee after a teammate stepped on his left ankle. X-rays were negative, but he left in a walking boot and will have more tests. Dan Quinn called the injury significant; Washington is 5-6-1.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/x-rays-negative-jayden-daniels-022124606.html"
+        },
+        {
+          "headline": "Browns rout Bengals, lose Schwesinger for the season",
+          "summary": "Cleveland sacked Joe Burrow five times and won 27-10 as a 7.5-point underdog, costing Cincinnati the AFC North lead. Linebacker Carson Schwesinger broke his leg and is out for the season.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games"
+        }
+      ],
+      "scoresLabel": "Week 13",
+      "scores": [
+        {
+          "away": "Chiefs",
+          "awayScore": 17,
+          "home": "Rams",
+          "homeScore": 10,
+          "note": "Close"
+        },
+        {
+          "away": "Lions",
+          "awayScore": 20,
+          "home": "Falcons",
+          "homeScore": 12,
+          "note": "Close"
+        },
+        {
+          "away": "Jaguars",
+          "awayScore": 9,
+          "home": "Bears",
+          "homeScore": 27,
+          "note": ""
+        },
+        {
+          "away": "Bengals",
+          "awayScore": 10,
+          "home": "Browns",
+          "homeScore": 27,
+          "note": "Upset"
+        },
+        {
+          "away": "Commanders",
+          "awayScore": 20,
+          "home": "Titans",
+          "homeScore": 27,
+          "note": "Upset"
+        },
+        {
+          "away": "Packers",
+          "awayScore": 33,
+          "home": "Saints",
+          "homeScore": 20,
+          "note": ""
+        },
+        {
+          "away": "49ers",
+          "awayScore": 33,
+          "home": "Giants",
+          "homeScore": 23,
+          "note": ""
+        },
+        {
+          "away": "Chargers",
+          "awayScore": 12,
+          "home": "Buccaneers",
+          "homeScore": 20,
+          "note": "Close"
+        },
+        {
+          "away": "Dolphins",
+          "awayScore": 10,
+          "home": "Broncos",
+          "homeScore": 41,
+          "note": ""
+        },
+        {
+          "away": "Eagles",
+          "awayScore": 38,
+          "home": "Cardinals",
+          "homeScore": 39,
+          "note": "Upset"
+        },
+        {
+          "away": "Panthers",
+          "awayScore": 17,
+          "home": "Vikings",
+          "homeScore": 30,
+          "note": ""
+        },
+        {
+          "away": "Bills",
+          "awayScore": 24,
+          "home": "Patriots",
+          "homeScore": 26,
+          "note": "Upset"
+        },
+        {
+          "away": "Texans",
+          "awayScore": 10,
+          "home": "Steelers",
+          "homeScore": 13,
+          "note": "Upset"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Justin Jefferson",
+          "team": "Vikings",
+          "line": "13 REC · 219 YDS · 1 TD",
+          "note": "Had 150 yards by halftime as Minnesota piled up 499 yards against Carolina."
+        },
+        {
+          "name": "Carnell Tate",
+          "team": "Titans",
+          "line": "6 REC · 187 YDS · 1 TD",
+          "note": "Set a Titans rookie single-game receiving record, including an 83-yard touchdown."
+        },
+        {
+          "name": "Brock Purdy",
+          "team": "49ers",
+          "line": "25-34 · 308 YDS · 4 TD · 0 INT",
+          "note": "Back from injury, he led San Francisco to its 11th win."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Lions place LB Malcolm Rodriguez on IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/"
+        },
+        {
+          "text": "Dolphins sign K Daniel Carlson from the practice squad; Commanders activate WR Dyami Brown from IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-5-2/"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Lakers win in OKC; Wizards stun the Knicks at MSG; Jokic nears Westbrook",
+      "stories": [
+        {
+          "headline": "Lakers win at OKC; Thunder slide continues",
+          "summary": "Luka Doncic scored 27 and Austin Reaves had 26, 12 in the fourth, as the Lakers won 117-113 in Oklahoma City. Walker Kessler hit the go-ahead basket with 29 seconds left in the first meeting since the Thunder swept LA in May. The Lakers are 18-5; OKC is 11-12 with eight losses in 10, still without Chet Holmgren, Cason Wallace and Jalen Williams.",
+          "source": "AP (via ABC News)",
+          "url": "https://abcnews.com/Sports/wireStory/doncic-reaves-lead-lakers-past-thunder-117-113-138713291"
+        },
+        {
+          "headline": "Wizards stun Knicks at MSG for first win under interim coach",
+          "summary": "Anthony Davis had 37 points and 16 rebounds as Washington won 115-112 as a 9.5-point underdog. It was the Wizards' first win under Adam Caporn, who replaced the fired Brian Keefe on Nov. 28, and ended a 12-game losing streak to New York. The Knicks have lost five straight and are 12-11.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401937099"
+        },
+        {
+          "headline": "Jokic triple-double spoils Woodson's Kings debut; Murray hurts ankle",
+          "summary": "Nikola Jokic had 30 points, 13 rebounds and 10 assists in a 115-102 win over Sacramento, his 204th career triple-double and five behind Russell Westbrook's record. The Kings lost their sixth straight in Mike Woodson's first game as interim coach. Jamal Murray left late after rolling his left ankle.",
+          "source": "AP (via ABC News)",
+          "url": "https://abcnews.com/Sports/wireStory/nikola-jokic-30-point-triple-double-lead-nuggets-138714541"
+        },
+        {
+          "headline": "Rockets finish homestand sweep, now 13-1 at home",
+          "summary": "Alperen Sengun had 35 points, 13 rebounds and 8 assists in a 121-110 win over Phoenix. Houston swept a six-game homestand and is 18-5, with the league's best home record. The game produced six technical fouls.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401937096"
+        },
+        {
+          "headline": "Kuminga dunk beats Clippers again",
+          "summary": "Jonathan Kuminga dunked with 6.4 seconds left for a 105-104 Minnesota win, the second game between the teams in five days decided in the final seconds. The Wolves are 18-6 without Anthony Edwards. The Clippers are 5-17 with nine losses in 10.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401937100"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Suns",
+          "awayScore": 110,
+          "home": "Rockets",
+          "homeScore": 121,
+          "note": ""
+        },
+        {
+          "away": "Bucks",
+          "awayScore": 109,
+          "home": "Jazz",
+          "homeScore": 136,
+          "note": ""
+        },
+        {
+          "away": "Magic",
+          "awayScore": 118,
+          "home": "Cavaliers",
+          "homeScore": 105,
+          "note": "Upset"
+        },
+        {
+          "away": "Wizards",
+          "awayScore": 115,
+          "home": "Knicks",
+          "homeScore": 112,
+          "note": "Upset"
+        },
+        {
+          "away": "Lakers",
+          "awayScore": 117,
+          "home": "Thunder",
+          "homeScore": 113,
+          "note": "Upset"
+        },
+        {
+          "away": "Clippers",
+          "awayScore": 104,
+          "home": "Timberwolves",
+          "homeScore": 105,
+          "note": "Close"
+        },
+        {
+          "away": "Kings",
+          "awayScore": 102,
+          "home": "Nuggets",
+          "homeScore": 115,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Franz Wagner",
+          "team": "Magic",
+          "line": "37 PTS · 7 REB · 7 AST · 14-21 FG",
+          "note": "Scored 21 in the fourth as Orlando pulled away in Cleveland."
+        },
+        {
+          "name": "Nikola Jokic",
+          "team": "Nuggets",
+          "line": "30 PTS · 13 REB · 10 AST",
+          "note": "Triple-double No. 204, five behind Westbrook's record."
+        },
+        {
+          "name": "Alperen Sengun",
+          "team": "Rockets",
+          "line": "35 PTS · 13 REB · 8 AST · 15-25 FG",
+          "note": "Controlled the paint as Houston finished a 6-0 homestand."
+        }
+      ],
+      "moves": []
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "McDavid fastest to 50 assists since Lemieux; Crosby wins it in OT; Stamkos passes Andreychuk",
+      "stories": [
+        {
+          "headline": "McDavid hits 50 assists in 32 games as Oilers win fourth straight",
+          "summary": "Connor McDavid had two assists and Leon Draisaitl a goal and two as Edmonton scored four unanswered to beat Chicago 4-2. McDavid is the third player to reach 50 assists in 32 or fewer games, and the fastest since Mario Lemieux in 1995-96. Edmonton is 21-7-4.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/edmonton-oilers-chicago-blackhawks-game-recap-december-6-2026"
+        },
+        {
+          "headline": "Crosby ties it in the third, wins it in OT",
+          "summary": "Sidney Crosby tied the game on a power-play redirect in the third, then scored 3:05 into overtime for a 3-2 win over San Jose. He's the 11th player with at least 40 third-period game-tying goals, and at 39 the oldest Penguin to score in OT. Pittsburgh is still 11-17-2.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/san-jose-sharks-pittsburgh-penguins-game-recap-december-6-2026"
+        },
+        {
+          "headline": "Stamkos passes Andreychuk; Blues win it in OT",
+          "summary": "Steven Stamkos scored his 641st goal, alone in 16th on the all-time list. Roman Josi tied it with 49 seconds left, but Justin Barron won it for St. Louis 1:46 into overtime, 5-4. Nashville has lost three of four.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/nashville-predators-st-louis-blues-game-recap-december-6-2026"
+        },
+        {
+          "headline": "Senators reach 20 wins, lose Foegele indefinitely",
+          "summary": "Dylan Cozens and Stephen Halliday scored 39 seconds apart late in the third to beat Montreal 2-1. Ottawa is 20-9-3. Warren Foegele is out indefinitely with a broken jaw after taking a shot Saturday.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/ottawa-senators-montreal-canadiens-game-recap-december-6-2026"
+        },
+        {
+          "headline": "Jets' slide hits five after late Ducks comeback",
+          "summary": "Winnipeg led 3-1 after two. Anaheim scored twice in 1:18 to tie it, and Jeff Malott won it with 41 seconds left, 4-3. The Jets are 14-13-5 and 0-4-1 in their last five.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/winnipeg-jets-anaheim-ducks-game-recap-december-6-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Sharks",
+          "awayScore": 2,
+          "home": "Penguins",
+          "homeScore": 3,
+          "note": "OT"
+        },
+        {
+          "away": "Predators",
+          "awayScore": 4,
+          "home": "Blues",
+          "homeScore": 5,
+          "note": "OT"
+        },
+        {
+          "away": "Senators",
+          "awayScore": 2,
+          "home": "Canadiens",
+          "homeScore": 1,
+          "note": "Close"
+        },
+        {
+          "away": "Oilers",
+          "awayScore": 4,
+          "home": "Blackhawks",
+          "homeScore": 2,
+          "note": ""
+        },
+        {
+          "away": "Jets",
+          "awayScore": 3,
+          "home": "Ducks",
+          "homeScore": 4,
+          "note": "Close"
+        },
+        {
+          "away": "Sabres",
+          "awayScore": 3,
+          "home": "Kraken",
+          "homeScore": 5,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Sidney Crosby",
+          "team": "Penguins",
+          "line": "2 G",
+          "note": "Tied it on the power play in the third and won it in overtime."
+        },
+        {
+          "name": "Leon Draisaitl",
+          "team": "Oilers",
+          "line": "1 G · 2 A",
+          "note": "Extended his goal and point streaks to five games."
+        },
+        {
+          "name": "Colton Parayko",
+          "team": "Blues",
+          "line": "2 G · 1 A",
+          "note": "Scored twice in the 5-4 OT win over Nashville."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Red Wings place D Andreas Englund on waivers to make room for Simon Edvinsson",
+          "url": "https://www.prohockeyrumors.com/waivers"
+        },
+        {
+          "text": "Lightning place F Brandon Hagel on IR, recall Dylan Duke and Jakob Pelletier",
+          "url": "https://www.prohockeyrumors.com/2026/12/lightning-recall-dylan-duke-jakob-pelletier.html"
+        },
+        {
+          "text": "Sabres place D Mattias Samuelsson (lower body) on IR, recall D Caleb Jones",
+          "url": "https://www.prohockeyrumors.com/2026/12/sabres-recall-caleb-jones-place-mattias-samuelsson-on-ir.html"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Bochy and Baker unanimously elected to the Hall of Fame",
+      "stories": [
+        {
+          "headline": "Bochy, Baker elected to Hall of Fame unanimously",
+          "summary": "The Contemporary Baseball Era Committee elected managers Bruce Bochy and Dusty Baker on Sunday, each with all 16 votes; 12 were needed. Lou Piniella was next with seven. Induction is July 25, alongside any players the writers elect when results come out Jan. 19.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/dusty-baker-bruce-bochy-elected-to-baseball-hall-of-fame.html"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Cubs sign RHP Michael Kelly to a minor league deal",
+          "url": "https://sports.yahoo.com/mlb/articles/cubs-sign-veteran-pitcher-minor-234813321.html"
+        },
+        {
+          "text": "White Sox sign 3B Oliver Dunn to a minor league contract",
+          "url": "https://sports.yahoo.com/mlb/articles/former-milwaukee-brewers-infielder-quietly-000218755.html"
+        }
+      ]
+    }
+  ]
+}

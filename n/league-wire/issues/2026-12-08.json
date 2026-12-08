@@ -1,0 +1,1023 @@
+{
+  "date": "2026-12-08",
+  "headline": "Barnes scores 54, ties Raptors record",
+  "ticker": [
+    "Raptors 117, Hornets 111",
+    "Devils 9, Rangers 2",
+    "Seahawks 36, Cowboys 10",
+    "Warriors 120, Pelicans 119",
+    "Chargers fire OC McDaniel"
+  ],
+  "powerRankingsDay": true,
+  "top": [
+    {
+      "league": "nba",
+      "headline": "Barnes scores 54, ties Raptors record",
+      "summary": "Scottie Barnes had 54 points, 7 rebounds and 7 assists in a 117-111 win over Charlotte, matching Fred VanVleet's franchise mark. He made 23 field goals, only one of them a 3, and missed a free throw with 2.3 seconds left that would have broken the record. It is the highest-scoring game in the league this season, two more than Victor Wembanyama's 52 on Nov. 4.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
+    },
+    {
+      "league": "nhl",
+      "headline": "Devils score six in the second, rout Rangers 9-2 for eighth straight",
+      "summary": "Luke Evangelista had a goal and five assists, tying Kirk Muller's 1986 franchise record for points in a game, and Nico Hischier added two goals and three assists. New Jersey's nine goals matched a franchise record, and its 16 goals in two games is a team best. The Devils are 23-8-0; the Rangers, 15-13-2, are at Carolina tonight.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/new-jersey-devils-new-york-rangers-game-recap-december-7-2026"
+    },
+    {
+      "league": "nfl",
+      "headline": "Chargers fire OC Mike McDaniel after playoff elimination",
+      "summary": "Los Angeles fired McDaniel on Monday, a day after a 20-12 loss to Tampa Bay eliminated the 1-11 Chargers from playoff contention. The offense is 31st in points per game and last in points per drive, and Justin Herbert is tied for the league lead with 13 interceptions. Shane Day, the quarterbacks coach, is expected to take over as interim coordinator.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Chargers fire Mike McDaniel at 1-11; Seahawks bury the Cowboys on Monday night",
+      "stories": [
+        {
+          "headline": "Chargers fire OC Mike McDaniel after playoff elimination",
+          "summary": "Los Angeles fired McDaniel on Monday, a day after a 20-12 loss to Tampa Bay eliminated the 1-11 Chargers from playoff contention. The offense is 31st in points per game and last in points per drive, and Justin Herbert is tied for the league lead with 13 interceptions. Shane Day, the quarterbacks coach, is expected to take over as interim coordinator.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel"
+        },
+        {
+          "headline": "Seahawks run over Cowboys 36-10 on Monday night",
+          "summary": "Zach Charbonnet ran for 111 yards and two touchdowns, and Seattle intercepted Dak Prescott on Dallas's first two drives of the second half. The Seahawks moved into the NFC's No. 8 seed. Dallas fell to 5-8, and its playoff odds are down to about 5%.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/cowboys-seahawks-on-monday-night-football-what-we-learned-from-seattle-s-36-10-win-over-dallas"
+        },
+        {
+          "headline": "Lions lose Penei Sewell for the regular season",
+          "summary": "Dan Campbell said the All-Pro left tackle has a sprained MCL and could return in six weeks. That rules him out for the rest of the regular season but leaves a playoff return possible. Campbell said Sewell will probably go on injured reserve.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/all-pro-lions-lt-penei-sewell-will-miss-the-rest-of-the-regular-season-with-knee-injury-191158698.html"
+        },
+        {
+          "headline": "Jayden Daniels' MRI comes back clean",
+          "summary": "The Commanders quarterback has an ankle sprain but is expected to practice this week. He has a chance to play Sunday against the Texans. Atlanta wasn't as lucky: Michael Penix Jr. is out for Week 14 with a left shoulder injury and may miss more time.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-13-131112047.html"
+        }
+      ],
+      "scoresLabel": "Week 13",
+      "scores": [
+        {
+          "away": "Chiefs",
+          "awayScore": 17,
+          "home": "Rams",
+          "homeScore": 10,
+          "note": "Close"
+        },
+        {
+          "away": "Lions",
+          "awayScore": 20,
+          "home": "Falcons",
+          "homeScore": 12,
+          "note": "Close"
+        },
+        {
+          "away": "Jaguars",
+          "awayScore": 9,
+          "home": "Bears",
+          "homeScore": 27,
+          "note": ""
+        },
+        {
+          "away": "Bengals",
+          "awayScore": 10,
+          "home": "Browns",
+          "homeScore": 27,
+          "note": "Upset"
+        },
+        {
+          "away": "Commanders",
+          "awayScore": 20,
+          "home": "Titans",
+          "homeScore": 27,
+          "note": "Upset"
+        },
+        {
+          "away": "Packers",
+          "awayScore": 33,
+          "home": "Saints",
+          "homeScore": 20,
+          "note": ""
+        },
+        {
+          "away": "49ers",
+          "awayScore": 33,
+          "home": "Giants",
+          "homeScore": 23,
+          "note": ""
+        },
+        {
+          "away": "Chargers",
+          "awayScore": 12,
+          "home": "Buccaneers",
+          "homeScore": 20,
+          "note": "Close"
+        },
+        {
+          "away": "Dolphins",
+          "awayScore": 10,
+          "home": "Broncos",
+          "homeScore": 41,
+          "note": ""
+        },
+        {
+          "away": "Eagles",
+          "awayScore": 38,
+          "home": "Cardinals",
+          "homeScore": 39,
+          "note": "Upset"
+        },
+        {
+          "away": "Panthers",
+          "awayScore": 17,
+          "home": "Vikings",
+          "homeScore": 30,
+          "note": ""
+        },
+        {
+          "away": "Bills",
+          "awayScore": 24,
+          "home": "Patriots",
+          "homeScore": 26,
+          "note": "Upset"
+        },
+        {
+          "away": "Texans",
+          "awayScore": 10,
+          "home": "Steelers",
+          "homeScore": 13,
+          "note": "Upset"
+        },
+        {
+          "away": "Cowboys",
+          "awayScore": 10,
+          "home": "Seahawks",
+          "homeScore": 36,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Justin Jefferson",
+          "team": "Vikings",
+          "line": "13 REC · 219 YDS · 1 TD",
+          "note": "Had 150 yards by halftime as Minnesota piled up 499 yards against Carolina."
+        },
+        {
+          "name": "Brock Purdy",
+          "team": "49ers",
+          "line": "25-34 · 308 YDS · 4 TD · 0 INT",
+          "note": "Back from injury, he led San Francisco to its 11th win."
+        },
+        {
+          "name": "Zach Charbonnet",
+          "team": "Seahawks",
+          "line": "23 CAR · 111 YDS · 2 TD",
+          "note": "Led a Seattle run game that piled up 208 yards against a Dallas defense that missed 13 tackles."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Chargers fire OC Mike McDaniel; Shane Day expected to be interim OC",
+          "url": "https://www.espn.com/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel"
+        },
+        {
+          "text": "Cowboys place G T.J. Bass and DT LT Overton on IR",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-7-26"
+        },
+        {
+          "text": "Saints sign CB Christian Braswell off the Eagles' practice squad, waive T Easton Kilty",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-7-26"
+        },
+        {
+          "text": "Buccaneers activate CB Josh Hayes from IR, waive S JJ Roberts; Jaguars place G Matt Dickerson on IR",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-7-26"
+        }
+      ],
+      "powerRankings": {
+        "sources": [
+          "FOX Sports (Dec 7)",
+          "Bleacher Report (Dec 7)",
+          "Yahoo Sports (Dec 8)",
+          "ClutchPoints (Dec 7)"
+        ],
+        "teams": [
+          {
+            "team": "49ers",
+            "rank": 1,
+            "prev": 1,
+            "avg": 1.0
+          },
+          {
+            "team": "Bears",
+            "rank": 2,
+            "prev": 3,
+            "avg": 2.0
+          },
+          {
+            "team": "Bills",
+            "rank": 3,
+            "prev": 2,
+            "avg": 3.0
+          },
+          {
+            "team": "Chiefs",
+            "rank": 4,
+            "prev": 4,
+            "avg": 4.25
+          },
+          {
+            "team": "Vikings",
+            "rank": 5,
+            "prev": 9,
+            "avg": 6.0
+          },
+          {
+            "team": "Lions",
+            "rank": 6,
+            "prev": 5,
+            "avg": 6.75
+          },
+          {
+            "team": "Jaguars",
+            "rank": 7,
+            "prev": 6,
+            "avg": 7.0
+          },
+          {
+            "team": "Broncos",
+            "rank": 8,
+            "prev": 8,
+            "avg": 7.5
+          },
+          {
+            "team": "Bengals",
+            "rank": 9,
+            "prev": 7,
+            "avg": 9.25
+          },
+          {
+            "team": "Seahawks",
+            "rank": 10,
+            "prev": 12,
+            "avg": 9.75
+          },
+          {
+            "team": "Giants",
+            "rank": 11,
+            "prev": 10,
+            "avg": 11.75
+          },
+          {
+            "team": "Rams",
+            "rank": 12,
+            "prev": 11,
+            "avg": 12.5
+          },
+          {
+            "team": "Packers",
+            "rank": 13,
+            "prev": 14,
+            "avg": 12.75
+          },
+          {
+            "team": "Steelers",
+            "rank": 14,
+            "prev": 13,
+            "avg": 13.25
+          },
+          {
+            "team": "Browns",
+            "rank": 15,
+            "prev": 18,
+            "avg": 14.5
+          },
+          {
+            "team": "Patriots",
+            "rank": 16,
+            "prev": 16,
+            "avg": 14.75
+          },
+          {
+            "team": "Panthers",
+            "rank": 17,
+            "prev": 15,
+            "avg": 17.0
+          },
+          {
+            "team": "Texans",
+            "rank": 18,
+            "prev": 17,
+            "avg": 18.0
+          },
+          {
+            "team": "Raiders",
+            "rank": 19,
+            "prev": 20,
+            "avg": 19.75
+          },
+          {
+            "team": "Buccaneers",
+            "rank": 20,
+            "prev": 23,
+            "avg": 20.75
+          },
+          {
+            "team": "Cowboys",
+            "rank": 21,
+            "prev": 21,
+            "avg": 21.25
+          },
+          {
+            "team": "Commanders",
+            "rank": 22,
+            "prev": 19,
+            "avg": 21.5
+          },
+          {
+            "team": "Ravens",
+            "rank": 23,
+            "prev": 24,
+            "avg": 23.0
+          },
+          {
+            "team": "Eagles",
+            "rank": 24,
+            "prev": 22,
+            "avg": 24.0
+          },
+          {
+            "team": "Jets",
+            "rank": 25,
+            "prev": 25,
+            "avg": 25.0
+          },
+          {
+            "team": "Cardinals",
+            "rank": 26,
+            "prev": 29,
+            "avg": 26.75
+          },
+          {
+            "team": "Falcons",
+            "rank": 27,
+            "prev": 26,
+            "avg": 27.0
+          },
+          {
+            "team": "Saints",
+            "rank": 28,
+            "prev": 27,
+            "avg": 27.25
+          },
+          {
+            "team": "Titans",
+            "rank": 29,
+            "prev": 30,
+            "avg": 27.75
+          },
+          {
+            "team": "Colts",
+            "rank": 30,
+            "prev": 28,
+            "avg": 30.0
+          },
+          {
+            "team": "Dolphins",
+            "rank": 31,
+            "prev": 31,
+            "avg": 31.25
+          },
+          {
+            "team": "Chargers",
+            "rank": 32,
+            "prev": 32,
+            "avg": 31.75
+          }
+        ]
+      }
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Barnes ties Raptors record with 54; Curry hits for 47 in his return; NBA Cup semifinals tonight",
+      "stories": [
+        {
+          "headline": "Barnes scores 54, ties Raptors record",
+          "summary": "Scottie Barnes had 54 points, 7 rebounds and 7 assists in a 117-111 win over Charlotte, matching Fred VanVleet's franchise mark. He made 23 field goals, only one of them a 3, and missed a free throw with 2.3 seconds left that would have broken the record. It is the highest-scoring game in the league this season, two more than Victor Wembanyama's 52 on Nov. 4.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50719275/scottie-barnes-ties-raptors-record-54-points-win"
+        },
+        {
+          "headline": "Curry returns with 47 as Warriors edge Pelicans",
+          "summary": "Stephen Curry, back after nine games out with a right oblique injury, hit his first seven 3-pointers and finished 9 of 12 from deep in a 120-119 win in New Orleans. Golden State erased a seven-point fourth-quarter deficit and Charles Bassey's late layup decided it. Jalen Green had 19 in his first game for the Pelicans, who fell to 7-17.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401937106"
+        },
+        {
+          "headline": "NBA Cup semifinals tonight: Celtics at Hawks, Spurs at Grizzlies",
+          "summary": "Boston plays at Atlanta at 7 p.m. ET and San Antonio visits Memphis at 9:30 p.m. ET, both on Prime Video. The Celtics and Grizzlies won road quarterfinals Saturday; the Spurs and Hawks advanced Friday. The winners meet in the final at Hinkle Fieldhouse in Indianapolis.",
+          "source": "Yardbarker",
+          "url": "https://www.yardbarker.com/nba/articles/2026_nba_cup_quarterfinals_celtics_grizzlies_advance_to_semifinals/s1_17702_44672090"
+        },
+        {
+          "headline": "Haliburton scores season-high 33 in 21 minutes as Pacers rout Heat",
+          "summary": "Tyrese Haliburton went 11 of 15 with six 3s as Indiana beat Miami 138-110 and shot 20 of 37 from deep. It is the Pacers' third straight win, their best streak of the season, though they are still 9-14. Miami played without Giannis Antetokounmpo (left toe) and lost Klay Thompson to a rolled left ankle.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401937103"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Heat",
+          "awayScore": 110,
+          "home": "Pacers",
+          "homeScore": 138,
+          "note": ""
+        },
+        {
+          "away": "Nets",
+          "awayScore": 118,
+          "home": "Bulls",
+          "homeScore": 91,
+          "note": "Upset"
+        },
+        {
+          "away": "Warriors",
+          "awayScore": 120,
+          "home": "Pelicans",
+          "homeScore": 119,
+          "note": "Close"
+        },
+        {
+          "away": "Hornets",
+          "awayScore": 111,
+          "home": "Raptors",
+          "homeScore": 117,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Scottie Barnes",
+          "team": "Raptors",
+          "line": "54 PTS · 7 REB · 7 AST · 23-38 FG",
+          "note": "Tied VanVleet's franchise record and set Raptors marks for field goals and paint points."
+        },
+        {
+          "name": "Stephen Curry",
+          "team": "Warriors",
+          "line": "47 PTS · 2 REB · 3 AST · 14-21 FG",
+          "note": "Made 9 of 12 3s in his first game back from an oblique injury."
+        },
+        {
+          "name": "Tyrese Haliburton",
+          "team": "Pacers",
+          "line": "33 PTS · 3 REB · 4 AST · 11-15 FG",
+          "note": "Season high in 21 minutes, with six 3-pointers."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Kings waived F/C Mason Plumlee.",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/mason-plumlee-waived-by-kings"
+        }
+      ],
+      "powerRankings": {
+        "sources": [
+          "NBA.com (2026-12-07)",
+          "NBC Sports (2026-12-07)",
+          "ESPN (2026-12-02)",
+          "CBS Sports (2026-12-02)"
+        ],
+        "teams": [
+          {
+            "team": "Spurs",
+            "rank": 1,
+            "prev": 1,
+            "avg": 1.0
+          },
+          {
+            "team": "Rockets",
+            "rank": 2,
+            "prev": 5,
+            "avg": 2.0
+          },
+          {
+            "team": "Timberwolves",
+            "rank": 3,
+            "prev": 3,
+            "avg": 4.0
+          },
+          {
+            "team": "Lakers",
+            "rank": 4,
+            "prev": 2,
+            "avg": 4.25
+          },
+          {
+            "team": "Heat",
+            "rank": 5,
+            "prev": 7,
+            "avg": 5.5
+          },
+          {
+            "team": "76ers",
+            "rank": 6,
+            "prev": 4,
+            "avg": 5.5
+          },
+          {
+            "team": "Hawks",
+            "rank": 7,
+            "prev": 9,
+            "avg": 7.75
+          },
+          {
+            "team": "Grizzlies",
+            "rank": 8,
+            "prev": 10,
+            "avg": 8.25
+          },
+          {
+            "team": "Trail Blazers",
+            "rank": 9,
+            "prev": 8,
+            "avg": 8.5
+          },
+          {
+            "team": "Pistons",
+            "rank": 10,
+            "prev": 13,
+            "avg": 9.5
+          },
+          {
+            "team": "Celtics",
+            "rank": 11,
+            "prev": 11,
+            "avg": 10.25
+          },
+          {
+            "team": "Knicks",
+            "rank": 12,
+            "prev": 6,
+            "avg": 12.25
+          },
+          {
+            "team": "Nuggets",
+            "rank": 13,
+            "prev": 12,
+            "avg": 14.0
+          },
+          {
+            "team": "Mavericks",
+            "rank": 14,
+            "prev": 15,
+            "avg": 14.5
+          },
+          {
+            "team": "Magic",
+            "rank": 15,
+            "prev": 18,
+            "avg": 14.75
+          },
+          {
+            "team": "Thunder",
+            "rank": 16,
+            "prev": 14,
+            "avg": 16.5
+          },
+          {
+            "team": "Warriors",
+            "rank": 17,
+            "prev": 19,
+            "avg": 17.5
+          },
+          {
+            "team": "Raptors",
+            "rank": 18,
+            "prev": 20,
+            "avg": 18.5
+          },
+          {
+            "team": "Cavaliers",
+            "rank": 19,
+            "prev": 17,
+            "avg": 18.75
+          },
+          {
+            "team": "Bulls",
+            "rank": 20,
+            "prev": 24,
+            "avg": 19.5
+          },
+          {
+            "team": "Suns",
+            "rank": 21,
+            "prev": 16,
+            "avg": 19.75
+          },
+          {
+            "team": "Pacers",
+            "rank": 22,
+            "prev": 22,
+            "avg": 21.75
+          },
+          {
+            "team": "Wizards",
+            "rank": 23,
+            "prev": 21,
+            "avg": 22.75
+          },
+          {
+            "team": "Pelicans",
+            "rank": 24,
+            "prev": 23,
+            "avg": 24.25
+          },
+          {
+            "team": "Jazz",
+            "rank": 25,
+            "prev": 27,
+            "avg": 25.5
+          },
+          {
+            "team": "Nets",
+            "rank": 26,
+            "prev": 28,
+            "avg": 26.5
+          },
+          {
+            "team": "Clippers",
+            "rank": 27,
+            "prev": 25,
+            "avg": 26.75
+          },
+          {
+            "team": "Bucks",
+            "rank": 28,
+            "prev": 29,
+            "avg": 27.0
+          },
+          {
+            "team": "Hornets",
+            "rank": 29,
+            "prev": 26,
+            "avg": 28.25
+          },
+          {
+            "team": "Kings",
+            "rank": 30,
+            "prev": 30,
+            "avg": 29.75
+          }
+        ]
+      }
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Devils hang nine on the Rangers for an eighth straight win; Avalanche win eight in a row behind a debuting goalie",
+      "stories": [
+        {
+          "headline": "Devils score six in the second, rout Rangers 9-2 for eighth straight",
+          "summary": "Luke Evangelista had a goal and five assists, tying Kirk Muller's 1986 franchise record for points in a game, and Nico Hischier added two goals and three assists. New Jersey's nine goals matched a franchise record, and its 16 goals in two games is a team best. The Devils are 23-8-0; the Rangers, 15-13-2, are at Carolina tonight.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/new-jersey-devils-new-york-rangers-game-recap-december-7-2026"
+        },
+        {
+          "headline": "Avalanche win eighth straight as Nabokov wins NHL debut",
+          "summary": "Ilya Nabokov made 27 saves, plus four more in the shootout, and Cale Makar scored the only shootout goal in a 2-1 win on Long Island. Nazem Kadri scored for a fourth straight game. Colorado (20-7-3) can sweep a five-game road trip in St. Louis tonight, something it has done once before.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/colorado-avalanche-new-york-islanders-game-recap-december-7-2026"
+        },
+        {
+          "headline": "Hutson stretches point streak to seven; Canucks lose eighth straight",
+          "summary": "Cole Hutson had a goal and an assist as Washington won 4-2 in Vancouver. His seven-game streak, 13 points, is the longest by a rookie defenseman in Capitals history. Vancouver is 6-25-2 and 0-7-1 in its last eight.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/washington-capitals-vancouver-canucks-game-recap-december-7-2026"
+        },
+        {
+          "headline": "Blue Jackets blow two-goal lead, win in shootout anyway",
+          "summary": "Ilya Mikheyev scored twice in the third to erase a 2-0 Columbus lead, but Jet Greaves made 35 saves and Kent Johnson scored the lone shootout goal for a 3-2 win. Columbus (13-14-1) swept a four-game road trip. Tampa Bay played without Nikita Kucherov, Brandon Hagel, Anthony Cirelli, Pontus Holmberg and Sam O'Reilly.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/columbus-blue-jackets-tampa-bay-lightning-game-recap-december-7-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Avalanche",
+          "awayScore": 2,
+          "home": "Islanders",
+          "homeScore": 1,
+          "note": "SO"
+        },
+        {
+          "away": "Blue Jackets",
+          "awayScore": 3,
+          "home": "Lightning",
+          "homeScore": 2,
+          "note": "SO"
+        },
+        {
+          "away": "Devils",
+          "awayScore": 9,
+          "home": "Rangers",
+          "homeScore": 2,
+          "note": ""
+        },
+        {
+          "away": "Capitals",
+          "awayScore": 4,
+          "home": "Canucks",
+          "homeScore": 2,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Luke Evangelista",
+          "team": "Devils",
+          "line": "1 G · 5 A",
+          "note": "Six points tied the Devils' single-game record and are the most by any player this season."
+        },
+        {
+          "name": "Nico Hischier",
+          "team": "Devils",
+          "line": "2 G · 3 A",
+          "note": "Career-high five points extended his point streak to seven games."
+        },
+        {
+          "name": "Ilya Nabokov",
+          "team": "Avalanche",
+          "line": "27 SV · .964",
+          "note": "Won his NHL debut, then stopped all four shootout attempts."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Rangers sign F Vladimir Tarasenko to a one-year deal; he made his season debut Monday",
+          "url": "https://www.prohockeyrumors.com/2026/12/rangers-sign-vladimir-tarasenko.html"
+        },
+        {
+          "text": "Capitals activate D Rasmus Sandin off LTIR after April knee surgery",
+          "url": "https://www.prohockeyrumors.com/2026/12/injury-updates-sandin-faksa-canucks-lightning.html"
+        },
+        {
+          "text": "Canucks place D Zeev Buium (lower body) on IR, recall C Braeden Cootes",
+          "url": "https://www.prohockeyrumors.com/2026/12/canucks-recall-braeden-cootes-place-zeev-buium-on-ir.html"
+        },
+        {
+          "text": "Blackhawks place D Kevin Korchinski on IR, recall D Connor Mackey",
+          "url": "https://www.prohockeyrumors.com/2026/12/blackhawks-recall-connor-mackey-place-kevin-korchinski-on-ir.html"
+        },
+        {
+          "text": "Flames claim D Andreas Englund off waivers from Detroit, place F Brennan Othmann on IR",
+          "url": "https://www.prohockeyrumors.com/2026/12/flames-place-brennan-othmann-on-ir.html"
+        },
+        {
+          "text": "Blue Jackets sign 2025 fifth-rounder Owen Griffin to a three-year entry-level deal",
+          "url": "https://www.prohockeyrumors.com/2026/12/blue-jackets-sign-owen-griffin-to-entry-level-contract.html"
+        }
+      ],
+      "powerRankings": {
+        "sources": [
+          "NHL.com Super 16 (2026-12-03)",
+          "ESPN (2026-12-04)",
+          "Daily Faceoff (2026-12-07)"
+        ],
+        "teams": [
+          {
+            "team": "Hurricanes",
+            "rank": 1,
+            "prev": 1,
+            "avg": 1.0
+          },
+          {
+            "team": "Wild",
+            "rank": 2,
+            "prev": 2,
+            "avg": 2.33
+          },
+          {
+            "team": "Devils",
+            "rank": 3,
+            "prev": 3,
+            "avg": 2.67
+          },
+          {
+            "team": "Oilers",
+            "rank": 4,
+            "prev": 7,
+            "avg": 4.33
+          },
+          {
+            "team": "Avalanche",
+            "rank": 5,
+            "prev": 4,
+            "avg": 4.67
+          },
+          {
+            "team": "Senators",
+            "rank": 6,
+            "prev": 6,
+            "avg": 6.33
+          },
+          {
+            "team": "Golden Knights",
+            "rank": 7,
+            "prev": 9,
+            "avg": 7.33
+          },
+          {
+            "team": "Stars",
+            "rank": 8,
+            "prev": 5,
+            "avg": 8.0
+          },
+          {
+            "team": "Lightning",
+            "rank": 9,
+            "prev": 8,
+            "avg": 8.33
+          },
+          {
+            "team": "Panthers",
+            "rank": 10,
+            "prev": 11,
+            "avg": 10.0
+          },
+          {
+            "team": "Bruins",
+            "rank": 11,
+            "prev": 10,
+            "avg": 11.33
+          },
+          {
+            "team": "Predators",
+            "rank": 12,
+            "prev": 12,
+            "avg": 12.33
+          },
+          {
+            "team": "Canadiens",
+            "rank": 13,
+            "prev": 13,
+            "avg": 12.67
+          },
+          {
+            "team": "Mammoth",
+            "rank": 14,
+            "prev": 16,
+            "avg": 15.0
+          },
+          {
+            "team": "Islanders",
+            "rank": 15,
+            "prev": 15,
+            "avg": 15.33
+          },
+          {
+            "team": "Blues",
+            "rank": 16,
+            "prev": 17,
+            "avg": 15.67
+          },
+          {
+            "team": "Rangers",
+            "rank": 17,
+            "prev": 18,
+            "avg": 16.0
+          },
+          {
+            "team": "Jets",
+            "rank": 18,
+            "prev": 14,
+            "avg": 17.5
+          },
+          {
+            "team": "Capitals",
+            "rank": 19,
+            "prev": 22,
+            "avg": 18.5
+          },
+          {
+            "team": "Sabres",
+            "rank": 20,
+            "prev": 19,
+            "avg": 20.0
+          },
+          {
+            "team": "Ducks",
+            "rank": 21,
+            "prev": 24,
+            "avg": 21.5
+          },
+          {
+            "team": "Kraken",
+            "rank": 22,
+            "prev": 20,
+            "avg": 22.0
+          },
+          {
+            "team": "Kings",
+            "rank": 23,
+            "prev": 21,
+            "avg": 23.0
+          },
+          {
+            "team": "Maple Leafs",
+            "rank": 24,
+            "prev": 28,
+            "avg": 24.5
+          },
+          {
+            "team": "Blackhawks",
+            "rank": 25,
+            "prev": 26,
+            "avg": 26.5
+          },
+          {
+            "team": "Flyers",
+            "rank": 26,
+            "prev": 23,
+            "avg": 26.5
+          },
+          {
+            "team": "Flames",
+            "rank": 27,
+            "prev": 27,
+            "avg": 27.5
+          },
+          {
+            "team": "Blue Jackets",
+            "rank": 28,
+            "prev": 31,
+            "avg": 28.0
+          },
+          {
+            "team": "Sharks",
+            "rank": 29,
+            "prev": 29,
+            "avg": 28.0
+          },
+          {
+            "team": "Penguins",
+            "rank": 30,
+            "prev": 30,
+            "avg": 29.0
+          },
+          {
+            "team": "Red Wings",
+            "rank": 31,
+            "prev": 25,
+            "avg": 29.5
+          },
+          {
+            "team": "Canucks",
+            "rank": 32,
+            "prev": 32,
+            "avg": 32.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Lockout hits one week with no progress",
+      "stories": [
+        {
+          "headline": "One week into the lockout, no movement",
+          "summary": "The CBA expired Dec. 2 and owners locked players out; a week later there has been no further bargaining progress, and both sides are preparing for a long fight. MLBPA interim executive director Bruce Meyer said players want a more detailed breakdown of how owners would share revenue, and warned that owners who underestimate players' resolve \"are making a serious misjudgment.\" Per ESPN's Jeff Passan, the union's war chest could pay players $225,000 a year through 2028.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/no-additional-cba-progress-one-235915938.html"
+        },
+        {
+          "headline": "Winter Meetings canceled",
+          "summary": "The Winter Meetings were set to open Monday in San Diego but were officially canceled because of the lockout. The week usually brings a rush of signings and trades and ends with the Rule 5 draft. This year baseball is closed for business, and ESPN warns the stoppage could cost games next season.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/mlb/story/_/id/50686278/winter-meetings-deals-moments-stories-lockout"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Red Sox signed RHP Nash Walters to a minor league deal with a spring training invite",
+          "url": "https://www.essentiallysports.com/mlb-baseball-news-red-sox-find-a-lockout-loophole-add-two-pitchers-with-spring-training-invites/"
+        }
+      ]
+    }
+  ]
+}

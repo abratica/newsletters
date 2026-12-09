@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-09",
+  "headline": "Wembanyama scores 35, Spurs return to NBA Cup final",
+  "ticker": [
+    "Spurs 109, Grizzlies 91",
+    "Blues 5, Avalanche 2",
+    "Oilers 5, Wild 1",
+    "Van Ginkel out for season",
+    "MLB talks resume Thursday"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "Wembanyama scores 35, Spurs return to NBA Cup final",
+      "summary": "Victor Wembanyama had 35 points, 14 rebounds and 3 blocks as San Antonio beat Memphis 109-91 in the second semifinal. The Spurs reach the Cup final for the second straight season and face Boston on Friday at 8 p.m. ET in Indianapolis. Dylan Harper left in the first quarter with a right ankle injury (X-rays negative), and Keldon Johnson left with a right hamstring issue.",
+      "source": "NBA.com",
+      "url": "https://www.nba.com/news/4-takeaways-spurs-grizzlies-emirates-nba-cup-semifinals"
+    },
+    {
+      "league": "nhl",
+      "headline": "Blues end Avalanche's winning streak at eight",
+      "summary": "Jimmy Snuggerud scored twice and Robert Thomas had three assists in a 5-2 St. Louis win. Joel Hofer made 43 saves as Colorado outshot the Blues 45-16. The Avalanche, playing without Nathan MacKinnon, had outscored opponents 36-13 during the streak.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/colorado-avalanche-st-louis-blues-game-recap-december-8-2026"
+    },
+    {
+      "league": "nfl",
+      "headline": "Jerry Jones says he won't fire Schottenheimer",
+      "summary": "After Monday's 36-10 loss in Seattle, Cowboys owner Jerry Jones said he will not fire coach Brian Schottenheimer during the Week 14 bye. \"Just because I won't. Period,\" Jones said. Next Gen Stats gives Dallas a 4% chance of making the playoffs.",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/cowboys-owner-jerry-jones-says-he-won-t-make-coaching-change-after-loss-to-seahawks"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Vikings lose sack leader Van Ginkel for the season; Jones stands by Schottenheimer",
+      "stories": [
+        {
+          "headline": "Vikings LB Andrew Van Ginkel out for season",
+          "summary": "Van Ginkel will have season-ending shoulder surgery, coach Kevin O'Connell confirmed Tuesday. He was hurt in Sunday's win over Carolina and leads the team with 10 sacks. Minnesota, 9-3, loses its top pass rusher for the stretch run.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-8"
+        },
+        {
+          "headline": "Jerry Jones says he won't fire Schottenheimer",
+          "summary": "After Monday's 36-10 loss in Seattle, Cowboys owner Jerry Jones said he will not fire coach Brian Schottenheimer during the Week 14 bye. \"Just because I won't. Period,\" Jones said. Next Gen Stats gives Dallas a 4% chance of making the playoffs.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/cowboys-owner-jerry-jones-says-he-won-t-make-coaching-change-after-loss-to-seahawks"
+        },
+        {
+          "headline": "Manning, Roethlisberger, Gronkowski advance in Hall of Fame vote",
+          "summary": "They are among 25 players still alive for the Pro Football Hall of Fame Class of 2027. Adrian Peterson, Antonio Brown and Richard Sherman advanced in their first year of eligibility. The list gets cut to 13 in about three weeks.",
+          "source": "NFL.com (AP)",
+          "url": "https://www.nfl.com/news/eli-manning-ben-roethlisberger-rob-gronkowski-advance-pro-football-hall-of-fame-voting"
+        },
+        {
+          "headline": "Seahawks add Joe Mixon to practice squad",
+          "summary": "Mixon, a two-time Pro Bowl running back, is signing with Seattle's practice squad, ESPN reported. He has not played since the 2024 season. The Seahawks also hosted Elijah Mitchell for a visit.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-8"
+        },
+        {
+          "headline": "McCarthy: Steelers built for December",
+          "summary": "Mike McCarthy said the 8-4 Steelers are entering \"our time of year\" after the win over Houston put them back atop the AFC North. Pittsburgh plays at Jacksonville on Monday night. Next Gen Stats gives the Steelers an 85% chance at the playoffs.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/mike-mccarthy-says-steelers-entering-our-time-of-year"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Vikings LB Andrew Van Ginkel to have season-ending shoulder surgery",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-8"
+        },
+        {
+          "text": "Seahawks signing RB Joe Mixon to the practice squad (per ESPN)",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-8"
+        },
+        {
+          "text": "Browns place LB Carson Schwesinger on IR (fractured tibia and fibula)",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-8"
+        },
+        {
+          "text": "Bears waive CB Tyrique Stevenson, promote DB Isaac Yiadom",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-8"
+        },
+        {
+          "text": "Packers release G Mekhi Becton",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-8"
+        },
+        {
+          "text": "Rams sign P Bryce Baringer off the Giants' practice squad",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-8"
+        },
+        {
+          "text": "Chiefs designate CB L'Jarius Sneed to return from IR",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-8"
+        },
+        {
+          "text": "Dolphins place CB Chris Johnson, TE Seydou Traore, Edge Rodney McGraw and P Bradley Pinion on IR",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-8"
+        },
+        {
+          "text": "49ers place S Malik Mustapha on IR",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-8"
+        },
+        {
+          "text": "Colts claim OT Easton Kilty off waivers from the Saints, release WR Nick Westbrook-Ikhine",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-8"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Spurs and Celtics win Cup semifinals and meet for the title Friday in Indianapolis",
+      "stories": [
+        {
+          "headline": "Wembanyama scores 35, Spurs return to NBA Cup final",
+          "summary": "Victor Wembanyama had 35 points, 14 rebounds and 3 blocks as San Antonio beat Memphis 109-91 in the second semifinal. The Spurs reach the Cup final for the second straight season and face Boston on Friday at 8 p.m. ET in Indianapolis. Dylan Harper left in the first quarter with a right ankle injury (X-rays negative), and Keldon Johnson left with a right hamstring issue.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/4-takeaways-spurs-grizzlies-emirates-nba-cup-semifinals"
+        },
+        {
+          "headline": "Celtics beat Hawks to reach NBA Cup final",
+          "summary": "Boston won 111-97 in Atlanta behind 33 points and 10 rebounds from Jayson Tatum, who made 7 of 11 3-pointers. The Celtics held the Hawks to 14 points in the fourth quarter. They play the Spurs for the Cup on Friday.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/celtics-beat-hawks-111-97-023911526.html"
+        },
+        {
+          "headline": "Wizards expected to trade Anthony Davis",
+          "summary": "ESPN's Shams Charania reported that Washington and Davis are not expected to discuss an extension and will likely pursue a trade before the Feb. 11 deadline. The Warriors, Raptors and Hawks are reported as the leading suitors. Davis is averaging 25.6 points and 10.6 rebounds in 20 games.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/article/wizards-expected-to-trade-anthony-davis-by-deadline-warriors-raptors-and-hawks-reportedly-leading-suitors-215730435.html"
+        },
+        {
+          "headline": "Pelicans not shopping Zion, open to offers on others",
+          "summary": "New Orleans is not engaging in trade talks on Zion Williamson but is open to offers on Trey Murphy III, Herbert Jones, Jordan Poole and Bennedict Mathurin. That sets the Pelicans up as sellers ahead of the Dec. 15 trade-eligibility date.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/pelicans-not-engaging-in-zion-trade-talks-open-to-offers-on-several-others.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Celtics",
+          "awayScore": 111,
+          "home": "Hawks",
+          "homeScore": 97,
+          "note": ""
+        },
+        {
+          "away": "Spurs",
+          "awayScore": 109,
+          "home": "Grizzlies",
+          "homeScore": 91,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Victor Wembanyama",
+          "team": "Spurs",
+          "line": "35 PTS · 14 REB · 1 AST · 11-24 FG",
+          "note": "Added 3 blocks and made 9 of 11 free throws to send San Antonio to the Cup final."
+        },
+        {
+          "name": "Jayson Tatum",
+          "team": "Celtics",
+          "line": "33 PTS · 10 REB · 3 AST · 10-17 FG",
+          "note": "Made 7 of 11 3s in the semifinal win in Atlanta."
+        },
+        {
+          "name": "Onyeka Okongwu",
+          "team": "Hawks",
+          "line": "19 PTS · 14 REB · 8 AST",
+          "note": "Led Atlanta in rebounds and assists in the loss."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Wizards sign F John Ukomadu to a two-way contract, waive G Reece Beekman",
+          "url": "https://www.espn.com/nba/transactions"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Blues snap Colorado's eight-game streak; Oilers beat Wild in a meeting of the West's top two",
+      "stories": [
+        {
+          "headline": "Blues end Avalanche's winning streak at eight",
+          "summary": "Jimmy Snuggerud scored twice and Robert Thomas had three assists in a 5-2 St. Louis win. Joel Hofer made 43 saves as Colorado outshot the Blues 45-16. The Avalanche, playing without Nathan MacKinnon, had outscored opponents 36-13 during the streak.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/colorado-avalanche-st-louis-blues-game-recap-december-8-2026"
+        },
+        {
+          "headline": "Oilers beat Wild in meeting of West's top two",
+          "summary": "Connor McDavid scored, and Mathieu Joseph and Colton Dach each had a goal and an assist in a 5-1 win in Minnesota. It is Edmonton's fifth straight win. McDavid extended his point streak to nine games.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/edmonton-oilers-minnesota-wild-game-recap-december-8-2026"
+        },
+        {
+          "headline": "Sharks rally from 3-0 down, beat Kraken in OT",
+          "summary": "Will Smith scored 3:53 into overtime for a 5-4 San Jose win after the Sharks trailed 3-0 in the first and 4-2 in the third. Tyler Toffoli scored twice and Macklin Celebrini had three assists. Seattle has two wins in its last six.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/seattle-kraken-san-jose-sharks-game-recap-december-8-2026"
+        },
+        {
+          "headline": "Hurricanes shut out Rangers 6-0",
+          "summary": "Pyotr Kochetkov made 14 saves for his third shutout of the season. Carolina improved to 23-4-3. The Rangers played without Mika Zibanejad, who was away for the birth of his child.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/new-york-rangers-carolina-hurricanes-game-recap-december-8-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Golden Knights",
+          "awayScore": 5,
+          "home": "Canadiens",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Ducks",
+          "awayScore": 1,
+          "home": "Senators",
+          "homeScore": 6,
+          "note": ""
+        },
+        {
+          "away": "Bruins",
+          "awayScore": 3,
+          "home": "Panthers",
+          "homeScore": 7,
+          "note": ""
+        },
+        {
+          "away": "Rangers",
+          "awayScore": 0,
+          "home": "Hurricanes",
+          "homeScore": 6,
+          "note": ""
+        },
+        {
+          "away": "Flyers",
+          "awayScore": 3,
+          "home": "Jets",
+          "homeScore": 4,
+          "note": "Close"
+        },
+        {
+          "away": "Blackhawks",
+          "awayScore": 3,
+          "home": "Penguins",
+          "homeScore": 5,
+          "note": ""
+        },
+        {
+          "away": "Avalanche",
+          "awayScore": 2,
+          "home": "Blues",
+          "homeScore": 5,
+          "note": ""
+        },
+        {
+          "away": "Predators",
+          "awayScore": 5,
+          "home": "Flames",
+          "homeScore": 6,
+          "note": "Close"
+        },
+        {
+          "away": "Oilers",
+          "awayScore": 5,
+          "home": "Wild",
+          "homeScore": 1,
+          "note": ""
+        },
+        {
+          "away": "Kraken",
+          "awayScore": 4,
+          "home": "Sharks",
+          "homeScore": 5,
+          "note": "OT"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Joel Hofer",
+          "team": "Blues",
+          "line": "43 SV · .956",
+          "note": "Faced 45 shots and ended Colorado's eight-game winning streak."
+        },
+        {
+          "name": "Atley Calvert",
+          "team": "Penguins",
+          "line": "2 G · 1 A",
+          "note": "His first two NHL goals led Pittsburgh to a third straight win."
+        },
+        {
+          "name": "Mark Stone",
+          "team": "Golden Knights",
+          "line": "1 G · 2 A",
+          "note": "Three points in his return from a four-game absence."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Maple Leafs place F Gavin McKenna (upper body) on IR",
+          "url": "https://www.prohockeyrumors.com/2026/12/maple-leafs-gavin-mckenna-dealing-with-upper-body-injury.html"
+        },
+        {
+          "text": "Predators acquire F Nino Niederreiter from the Jets for D Ilya Lyubushkin",
+          "url": "https://www.prohockeyrumors.com/2026/12/predators-jets-swap-nino-niederreiter-ilya-lyubushkin.html"
+        },
+        {
+          "text": "Devils place D Brett Pesce (fractured throat) and F Amadeus Lombardi on IR, recall three from Utica",
+          "url": "https://www.prohockeyrumors.com/2026/12/eastern-conference-notes-devils-lightning-bruins.html"
+        },
+        {
+          "text": "Rangers place F Eeli Tolvanen on IR",
+          "url": "https://www.prohockeyrumors.com/2026/12/rangers-place-eeli-tolvanen-on-ir-mika-zibanejad-out.html"
+        },
+        {
+          "text": "Senators place D Tomas Hamara on unconditional waivers to terminate his contract",
+          "url": "https://www.prohockeyrumors.com/2026/12/senators-place-tomas-hamara-on-unconditional-waivers.html"
+        },
+        {
+          "text": "Flyers G Dan Vladar out 2-4 weeks",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-8-2026"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Lockout talks resume Thursday",
+      "stories": [
+        {
+          "headline": "MLB and players to resume talks Thursday",
+          "summary": "The league and the union will meet again Thursday, Dec. 10, according to USA Today's Bob Nightengale and ESPN's Alden González, with a second session set for Dec. 17. The sides remain far apart. Every league proposal has included a salary cap, and none of the union's has.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/mlb-mlbpa-will-reportedly-resume-negotiations-thursday.html"
+        }
+      ],
+      "moves": [
+        {
+          "text": "LHP Jared Shuster signs a one-year deal with NPB's Yakult Swallows",
+          "url": "https://www.mlbtraderumors.com/2026/12/jared-shuster-signs-japan-yakult-swallows.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-10",
+  "headline": "NFL suspends Tyreek Hill for rest of season and playoffs",
+  "ticker": [
+    "NFL suspends Tyreek Hill",
+    "Devils 7, Red Wings 1",
+    "Stars 3, Maple Leafs 0",
+    "Falcons put Penix on IR",
+    "Kings 6, Sharks 3"
+  ],
+  "top": [
+    {
+      "league": "nfl",
+      "headline": "NFL suspends Tyreek Hill for rest of season and playoffs",
+      "summary": "The league suspended Hill on Wednesday for violating the personal conduct policy, after a Miami civil jury in October found him liable on two battery counts against his estranged wife. Hill, a free agent since Miami released him in February, can sign with a team but can't take part in team activities until after the Super Bowl. The NFL warned that another violation could bring further discipline, including possible banishment.",
+      "source": "AP",
+      "url": "https://www.fox5vegas.com/2026/12/09/nfl-suspends-tyreek-hill-remainder-2026-regular-season-playoffs/"
+    },
+    {
+      "league": "nhl",
+      "headline": "Hischier hat trick pushes Devils' win streak to nine",
+      "summary": "Nico Hischier scored three times in a 7-1 home win over Detroit. It is New Jersey's ninth straight win, the club's longest run since a 13-game streak in 2022-23. The Devils (24-8-0) have scored seven or more in three straight games for the first time in franchise history.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/detroit-red-wings-new-jersey-devils-game-recap-december-9-2026"
+    },
+    {
+      "league": "nfl",
+      "headline": "Falcons put Penix on IR with shoulder injury",
+      "summary": "Atlanta placed QB Michael Penix Jr. on injured reserve with a left throwing-shoulder injury from Sunday's loss to the Lions. He won't need surgery but can't return before the final week of the regular season. Andy Dalton starts Sunday against the Browns.",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/falcons-michael-penix-jr-shoulder-injured-reserve"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Tyreek Hill suspended through the playoffs; Penix lands on IR",
+      "stories": [
+        {
+          "headline": "NFL suspends Tyreek Hill for rest of season and playoffs",
+          "summary": "The league suspended Hill on Wednesday for violating the personal conduct policy, after a Miami civil jury in October found him liable on two battery counts against his estranged wife. Hill, a free agent since Miami released him in February, can sign with a team but can't take part in team activities until after the Super Bowl. The NFL warned that another violation could bring further discipline, including possible banishment.",
+          "source": "AP",
+          "url": "https://www.fox5vegas.com/2026/12/09/nfl-suspends-tyreek-hill-remainder-2026-regular-season-playoffs/"
+        },
+        {
+          "headline": "Falcons put Penix on IR with shoulder injury",
+          "summary": "Atlanta placed QB Michael Penix Jr. on injured reserve with a left throwing-shoulder injury from Sunday's loss to the Lions. He won't need surgery but can't return before the final week of the regular season. Andy Dalton starts Sunday against the Browns.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/falcons-michael-penix-jr-shoulder-injured-reserve"
+        },
+        {
+          "headline": "Gibbs misses practice; Sewell headed to IR",
+          "summary": "Lions RB Jahmyr Gibbs didn't practice Wednesday with a right ankle sprain from the win over Atlanta. Dan Campbell said Gibbs 'felt better' but wouldn't predict his status for Sunday against the Titans. Campbell also said OT Penei Sewell is going on injured reserve and could be back in about six weeks.",
+          "source": "National Football Post",
+          "url": "https://www.nationalfootballpost.com/2026/12/09/lions-rb-jahmyr-gibbs-ankle-sits-out-wednesday"
+        },
+        {
+          "headline": "Dolphins activate QB Malik Willis from IR",
+          "summary": "Miami activated Willis after he missed four games with a core muscle injury. The team has said Willis gets the starting job back from Kyle McCord when he's healthy.",
+          "source": "theScore",
+          "url": "https://www.thescore.com/nfl/news/3678390/dolphins-open-practice-window-for-willis"
+        }
+      ],
+      "moves": [
+        {
+          "text": "NFL suspends free agent WR Tyreek Hill for the rest of the 2026 season and playoffs",
+          "url": "https://www.fox5vegas.com/2026/12/09/nfl-suspends-tyreek-hill-remainder-2026-regular-season-playoffs/"
+        },
+        {
+          "text": "Falcons place QB Michael Penix Jr. on IR, activate DE Samson Ebukam, sign LB Jamal Hill off the Jaguars' practice squad",
+          "url": "https://nfltraderumors.co/nfl-transactions-wednesday-12-9-2/"
+        },
+        {
+          "text": "Dolphins activate QB Malik Willis from IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-wednesday-12-9-2/"
+        },
+        {
+          "text": "Texans place RB David Montgomery on IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-wednesday-12-9-2/"
+        },
+        {
+          "text": "49ers promote WR Brandin Cooks from the practice squad, place DT C.J. West on IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-wednesday-12-9-2/"
+        },
+        {
+          "text": "Seahawks place G Anthony Bradford and RB Jadarian Price on IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-wednesday-12-9-2/"
+        },
+        {
+          "text": "Ravens activate K Tyler Loop from IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-wednesday-12-9-2/"
+        },
+        {
+          "text": "Lions OT Penei Sewell headed to IR, per Dan Campbell",
+          "url": "https://www.nationalfootballpost.com/2026/12/09/lions-rb-jahmyr-gibbs-ankle-sits-out-wednesday"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "No games Wednesday; Spurs and Celtics play for the Cup on Friday",
+      "stories": [
+        {
+          "headline": "Spurs, Celtics set for NBA Cup final in Indianapolis",
+          "summary": "San Antonio and Boston meet Friday at 8 p.m. ET at Hinkle Fieldhouse. Both went 3-1 in group play and advanced as wild cards; in the first three Cups, no wild card had won a knockout game. The Spurs lost last year's final to the Knicks.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/starting-5-december-9-2026"
+        },
+        {
+          "headline": "Kawhi Leonard: no timetable, not back before Dec. 26",
+          "summary": "In his first comments since his knee injury, the Raptors forward said he has no timetable and doesn't expect to play before Toronto visits Orlando on Dec. 26. Leonard has been out since late October, and Scottie Barnes has carried the scoring load.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/leonard-says-not-playing-is-frustrating-in-first-comments-since-injury"
+        },
+        {
+          "headline": "Jalen Brunson named TIME's Athlete of the Year",
+          "summary": "TIME honored the Knicks guard and 2026 Finals MVP for his impact on New York and beyond.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/jalen-brunson-named-time-2026-athlete-of-the-year"
+        }
+      ],
+      "moves": []
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Devils win nine straight behind a Hischier hat trick; Oettinger gets his sixth shutout",
+      "stories": [
+        {
+          "headline": "Hischier hat trick pushes Devils' win streak to nine",
+          "summary": "Nico Hischier scored three times in a 7-1 home win over Detroit. It is New Jersey's ninth straight win, the club's longest run since a 13-game streak in 2022-23. The Devils (24-8-0) have scored seven or more in three straight games for the first time in franchise history.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/detroit-red-wings-new-jersey-devils-game-recap-december-9-2026"
+        },
+        {
+          "headline": "Oettinger's NHL-best sixth shutout blanks Maple Leafs",
+          "summary": "Jake Oettinger made 30 saves in Dallas' 3-0 win. His sixth shutout leads the league and tops his previous career high of five. Toronto (11-16-5) has lost three straight.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/toronto-maple-leafs-dallas-stars-game-recap-december-9-2026"
+        },
+        {
+          "headline": "Byfield, Laferriere score twice as Kings beat Sharks",
+          "summary": "Quinton Byfield and Alex Laferriere each had two goals and an assist in a 6-3 Los Angeles win. The Kings (13-13-2) have won six of seven. San Jose was on the second half of a back-to-back.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/san-jose-sharks-los-angeles-kings-game-recap-december-9-2026"
+        },
+        {
+          "headline": "Hurricanes stay No. 1 in NHL.com Super 16",
+          "summary": "Carolina (23-4-3) holds the top spot, with New Jersey second and Edmonton third. The writeup flags the Devils' penalty kill, 28th in the league, as a concern.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/topic/super-16/super-16-nhl-power-rankings-december-10-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Red Wings",
+          "awayScore": 1,
+          "home": "Devils",
+          "homeScore": 7,
+          "note": ""
+        },
+        {
+          "away": "Maple Leafs",
+          "awayScore": 0,
+          "home": "Stars",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Sharks",
+          "awayScore": 3,
+          "home": "Kings",
+          "homeScore": 6,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Nico Hischier",
+          "team": "Devils",
+          "line": "3 G",
+          "note": "His third career hat trick extended his point streak to eight games and the Devils' win streak to nine."
+        },
+        {
+          "name": "Jake Oettinger",
+          "team": "Stars",
+          "line": "30 SV · 1.000",
+          "note": "League-leading sixth shutout, a new career high."
+        },
+        {
+          "name": "Quinton Byfield",
+          "team": "Kings",
+          "line": "2 G · 1 A",
+          "note": "The Kings have won six of their last seven."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Maple Leafs place F Gavin McKenna (upper body) on IR retroactive to Dec. 3, recall D Noah Chadwick and F Luke Haymes",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-9-2026"
+        },
+        {
+          "text": "Canucks D Zeev Buium (lower body) won't return this month, per GM Ryan Johnson",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-9-2026"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Lockout talks resume as TV-deal stakes come into focus",
+      "stories": [
+        {
+          "headline": "Why MLB's TV deals loom over the lockout",
+          "summary": "ESPN reports that if 60 or more regular-season games are missed, MLB's national TV deals extend through 2029, delaying a new deal by a year. League sources say MLB needs a 102-game season to satisfy those deals. Rob Manfred said the TV provision won't drive the league's bargaining position.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/mlb/story/_/id/50722858/lockout-tv-rights-deal-2027-season"
+        },
+        {
+          "headline": "Rule 5 minor league phase held; MLB phase postponed",
+          "summary": "The minor league phase of the Rule 5 Draft went ahead remotely Wednesday. The major league portion was postponed because of the lockout.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/minor-league-rule-5-draft-results.html"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Astros acquire $250K in international bonus pool money from the Guardians for RHP Michael Knorr",
+          "url": "https://www.mlbtraderumors.com/2026/12/astros-acquire-international-bonus-money-from-guardians.html"
+        },
+        {
+          "text": "Blue Jays sign LHP Thomas Pannone and INF Jacob Amaya to minor league deals",
+          "url": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-thomas-pannone-jacob-amaya-to-minor-league-deals.html"
+        },
+        {
+          "text": "Phillies re-sign LHP Kirby Snead to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/phillies-re-sign-kirby-snead-to-minor-league-deal.html"
+        },
+        {
+          "text": "KBO's Samsung Lions re-sign LHP Jack O'Loughlin",
+          "url": "https://www.mlbtraderumors.com/2026/12/kbos-samsung-lions-re-sign-jack-oloughlin.html"
+        },
+        {
+          "text": "NPB's Orix Buffaloes re-sign RHPs Andrés Machado and Anderson Espinoza",
+          "url": "https://www.mlbtraderumors.com/2026/12/orix-buffaloes-resign-andres-machado-anderson-espinoza.html"
+        }
+      ]
+    }
+  ]
+}

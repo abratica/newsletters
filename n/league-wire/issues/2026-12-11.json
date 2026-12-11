@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-11",
+  "headline": "Nets, Pelicans agree to Murphy-Porter trade",
+  "ticker": [
+    "Nets, Pelicans agree to trade",
+    "Union rejects MLB proposal",
+    "Jazz 120, Lakers 119",
+    "Oilers 3, Sabres 1",
+    "Ducks 4, Canadiens 3 (OT)"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "Nets, Pelicans agree to Murphy-Porter trade",
+      "summary": "Sources told ESPN the Nets are sending Michael Porter Jr., Terance Mann, two first-round picks and two second-round picks to New Orleans for Trey Murphy III and Jordan Poole. The deal came together after the teams played in Brooklyn on Thursday, a 121-116 Nets overtime win. Brooklyn is 8-15 and New Orleans is 7-18.",
+      "source": "ESPN",
+      "url": "https://www.espn.com.au/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks"
+    },
+    {
+      "league": "mlb",
+      "headline": "Union rejects MLB plan for a shorter season and longer playoffs",
+      "summary": "MLB and the players union met Thursday in New York for the first time since the lockout began. The league proposed cutting the season from 162 to 154 games and making the Division Series best-of-seven, and the union rejected it. The session lasted under an hour, with no progress on the salary cap and floor. The sides meet again next week.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap"
+    },
+    {
+      "league": "nba",
+      "headline": "Wembanyama, Harper questionable for Cup final",
+      "summary": "The Spurs list Victor Wembanyama (left knee contusion) and Dylan Harper (right ankle sprain) as questionable for Friday's NBA Cup final. Harper left Tuesday's semifinal in the first quarter and didn't practice. Coach Mitch Johnson said San Antonio won't risk long-term health for one game. Tipoff is 8 p.m. ET at Hinkle Fieldhouse.",
+      "source": "NBC Sports",
+      "url": "https://www.nbcsports.com/nba/news/spurs-dylan-harper-ankle-victor-wembanyama-knee-contusion-questionable-for-nba-cup-final"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Vikings edge Patriots 10-9 on a late interception",
+      "stories": [
+        {
+          "headline": "Vikings survive three turnovers, edge Patriots 10-9",
+          "summary": "Jordan Mason's 3-yard run in the third quarter was the game's only touchdown, and rookie Jacob Thomas intercepted Tommy DeVito with 38 seconds left to seal it. Minnesota is 10-3 with three straight wins despite three Kirk Cousins turnovers. The Vikings trail Chicago (10-2) in the NFC North.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873109"
+        },
+        {
+          "headline": "Free agent DT Perrion Winfrey suspended at least one year",
+          "summary": "The NFL suspended Winfrey for at least one year, effective Oct. 6, 2026. He can apply for reinstatement on Oct. 6, 2027. The league didn't give a reason; Winfrey has been unsigned since Dallas released him in March.",
+          "source": "ESPN",
+          "url": "https://espn.com/nfl/story/_/id/50743259/dt-perrion-winfrey-suspended-nfl-least-one-year"
+        }
+      ],
+      "scores": [
+        { "away": "Vikings", "awayScore": 10, "home": "Patriots", "homeScore": 9, "note": "Close" }
+      ],
+      "standouts": [
+        { "name": "Justin Jefferson", "team": "Vikings", "line": "7-83-0", "note": "Minnesota's leading receiver left late after a hit from Kevin Byard and said afterward he was OK." },
+        { "name": "Jordan Mason", "team": "Vikings", "line": "12-38-1", "note": "His 3-yard run was the game's only touchdown and the winning score." },
+        { "name": "Andy Borregales", "team": "Patriots", "line": "3 FG · long 60", "note": "Scored all nine New England points; the 60-yarder was the longest field goal in Gillette Stadium history." }
+      ],
+      "moves": [
+        { "text": "NFL suspends free agent DT Perrion Winfrey for at least one year", "url": "https://espn.com/nfl/story/_/id/50743259/dt-perrion-winfrey-suspended-nfl-least-one-year" },
+        { "text": "Dolphins sign DB Tyrique Stevenson (waived by Bears)", "url": "https://nfltraderumors.co/dolphins-signing-db-tyrique-stevenson/" },
+        { "text": "Broncos waive WR Lil'Jordan Humphrey", "url": "https://nfltraderumors.co/nfl-transactions-thursday-12-10-2/" },
+        { "text": "Steelers designate CB Donte Kent to return from PUP", "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-10" },
+        { "text": "Eagles promote LB Mason Reiger from the practice squad", "url": "https://nfltraderumors.co/nfl-transactions-thursday-12-10-2/" },
+        { "text": "Steelers promote DB Sebastian Castro from the practice squad", "url": "https://nfltraderumors.co/nfl-transactions-thursday-12-10-2/" },
+        { "text": "Colts sign WR Nick Westbrook-Ikhine to the practice squad", "url": "https://nfltraderumors.co/nfl-transactions-thursday-12-10-2/" },
+        { "text": "Seahawks sign P Matt Haack to the practice squad", "url": "https://nfltraderumors.co/nfl-transactions-thursday-12-10-2/" }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Nets and Pelicans agree to a big trade; Cup final tonight with Wemby questionable",
+      "stories": [
+        {
+          "headline": "Nets, Pelicans agree to Murphy-Porter trade",
+          "summary": "Sources told ESPN the Nets are sending Michael Porter Jr., Terance Mann, two first-round picks and two second-round picks to New Orleans for Trey Murphy III and Jordan Poole. The deal came together after the teams played in Brooklyn on Thursday, a 121-116 Nets overtime win. Brooklyn is 8-15 and New Orleans is 7-18.",
+          "source": "ESPN",
+          "url": "https://www.espn.com.au/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks"
+        },
+        {
+          "headline": "Wembanyama, Harper questionable for Cup final",
+          "summary": "The Spurs list Victor Wembanyama (left knee contusion) and Dylan Harper (right ankle sprain) as questionable for Friday's NBA Cup final. Harper left Tuesday's semifinal in the first quarter and didn't practice. Coach Mitch Johnson said San Antonio won't risk long-term health for one game. Tipoff is 8 p.m. ET at Hinkle Fieldhouse.",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/nba/news/spurs-dylan-harper-ankle-victor-wembanyama-knee-contusion-questionable-for-nba-cup-final"
+        },
+        {
+          "headline": "Spurs lose Keldon Johnson for several weeks",
+          "summary": "Johnson was hurt on a layup attempt in Tuesday's semifinal win over Memphis and didn't return. Yahoo Sports describes it as a multi-week injury. San Antonio opened as a 2.5-point favorite for the final.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-dylan-harper-questionable-for-nba-cup-final-spurs-lose-keldon-johnson-to-multi-week-injury-180627965.html"
+        },
+        {
+          "headline": "Jazz stun Lakers without Doncic",
+          "summary": "Keyonte George hit a 3-pointer with 0.2 seconds left as Utah beat the Lakers 120-119 after trailing by 14 through three quarters. Lauri Markkanen scored 24 in his return from a broken hand. Luka Doncic sat with a right calf contusion that AP says will likely keep him out at least a week.",
+          "source": "AP",
+          "url": "https://www.wral.com/news/ap/b3829-keyonte-george-hits-3-with-0-2-seconds-remaining-as-jazz-rally-to-stun-lakers-120-119/"
+        },
+        {
+          "headline": "Kings rally for Woodson's first win",
+          "summary": "Sacramento trailed Minnesota by 14 entering the fourth and won 109-106 behind a 20-2 run. Rookie Darius Acuff Jr. scored 18 of his 29 in the quarter. It was the first win under interim coach Mike Woodson and ended a six-game skid; the Kings are 3-20.",
+          "source": "AP",
+          "url": "https://abcnews.com/Sports/wireStory/kings-rally-beat-timberwolves-109-106-3rd-victory-138839621"
+        }
+      ],
+      "scores": [
+        { "away": "Pelicans", "awayScore": 116, "home": "Nets", "homeScore": 121, "note": "OT" },
+        { "away": "Timberwolves", "awayScore": 106, "home": "Kings", "homeScore": 109, "note": "Upset" },
+        { "away": "Jazz", "awayScore": 120, "home": "Lakers", "homeScore": 119, "note": "Upset" },
+        { "away": "Pacers", "awayScore": 105, "home": "Wizards", "homeScore": 106, "note": "Upset" },
+        { "away": "Bulls", "awayScore": 106, "home": "Magic", "homeScore": 101, "note": "Upset" },
+        { "away": "Pistons", "awayScore": 110, "home": "76ers", "homeScore": 93, "note": "Upset" },
+        { "away": "Trail Blazers", "awayScore": 95, "home": "Mavericks", "homeScore": 129, "note": "Upset" },
+        { "away": "Nuggets", "awayScore": 117, "home": "Warriors", "homeScore": 142, "note": "Upset" },
+        { "away": "Knicks", "awayScore": 114, "home": "Hornets", "homeScore": 103, "note": "" },
+        { "away": "Raptors", "awayScore": 130, "home": "Bucks", "homeScore": 119, "note": "" },
+        { "away": "Cavaliers", "awayScore": 89, "home": "Heat", "homeScore": 139, "note": "" },
+        { "away": "Thunder", "awayScore": 123, "home": "Suns", "homeScore": 104, "note": "" },
+        { "away": "Rockets", "awayScore": 127, "home": "Clippers", "homeScore": 113, "note": "" }
+      ],
+      "standouts": [
+        { "name": "Darius Acuff Jr.", "team": "Kings", "line": "29 PTS · 8 REB · 7 AST", "note": "The rookie scored 18 in the fourth as Sacramento erased a 14-point deficit." },
+        { "name": "Cooper Flagg", "team": "Mavericks", "line": "25 PTS · 8 REB · 10 AST", "note": "Led a 129-95 rout of Portland that ended a three-game losing streak." },
+        { "name": "Anthony Davis", "team": "Wizards", "line": "15 PTS · 14 REB · 7 AST", "note": "Five blocks, including the final stop on Tyrese Haliburton, as Washington blocked 20 shots." }
+      ],
+      "moves": [
+        { "text": "Nets agree to trade Michael Porter Jr., Terance Mann, two firsts and two seconds to the Pelicans for Trey Murphy III and Jordan Poole (per ESPN sources)", "url": "https://www.espn.com.au/nba/story/_/id/50748959/sources-nets-acquiring-poole-murphy-pelicans-porter-two-1st-round-picks" }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "McDavid hits 20 goals as Oilers win sixth straight; Canucks drop ninth in a row",
+      "stories": [
+        {
+          "headline": "McDavid scores twice as Oilers win sixth straight",
+          "summary": "Connor McDavid scored 23 seconds in and added a power-play goal in a 3-1 win at Buffalo. It's his 20th goal, the 11th straight season he's reached that mark. He has a 10-game point streak and leads the NHL with 72 points in 34 games.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/recap/_/gameId/401892894"
+        },
+        {
+          "headline": "Canucks lose ninth straight, fall to 6-26-2",
+          "summary": "Nashville scored four times in the first period and won 5-1 in Vancouver. The NHL-worst Canucks have lost nine in a row. Ryan O'Reilly had two goals and an assist as the Predators ended a three-game skid.",
+          "source": "AP",
+          "url": "https://abcnews.com/Sports/wireStory/predators-beat-vancouver-5-1-nhl-worst-canucks-138838103"
+        },
+        {
+          "headline": "Senators win fourth straight; Hertl hurt for Vegas",
+          "summary": "Ottawa scored four unanswered goals to beat Vegas 5-2. Linus Ullmark improved to 17-3-0. Golden Knights forward Tomas Hertl left in the second period after a hit along the boards, with no update after the game.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/vegas-golden-knights-ottawa-senators-game-recap-december-10-2026"
+        },
+        {
+          "headline": "Blue Jackets beat Wild for fifth straight win",
+          "summary": "Columbus beat Minnesota 7-4 as Adam Fantilli and Charlie Coyle each scored twice and Jet Greaves made 32 saves. The Wild started the night tied with Edmonton for the Western Conference lead.",
+          "source": "AP",
+          "url": "https://abcnews.com/Sports/wireStory/blue-jackets-beat-wild-7-4-5th-straight-138836300"
+        },
+        {
+          "headline": "Ducks beat Canadiens in OT; Montreal's slide continues",
+          "summary": "Beckett Sennecke scored twice, including the winner 2:46 into overtime, as Anaheim won 4-3 in Montreal. The Canadiens are 1-7-2 in their last 10.",
+          "source": "AP",
+          "url": "https://abcnews.com/Sports/wireStory/sennecke-scores-goal-game-ot-lift-ducks-past-138836659"
+        }
+      ],
+      "scores": [
+        { "away": "Ducks", "awayScore": 4, "home": "Canadiens", "homeScore": 3, "note": "OT" },
+        { "away": "Flames", "awayScore": 3, "home": "Islanders", "homeScore": 2, "note": "Close" },
+        { "away": "Blackhawks", "awayScore": 2, "home": "Jets", "homeScore": 5, "note": "" },
+        { "away": "Golden Knights", "awayScore": 2, "home": "Senators", "homeScore": 5, "note": "" },
+        { "away": "Oilers", "awayScore": 3, "home": "Sabres", "homeScore": 1, "note": "" },
+        { "away": "Bruins", "awayScore": 5, "home": "Lightning", "homeScore": 1, "note": "" },
+        { "away": "Wild", "awayScore": 4, "home": "Blue Jackets", "homeScore": 7, "note": "" },
+        { "away": "Penguins", "awayScore": 0, "home": "Panthers", "homeScore": 2, "note": "" },
+        { "away": "Predators", "awayScore": 5, "home": "Canucks", "homeScore": 1, "note": "" },
+        { "away": "Blues", "awayScore": 1, "home": "Mammoth", "homeScore": 3, "note": "" },
+        { "away": "Capitals", "awayScore": 6, "home": "Kraken", "homeScore": 3, "note": "" }
+      ],
+      "standouts": [
+        { "name": "Ryan O'Reilly", "team": "Predators", "line": "2 G · 1 A", "note": "Three points as Nashville handed Vancouver its ninth straight loss." },
+        { "name": "Beckett Sennecke", "team": "Ducks", "line": "2 G · 1 A", "note": "Scored the overtime winner at 2:46 in Montreal." },
+        { "name": "Dustin Wolf", "team": "Flames", "line": "38 SV · .950", "note": "A season-high 38 saves to open a six-game road trip with a win." }
+      ],
+      "moves": [
+        { "text": "Devils place D Brett Pesce (throat fracture) and F Amadeus Lombardi (concussion) on IR", "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-9-2026" },
+        { "text": "Ducks place F Tim Washe (hamstring) on IR, recall Anton Wahlberg, who made his NHL debut Thursday", "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-10-2026" },
+        { "text": "Kraken place F Mackie Samoskevich (upper body) on IR, recall Oscar Fisker Molgaard", "url": "https://www.espn.com/nhl/transactions" },
+        { "text": "Canadiens move F Chris Kreider to LTIR and place F Zack Bolduc on IR", "url": "https://www.espn.com/nhl/transactions" },
+        { "text": "Blues waive D Arseni Koromyslov, send Tyler Tucker to the AHL", "url": "https://www.espn.com/nhl/transactions" },
+        { "text": "Islanders place D Jesse Pulkkinen on unconditional waivers to terminate his contract", "url": "https://www.espn.com/nhl/transactions" },
+        { "text": "Penguins activate F Nicholas Robertson from IR", "url": "https://www.espn.com/nhl/transactions" }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Union rejects MLB's 154-game, expanded-playoff proposal",
+      "stories": [
+        {
+          "headline": "Union rejects MLB plan for a shorter season and longer playoffs",
+          "summary": "MLB and the players union met Thursday in New York for the first time since the lockout began. The league proposed cutting the season from 162 to 154 games and making the Division Series best-of-seven, and the union rejected it. The session lasted under an hour, with no progress on the salary cap and floor. The sides meet again next week.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/mlb/story/_/id/50743637/mlb-players-union-meet-make-no-headway-salary-cap"
+        },
+        {
+          "headline": "House Democrats press Manfred for MLB financial data",
+          "summary": "Twelve House Democrats wrote to Rob Manfred urging MLB to bargain in good faith. They asked for league revenues and expenses from 2017 through 2026, team operating profits and the players' share of revenue. An MLB spokesperson said the league will respond.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/breaking-news/article/house-democrats-demand-mlbs-financial-numbers-from-commissioner-rob-manfred-amid-lockout-234104880.html"
+        },
+        {
+          "headline": "Angels reliever Samy Natera has Tommy John surgery",
+          "summary": "The left-hander had Tommy John surgery with an internal brace and will likely miss most or all of 2027. Natera posted a 3.13 ERA in 28 games as a rookie; Ben Joyce is likely to close.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/angels-samy-natera-undergoes-tommy-john-surgery.html"
+        }
+      ],
+      "moves": [
+        { "text": "Rockies sign OF Cade Marlowe to a minor league deal with a spring training invite", "url": "https://www.mlbtraderumors.com/2026/12/rockies-to-sign-cade-marlowe-to-minor-league-deal.html" },
+        { "text": "RHP Bradley Blalock agrees to a deal with NPB's Hanshin Tigers", "url": "https://www.mlbtraderumors.com/2026/12/hanshin-tigers-sign-bradley-blalock.html" },
+        { "text": "Astros name Jose Rada assistant pitching/bullpen coach, Zach Vincej infield coach and Jesús Feliciano first base coach", "url": "https://www.mlbtraderumors.com/2026/12/astros-notes-coaching-abreu-okert-trades.html" }
+      ]
+    }
+  ]
+}

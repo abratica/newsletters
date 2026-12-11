@@ -1,253 +1,10 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "weekendNote": "Second weekend of December",
   "events": [
     {
-      "id": "2026-11-06-naughty-list-lounge-88-club",
-      "name": "Naughty List Lounge holiday pop-up bar",
-      "date": "2026-12-10",
-      "endDate": "2027-01-10",
-      "time": "Thu–Fri 7 PM–1 AM; Sat 6 PM–1 AM; Sun 6:30–9 PM",
-      "venue": "The 88 Club, 50 Dalton St",
-      "area": "Boston",
-      "note": "Closed Mon–Wed.",
-      "tags": [
-        "food"
-      ],
-      "why": "Holiday pop-up bar with themed cocktails, live piano and singalongs.",
-      "url": "https://www.88club.boston/naughtylistlounge",
-      "linkLabel": "Info",
-      "added": "2026-11-19"
-    },
-    {
-      "id": "2026-11-06-snowport",
-      "name": "Snowport Holiday Market",
-      "date": "2026-12-10",
-      "endDate": "2026-12-27",
-      "venue": "Snowport, 100 Seaport Blvd",
-      "area": "Seaport",
-      "free": true,
-      "note": "Fri 11 AM–9 PM, Sat 10 AM–9 PM, Sun 10 AM–8 PM, Mon–Thu 3–8 PM",
-      "tags": [
-        "market",
-        "food"
-      ],
-      "why": "The big Seaport holiday market opens Nov 6; general admission is free.",
-      "url": "https://www.boston25news.com/news/local/snowport-holiday-market-returning-boston-seaport-2026-holiday-season/VOOAPT3EP5FXRI4SVYFRFDNRO4/",
-      "linkLabel": "Info",
-      "added": "2026-10-29"
-    },
-    {
-      "name": "Snowport Curling Lanes",
-      "date": "2026-12-10",
-      "endDate": "2027-02-28",
-      "venue": "111 Harbor Way, Seaport",
-      "area": "Boston",
-      "price": "Free",
-      "free": true,
-      "tags": [
-        "outdoors"
-      ],
-      "why": "Free curling lanes next to the Snowport market, all winter.",
-      "url": "https://www.bostonseaport.xyz/event/snowport-curling",
-      "linkLabel": "Info",
-      "id": "2026-11-10-snowport-curling-lanes",
-      "added": "2026-11-10"
-    },
-    {
-      "name": "Rooftop Après at Deck 12",
-      "date": "2026-12-10",
-      "endDate": "2027-02-07",
-      "time": "From 5 PM; dates vary",
-      "venue": "Yotel (Deck 12), 65 Seaport Blvd",
-      "area": "Boston",
-      "tags": [
-        "food",
-        "outdoors"
-      ],
-      "why": "Ski-lodge rooftop series with skyline views, fondue and warm cocktails.",
-      "url": "https://do617.com/events/2026/11/13/rooftop-apres-tickets",
-      "linkLabel": "Info",
-      "id": "2026-11-17-rooftop-apr-s-at-deck-12",
-      "added": "2026-11-17"
-    },
-    {
-      "id": "2026-11-18-krampus-christmas-loyall",
-      "name": "Krampus Christmas pop-up",
-      "date": "2026-12-10",
-      "endDate": "2027-01-02",
-      "time": "Wed–Thu 6 PM–midnight; Fri–Sat 6 PM–1 AM",
-      "venue": "Loyall Counting Room, InterContinental Boston, 510 Atlantic Ave",
-      "area": "Boston",
-      "note": "Closed Sun–Tue. Reservations through Resy.",
-      "tags": [
-        "food"
-      ],
-      "why": "A holiday speakeasy pop-up built around the Krampus legend, with themed cocktails and holiday bites.",
-      "url": "https://www.thebostoncalendar.com/events/krampus-christmas",
-      "linkLabel": "Info",
-      "added": "2026-11-19"
-    },
-    {
-      "id": "2026-11-20-miracle-holiday-pop-up-cambridge",
-      "name": "Miracle Holiday Pop-Up Bar",
-      "date": "2026-12-10",
-      "endDate": "2026-12-31",
-      "time": "Sun–Wed 5–10 PM, Thu–Fri 5–11 PM, Sat 4–11 PM",
-      "venue": "Kimpton Marlowe Hotel, 25 Edwin H. Land Blvd",
-      "area": "Cambridge",
-      "note": "First come, first served. Closed Thanksgiving Day.",
-      "tags": [
-        "food"
-      ],
-      "why": "The ninth year of the holiday-themed cocktail pop-up, with new 2026 drinks, decorations and a 6-foot Santa.",
-      "url": "https://do617.com/events/2026/11/20/miracle-holiday-pop-up-in-cambridge-tickets",
-      "linkLabel": "Info",
-      "added": "2026-11-09"
-    },
-    {
-      "id": "2026-11-20-sowa-christmas-market",
-      "name": "SoWa Christmas Market",
-      "date": "2026-12-10",
-      "endDate": "2026-12-27",
-      "time": "4–9 PM",
-      "startTime": "16:00",
-      "endTime": "21:00",
-      "venue": "SoWa Power Station",
-      "area": "South End",
-      "price": "$10 at the door",
-      "tags": [
-        "market",
-        "food"
-      ],
-      "why": "Indoor holiday market, open Nov 20 to Dec 27.",
-      "url": "https://www.thebostoncalendar.com/events/11th-annual-sowa-christmas-market-november-20-december-27",
-      "linkLabel": "Info",
-      "added": "2026-10-29"
-    },
-    {
-      "name": "ZooLights at Stone Zoo",
-      "date": "2026-12-10",
-      "endDate": "2027-01-03",
-      "time": "4–9:30 PM",
-      "startTime": "16:00",
-      "endTime": "21:30",
-      "venue": "Stone Zoo",
-      "area": "Stoneham",
-      "price": "Varies by date",
-      "note": "Nightly; closed Thanksgiving and Christmas",
-      "tags": [
-        "outdoors"
-      ],
-      "why": "The zoo's holiday light walk opens Nov 20.",
-      "url": "https://thrillzing.com/seasonal-events/zoolights-2026-stone-zoo/",
-      "linkLabel": "Info",
-      "id": "2026-11-20-zoolights-at-stone-zoo",
-      "added": "2026-11-05"
-    },
-    {
-      "id": "2026-11-21-hfa-andrzej-wajda-at-100",
-      "name": "Andrzej Wajda at 100 (HFA series)",
-      "date": "2026-12-10",
-      "endDate": "2026-12-14",
-      "venue": "Harvard Film Archive, 24 Quincy St",
-      "area": "Cambridge",
-      "note": "See HFA for screening times",
-      "tags": [
-        "film"
-      ],
-      "url": "https://harvardfilmarchive.org/programs",
-      "linkLabel": "Info",
-      "added": "2026-11-19"
-    },
-    {
-      "name": "Knowledge Is Myth: Chimeric Continuities (closing)",
-      "date": "2026-12-10",
-      "endDate": "2026-12-13",
-      "venue": "Carpenter Center for the Visual Arts, Harvard",
-      "area": "Cambridge",
-      "tags": [],
-      "why": "Companion show to the Alfonso Ossorio exhibition at Harvard Art Museums.",
-      "url": "https://www.wbur.org/news/2026/08/24/2026-fall-art-exhibits-boston-massachusetts",
-      "linkLabel": "Info",
-      "id": "2026-11-21-knowledge-is-myth-chimeric-continuities-closing",
-      "added": "2026-11-21"
-    },
-    {
-      "name": "The Art of Banksy",
-      "date": "2026-12-10",
-      "endDate": "2027-01-03",
-      "time": "10 AM–6 PM",
-      "startTime": "10:00",
-      "endTime": "18:00",
-      "venue": "Saunders Castle at Park Plaza, 130 Columbus Ave",
-      "area": "Boston",
-      "price": "From $34.50",
-      "note": "Unauthorized exhibit; not curated by Banksy",
-      "tags": [],
-      "why": "More than 150 Banksy works from private collections, including Flower Thrower and Girl with Balloon.",
-      "url": "https://feverup.com/m/833937",
-      "linkLabel": "Tickets",
-      "id": "2026-11-21-the-art-of-banksy",
-      "added": "2026-11-21"
-    },
-    {
-      "name": "Upside Down Holiday Trees at the Liberty Hotel",
-      "date": "2026-12-10",
-      "endDate": "2026-12-31",
-      "time": "Mon–Thu 11:30 AM–11 PM; Fri–Sat 12 PM–1 AM; Sun 10 AM–10 PM",
-      "venue": "Liberty Hotel, 215 Charles St",
-      "area": "Boston",
-      "tags": [
-        "food"
-      ],
-      "why": "Trees hung upside down in the former jail's 90-foot rotunda bar, with cocktails and small plates.",
-      "url": "https://www.thebostoncalendar.com/events/upside-down-holiday-trees-at-the-liberty-hotel-lobby-bar",
-      "linkLabel": "Info",
-      "id": "2026-11-21-upside-down-holiday-trees-at-the-liberty-hotel",
-      "added": "2026-11-21"
-    },
-    {
-      "name": "Winter Oasis at View Boston",
-      "date": "2026-12-10",
-      "endDate": "2027-02-28",
-      "time": "12–10 PM",
-      "startTime": "12:00",
-      "endTime": "22:00",
-      "venue": "Stratus bar, View Boston (Prudential Tower)",
-      "area": "Boston",
-      "price": "$34",
-      "note": "Seating first come, first served",
-      "tags": [
-        "food"
-      ],
-      "why": "The bar atop the Pru is decked in icicles and lights, with holiday cocktails, small bites and city views.",
-      "url": "https://do617.com/events/2026/11/21/winter-oasis-at-view-boston-tickets",
-      "linkLabel": "Info",
-      "id": "2026-11-21-winter-oasis-at-view-boston",
-      "added": "2026-11-26"
-    },
-    {
-      "name": "Sippin' Santa at Shore Leave",
-      "date": "2026-12-10",
-      "endDate": "2026-12-31",
-      "time": "Tue–Wed 5 PM–12 AM; Thu–Sat 5 PM–1 AM",
-      "startTime": "17:00",
-      "venue": "Shore Leave, 11 William E Mullins Way",
-      "area": "Boston",
-      "note": "Closed Sun–Mon. Drag show 12/3, live music from The Electric Heaters 12/17, Laotian pop-up Phaeng & Phiu at dinner",
-      "tags": [
-        "food"
-      ],
-      "why": "Tropical tiki-Christmas pop-up in Shore Leave's downstairs bar, with hot buttered rum and holiday tiki drinks.",
-      "url": "https://www.thebostoncalendar.com/events/sippin-santa-at-shore-leave",
-      "linkLabel": "Info",
-      "id": "2026-11-24-sippin-santa-at-shore-leave",
-      "added": "2026-11-27"
-    },
-    {
       "name": "A Christmas for the Birds (Gold Dust Orphans)",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "endDate": "2026-12-20",
       "venue": "Iron Wolf Theatre, Lithuanian Citizens' Association",
       "area": "Boston",
@@ -259,796 +16,6 @@
       "linkLabel": "Info",
       "id": "2026-11-27-a-christmas-for-the-birds-gold-dust-orphans",
       "added": "2026-11-11"
-    },
-    {
-      "id": "2026-11-27-boston-ballet-nutcracker",
-      "name": "Boston Ballet: The Nutcracker",
-      "date": "2026-12-10",
-      "endDate": "2026-12-31",
-      "venue": "Citizens Opera House",
-      "area": "Boston",
-      "tags": [],
-      "why": "Mikko Nissinen's Nutcracker runs through Dec 31 at the Citizens Opera House.",
-      "url": "https://www.bostonballet.org/performances/the-nutcracker/",
-      "linkLabel": "Tickets",
-      "added": "2026-11-24"
-    },
-    {
-      "name": "Christmas Tree Farm at Assembly Row",
-      "date": "2026-12-10",
-      "endDate": "2026-12-23",
-      "time": "Daily from 12 PM",
-      "startTime": "12:00",
-      "venue": "Assembly Row",
-      "area": "Somerville",
-      "note": "Santa's Shed open daily too",
-      "tags": [
-        "somerville",
-        "outdoors",
-        "market"
-      ],
-      "why": "Seasonal Christmas tree farm at Assembly Row, open daily from Black Friday.",
-      "url": "https://assemblyrow.com/event/christmas-tree-farm/",
-      "linkLabel": "Info",
-      "id": "2026-11-27-christmas-tree-farm-at-assembly-row",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "2026-11-27-faneuil-hall-holiday-market",
-      "name": "Faneuil Hall Holiday Marketplace",
-      "date": "2026-12-10",
-      "endDate": "2026-12-24",
-      "venue": "Quincy Market, 4 S. Market St",
-      "area": "Boston",
-      "free": true,
-      "note": "Weekends through Dec 24",
-      "tags": [
-        "market"
-      ],
-      "why": "A weekend holiday market at Quincy Market running through Christmas Eve.",
-      "url": "https://www.bostonglobe.com/2026/11/19/arts/things-to-do-boston-this-weekend/",
-      "linkLabel": "Info",
-      "added": "2026-11-23"
-    },
-    {
-      "name": "Maccabee Bar Hanukkah pop-up",
-      "date": "2026-12-10",
-      "endDate": "2026-12-31",
-      "venue": "Noir, The Charles Hotel, 1 Bennett St",
-      "area": "Cambridge",
-      "tags": [
-        "food"
-      ],
-      "why": "Hanukkah-themed pop-up bar with Manischewitz craft cocktails, latkes and sufganiyot, plus trivia and candle-making nights.",
-      "url": "https://bostonmagazine.com/restaurants/holiday-pop-ups-boston-restaurants",
-      "linkLabel": "Info",
-      "id": "2026-11-27-maccabee-bar-hanukkah-pop-up",
-      "added": "2026-11-27"
-    },
-    {
-      "id": "2026-11-27-mariah-carey-holiday-bar",
-      "name": "Mariah Carey's Holiday Bar",
-      "date": "2026-12-10",
-      "endDate": "2027-01-03",
-      "time": "From 5 PM",
-      "startTime": "17:00",
-      "venue": "Tuscan Kitchen Seaport",
-      "area": "Seaport",
-      "note": "Ticketed 90-minute reservations, mostly standing room. Weekend brunch available.",
-      "tags": [
-        "food"
-      ],
-      "why": "A Mariah Carey-themed holiday pop-up bar with photo ops, merchandise and holiday cocktails.",
-      "url": "https://do617.com/events/2026/11/27/mariah-careys-holiday-bar-tickets",
-      "linkLabel": "Tickets",
-      "added": "2026-11-09"
-    },
-    {
-      "name": "The Rink at the Tall Ship",
-      "date": "2026-12-10",
-      "endDate": "2027-02-28",
-      "time": "From 11 AM",
-      "startTime": "11:00",
-      "venue": "The Tall Ship",
-      "area": "Boston",
-      "tags": [
-        "outdoors",
-        "food"
-      ],
-      "why": "Waterfront skating with ice bumper cars and chalet lounges; opens Black Friday.",
-      "url": "https://do617.com/events/2026/11/27/the-rink-1795522201",
-      "linkLabel": "Info",
-      "id": "2026-11-27-the-rink-at-the-tall-ship",
-      "added": "2026-11-25"
-    },
-    {
-      "name": "Holly Jolly Bar at West End Johnnie's",
-      "date": "2026-12-10",
-      "endDate": "2026-12-27",
-      "venue": "West End Johnnie's",
-      "area": "Boston",
-      "tags": [
-        "food"
-      ],
-      "why": "A holiday pop-up bar covered in tinsel and ornaments; the ticket includes a welcome cocktail.",
-      "url": "https://www.thebostoncalendar.com/events/the-13-most-festive-bars-and-restaurants-in-boston-this-holiday-season",
-      "linkLabel": "Info",
-      "id": "2026-11-30-holly-jolly-bar-at-west-end-johnnie-s",
-      "added": "2026-11-30"
-    },
-    {
-      "name": "Miracle Pop-up Bar at Mystic Station",
-      "date": "2026-12-10",
-      "endDate": "2026-12-31",
-      "time": "Mon–Tue from 5 PM; Wed–Sun from 11:30 AM",
-      "startTime": "17:00",
-      "venue": "Mystic Station, 139 Pleasant St",
-      "area": "Malden",
-      "price": "Pay as you go; optional $10/person reservation",
-      "note": "21+. Closed Christmas Eve and Christmas Day. Mon–Tue walk-in only.",
-      "tags": [
-        "food"
-      ],
-      "why": "The kitschy Miracle Christmas cocktail pop-up in Malden, a second location beyond the Kimpton Marlowe one.",
-      "url": "https://www.thebostoncalendar.com/events/miracle-pop-up-bar-at-mystic-station--2",
-      "linkLabel": "Info",
-      "id": "2026-11-30-miracle-pop-up-bar-at-mystic-station",
-      "added": "2026-11-30"
-    },
-    {
-      "name": "Santa's Cantina at Loco Fenway",
-      "date": "2026-12-10",
-      "endDate": "2027-01-10",
-      "venue": "Loco Fenway",
-      "area": "Boston",
-      "tags": [
-        "food"
-      ],
-      "why": "A Santa-themed winter-wonderland makeover of a taqueria, with a holiday prix fixe lunch.",
-      "url": "https://www.thebostoncalendar.com/events/the-13-most-festive-bars-and-restaurants-in-boston-this-holiday-season",
-      "linkLabel": "Info",
-      "id": "2026-11-30-santa-s-cantina-at-loco-fenway",
-      "added": "2026-11-30"
-    },
-    {
-      "id": "2026-12-01-brattle-david-lynch",
-      "name": "Wild at Heart and Weird on Top: The Cinema of David Lynch",
-      "date": "2026-12-10",
-      "endDate": "2026-12-10",
-      "venue": "Brattle Theatre",
-      "area": "Cambridge",
-      "note": "Repertory series, Dec 1–10 Eraserhead + shorts Dec 2, Inland Empire Dec 3, Blue Velvet Dec 5, Mulholland Drive/Straight Story Dec 6.",
-      "tags": [
-        "film"
-      ],
-      "why": "The Brattle runs David Lynch's complete features over ten days in early December.",
-      "url": "https://brattlefilm.org/2026/11/03/announcing-the-brattles-new-holidays-2026-calendar/",
-      "linkLabel": "Info",
-      "added": "2026-11-07"
-    },
-    {
-      "name": "Publico's Winter Market Holiday Pop-up",
-      "date": "2026-12-10",
-      "endDate": "2026-12-31",
-      "time": "11 AM–12 AM",
-      "startTime": "11:00",
-      "venue": "Publico Street Bistro & Garden, 11 Dorchester St",
-      "area": "South Boston",
-      "note": "Seated reservations, 90-minute limit",
-      "tags": [
-        "food"
-      ],
-      "why": "The garden turns into a holiday market setup with a lit 16-foot tree and market-style drinks.",
-      "url": "https://www.thebostoncalendar.com/events/publico-s-winter-market-holiday-pop-up",
-      "linkLabel": "Info",
-      "id": "2026-12-01-publico-s-winter-market-holiday-pop-up",
-      "added": "2026-11-29"
-    },
-    {
-      "name": "Wusong Wonderland holiday tiki pop-up",
-      "date": "2026-12-10",
-      "endDate": "2027-01-15",
-      "venue": "Wusong Road, 112 Mt. Auburn St",
-      "area": "Cambridge",
-      "tags": [
-        "food"
-      ],
-      "why": "Harvard Square tiki bar goes full holiday, with seasonal tiki mugs, festive cocktails and a seasonal menu.",
-      "url": "https://www.thebostoncalendar.com/events/the-13-most-festive-bars-and-restaurants-in-boston-this-holiday-season",
-      "linkLabel": "Info",
-      "id": "2026-12-01-wusong-wonderland-holiday-tiki-pop-up",
-      "added": "2026-11-27"
-    },
-    {
-      "id": "2026-12-02-twin-peaks-the-return-brattle",
-      "name": "Twin Peaks: The Return on the big screen",
-      "date": "2026-12-10",
-      "endDate": "2026-12-10",
-      "time": "9:30 PM",
-      "startTime": "21:30",
-      "venue": "Brattle Theatre",
-      "area": "Cambridge",
-      "note": "Two parts a night; ends Dec 10 with the pilot and Fire Walk with Me",
-      "tags": [
-        "film"
-      ],
-      "why": "All 18 parts of Twin Peaks: The Return, two a night over nine nights, in the Brattle's David Lynch series.",
-      "url": "https://brattlefilm.org/special_events/twin-peaks-the-return-part-1-2/",
-      "linkLabel": "Info",
-      "added": "2026-11-16"
-    },
-    {
-      "id": "2026-12-03-byob-holiday-lights-trolley",
-      "name": "BYOB Holiday Lights Trolley Tours",
-      "date": "2026-12-10",
-      "endDate": "2026-12-26",
-      "time": "3–7 PM or 6:30–10:30 PM",
-      "venue": "Departs The Bebop / A.T. O'Keefe's, 1116 Boylston St",
-      "area": "Boston",
-      "price": "$89.95",
-      "note": "21+ for BYOB. Includes an appetizer at check-in.",
-      "tags": [
-        "outdoors"
-      ],
-      "why": "A vintage trolley tour past the Common, Greenway, Copley and Comm Ave lights, with music and trivia, and you can bring your own drinks.",
-      "url": "https://www.thebostoncalendar.com/events/byob-holiday-lights-trolley-tours-boston",
-      "linkLabel": "Tickets",
-      "added": "2026-11-08"
-    },
-    {
-      "id": "2026-12-03-ebenezers-bar-parker-house",
-      "name": "Ebenezer's Bar (Dickens holiday pop-up)",
-      "date": "2026-12-10",
-      "endDate": "2027-01-03",
-      "venue": "Parker's Bar, Omni Parker House",
-      "area": "Boston",
-      "note": "Daily",
-      "tags": [
-        "food"
-      ],
-      "why": "A Dickens-themed holiday pop-up bar with Victorian decor and festive cocktails, in the hotel where Dickens read A Christmas Carol.",
-      "url": "https://www.meetboston.com/event/ebenezer%e2%80%99s-bar-at-parker%e2%80%99s-bar/94394/",
-      "linkLabel": "Info",
-      "added": "2026-12-03"
-    },
-    {
-      "id": "2026-12-03-holiday-pops",
-      "name": "Holiday Pops",
-      "date": "2026-12-10",
-      "endDate": "2026-12-24",
-      "venue": "Symphony Hall, 301 Massachusetts Ave",
-      "area": "Boston",
-      "tags": [
-        "music"
-      ],
-      "note": "32 performances",
-      "why": "The Boston Pops' holiday run, 32 performances at Symphony Hall.",
-      "url": "https://www.bso.org/events/holiday-pops-2026",
-      "linkLabel": "Tickets",
-      "added": "2026-11-24"
-    },
-    {
-      "name": "Jingle Bar at Pazza on Porter",
-      "date": "2026-12-10",
-      "endDate": "2026-12-23",
-      "time": "5–10:30 PM",
-      "startTime": "17:00",
-      "endTime": "22:30",
-      "venue": "Pazza on Porter, 107 Porter St",
-      "area": "East Boston",
-      "price": "From $15",
-      "note": "Ticketed sessions; regular sessions 21+",
-      "tags": [
-        "food"
-      ],
-      "why": "New holiday pop-up bar with festive cocktails, snacks and games.",
-      "url": "https://www.thebostoncalendar.com/events/the-jingle-bar-boston-at-pazza-on-porter",
-      "linkLabel": "Tickets",
-      "id": "2026-12-03-jingle-bar-at-pazza-on-porter",
-      "added": "2026-11-29"
-    },
-    {
-      "id": "2026-12-03-somerville-illuminations",
-      "name": "Somerville Illuminations 2026 (self-guided lights tour)",
-      "date": "2026-12-10",
-      "endDate": "2027-01-05",
-      "venue": "Houses around Somerville (online map)",
-      "area": "Somerville",
-      "free": true,
-      "note": "Houses can add themselves to the map until Dec 10. No trolley tours this year.",
-      "tags": [
-        "somerville",
-        "outdoors"
-      ],
-      "why": "A month of holiday light displays at Somerville homes, toured on your own with an online map. Free.",
-      "url": "https://www.thebostoncalendar.com/events/somerville-illuminations-2023",
-      "linkLabel": "Info",
-      "added": "2026-12-03"
-    },
-    {
-      "id": "2026-12-04-black-nativity",
-      "name": "Black Nativity",
-      "date": "2026-12-10",
-      "endDate": "2026-12-20",
-      "venue": "Robert J. Orchard Stage, Emerson Paramount Center",
-      "area": "Boston",
-      "tags": [],
-      "why": "Holiday production at the Emerson Paramount Center, Dec 4–20, from the Globe's holiday roundup.",
-      "url": "https://www.bostonglobe.com/2026/11/06/arts/things-to-do-in-boston-holidays/",
-      "linkLabel": "Info",
-      "added": "2026-11-24"
-    },
-    {
-      "name": "Club Drosselmeyer",
-      "date": "2026-12-10",
-      "endDate": "2026-12-13",
-      "time": "7:30–10:30 PM",
-      "startTime": "19:30",
-      "endTime": "22:30",
-      "venue": "Cambridge Masonic Temple, 1950 Mass Ave",
-      "area": "Cambridge",
-      "price": "$69 standing; tables $85–$249",
-      "note": "Dec 4–6 and Dec 10–13; doors 6:45 PM",
-      "tags": [
-        "music"
-      ],
-      "why": "Immersive swing-era Nutcracker set in a 1939 nightclub, with an 8-piece swing band, cocktails and dancing.",
-      "url": "https://www.clubdrosselmeyer.com/tickets",
-      "linkLabel": "Tickets",
-      "id": "2026-12-04-club-drosselmeyer",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "2026-12-04-edge-of-elsewhere",
-      "name": "Edge of Elsewhere immersive art-game",
-      "date": "2026-12-10",
-      "endDate": "2026-12-31",
-      "time": "5 PM",
-      "venue": "Edge of Elsewhere, 8 Tyler St",
-      "area": "Somerville",
-      "price": "$45",
-      "note": "Thu–Fri 5–10 PM, Sat 12–10 PM, Sun 12–8 PM, Mon 5–10 PM; closed Tue–Wed",
-      "tags": [
-        "somerville"
-      ],
-      "why": "A new 12,000 sq ft immersive installation next to Aeronaut that is part art, part game and part story. Teams of 2 to 7 solve puzzles through neon alleys and a retro-futuristic city.",
-      "url": "https://www.thebostoncalendar.com/events/edge-of-elsewhere",
-      "linkLabel": "Info",
-      "added": "2026-12-02"
-    },
-    {
-      "id": "2026-12-04-mexodus",
-      "name": "Mexodus (A.R.T.)",
-      "date": "2026-12-10",
-      "endDate": "2027-01-10",
-      "venue": "Loeb Drama Center, 64 Brattle St",
-      "area": "Cambridge",
-      "price": "$45–$131",
-      "tags": [
-        "music"
-      ],
-      "why": "Helen Hayes Award-winning hip-hop musical, built on live-looped music, about the Underground Railroad that ran south into Mexico.",
-      "url": "https://americanrepertorytheater.org/shows-events/mexodus/",
-      "linkLabel": "Tickets",
-      "added": "2026-11-24"
-    },
-    {
-      "name": "Mudflat Open Studio & Pottery Sale",
-      "date": "2026-12-10",
-      "endDate": "2026-12-13",
-      "venue": "Mudflat Studio",
-      "area": "Somerville",
-      "tags": [
-        "somerville",
-        "market"
-      ],
-      "why": "Mudflat's ceramics studio holds its holiday open studio and pottery sale.",
-      "note": "Check Mudflat's page for hours",
-      "url": "https://www.mudflat.org/open-studio-pottery-sales",
-      "linkLabel": "Info",
-      "id": "2026-12-04-mudflat-open-studio-pottery-sale",
-      "added": "2026-11-13"
-    },
-    {
-      "id": "2026-12-04-the-merriest-month-at-bow-market",
-      "name": "The Merriest Month at Bow Market",
-      "date": "2026-12-10",
-      "endDate": "2026-12-25",
-      "venue": "Bow Market, 1 Bow Market Way",
-      "area": "Somerville",
-      "tags": [
-        "somerville",
-        "market",
-        "food"
-      ],
-      "why": "Bow Market's month-long holiday program with a different theme each week: seasonal drinks, a community 5K, a book shop crawl and plant workshops.",
-      "url": "https://www.bowmarketsomerville.com/themerriestmonth",
-      "linkLabel": "Info",
-      "added": "2026-12-06"
-    },
-    {
-      "name": "The Slutcracker",
-      "date": "2026-12-10",
-      "endDate": "2027-01-03",
-      "time": "8 PM",
-      "startTime": "20:00",
-      "venue": "Somerville Theatre",
-      "area": "Somerville",
-      "note": "Dec 4–5 on the theatre calendar",
-      "tags": [
-        "somerville"
-      ],
-      "why": "Somerville's long-running burlesque take on The Nutcracker; worth booking ahead.",
-      "url": "https://www.somervilletheatre.com/production/the-slutcracker/",
-      "linkLabel": "Tickets",
-      "id": "2026-12-04-the-slutcracker",
-      "added": "2026-11-04"
-    },
-    {
-      "name": "Avery Bar Chocolat at the Ritz-Carlton",
-      "date": "2026-12-10",
-      "endDate": "2026-12-27",
-      "time": "Saturdays & Sundays",
-      "venue": "The Ritz-Carlton, Boston (Avery Bar)",
-      "area": "Downtown",
-      "price": "$59",
-      "note": "Weekends through Dec 27",
-      "tags": [
-        "food"
-      ],
-      "why": "Seasonal table-side hot chocolate service at the Ritz's Avery Bar.",
-      "url": "https://www.thebostoncalendar.com/events/avery-bar-chocolat-returns-to-the-ritz-carlton-boston--2",
-      "linkLabel": "Info",
-      "id": "2026-12-05-avery-bar-chocolat-at-the-ritz-carlton",
-      "added": "2026-12-04"
-    },
-    {
-      "name": "Boston Frostival holiday drone shows",
-      "date": "2026-12-10",
-      "endDate": "2026-12-19",
-      "time": "6 PM & 8 PM",
-      "venue": "Boston Common",
-      "area": "Boston",
-      "note": "Saturdays Dec 5, 12, 19; two 15-minute shows each night",
-      "tags": [
-        "outdoors"
-      ],
-      "why": "Drone light shows over Boston Common as part of the city's Frostival.",
-      "url": "https://www.goboston.com/whats-happening-boston",
-      "linkLabel": "Info",
-      "id": "2026-12-05-boston-frostival-holiday-drone-shows",
-      "added": "2026-11-22"
-    },
-    {
-      "name": "Boston Public Market Holiday Pop-Ups",
-      "date": "2026-12-10",
-      "endDate": "2026-12-20",
-      "time": "Saturdays & Sundays",
-      "venue": "Boston Public Market",
-      "area": "Downtown",
-      "free": true,
-      "note": "Weekends through Dec 20",
-      "tags": [
-        "food",
-        "market"
-      ],
-      "why": "Holiday vendor pop-ups inside the Boston Public Market food hall.",
-      "url": "https://www.thebostoncalendar.com/events/boston-public-market-holiday-pop-up-market",
-      "linkLabel": "Info",
-      "id": "2026-12-05-boston-public-market-holiday-pop-ups",
-      "added": "2026-12-04"
-    },
-    {
-      "name": "SOLSTICE: Reflections on Winter Light",
-      "date": "2026-12-10",
-      "endDate": "2026-12-21",
-      "time": "Evenings from 5 PM, timed entry",
-      "startTime": "17:00",
-      "venue": "Mount Auburn Cemetery, 580 Mount Auburn St",
-      "area": "Cambridge",
-      "price": "$25–$45",
-      "note": "Timed tickets; some nights already sold out",
-      "tags": [
-        "outdoors",
-        "music"
-      ],
-      "why": "Nighttime walk through light-and-sound installations at Mount Auburn; this year adds four new works.",
-      "url": "https://happeningnext.com/event/solstice-2026-eid1ef0l5caxnxa",
-      "linkLabel": "Tickets",
-      "id": "2026-12-05-solstice-reflections-on-winter-light",
-      "added": "2026-11-21"
-    },
-    {
-      "name": "Blitzen's at The Last Hurrah",
-      "date": "2026-12-10",
-      "endDate": "2027-01-11",
-      "time": "4 PM–midnight",
-      "startTime": "16:00",
-      "endTime": "23:59",
-      "venue": "The Last Hurrah, 60 School St",
-      "area": "Boston",
-      "note": "Daily",
-      "tags": [
-        "food"
-      ],
-      "why": "A holiday pop-up bar at the Omni Parker House's Last Hurrah.",
-      "url": "https://roamrecs.com/guide/best-christmas-bars-holiday-pop-ups-boston",
-      "linkLabel": "Info",
-      "id": "2026-12-08-blitzen-s-at-the-last-hurrah",
-      "added": "2026-12-08"
-    },
-    {
-      "name": "Cameron Winter at Carnegie Hall (on film)",
-      "date": "2026-12-10",
-      "endDate": "2026-12-10",
-      "venue": "Coolidge Corner Theatre",
-      "area": "Brookline",
-      "tags": [
-        "film",
-        "music"
-      ],
-      "why": "A short run of the concert film of Geese frontman Cameron Winter's Carnegie Hall show.",
-      "url": "https://coolidge.org/films/cameron-winter-carnegie-hall",
-      "linkLabel": "Tickets",
-      "id": "2026-12-08-cameron-winter-at-carnegie-hall-on-film",
-      "added": "2026-11-18"
-    },
-    {
-      "name": "Sanctuary of Unquiet: The Feminine Divine",
-      "date": "2026-12-10",
-      "endDate": "2027-01-08",
-      "time": "12–6 PM",
-      "startTime": "12:00",
-      "endTime": "18:00",
-      "venue": "Mosesian Center for the Arts, 321 Arsenal St",
-      "area": "Watertown",
-      "tags": [],
-      "why": "An immersive installation exploring power, silence and voice, running alongside the exhibition Tan Vatan (Body and Homeland).",
-      "url": "https://www.mosesianarts.org/events/sanctuary-of-unquiet/",
-      "linkLabel": "Info",
-      "id": "2026-12-08-sanctuary-of-unquiet-the-feminine-divine",
-      "added": "2026-12-08"
-    },
-    {
-      "name": "Whoville Pop-Up at Park-9 Dog Bar",
-      "date": "2026-12-10",
-      "endDate": "2026-12-30",
-      "time": "From 5 PM",
-      "startTime": "17:00",
-      "venue": "Park-9 Dog Bar, 48 Waters Ave",
-      "area": "Everett",
-      "price": "Free entry without a dog; dog day pass $12 Mon–Thu, $15 Fri–Sun",
-      "note": "Closed Dec 24–25",
-      "tags": [
-        "food"
-      ],
-      "why": "Park-9's off-leash dog bar is decorated as Whoville through Dec 30.",
-      "url": "https://do617.com/events/2026/11/16/whoville-pop-up-1794499440",
-      "linkLabel": "Info",
-      "id": "2026-12-08-whoville-pop-up-at-park-9-dog-bar",
-      "added": "2026-12-08"
-    },
-    {
-      "name": "Winter Wonder Lounge at Earls",
-      "date": "2026-12-10",
-      "endDate": "2027-01-03",
-      "venue": "Earls Kitchen + Bar, 800 Boylston St (Prudential Center)",
-      "area": "Boston",
-      "note": "Bookable for up to 12 via OpenTable",
-      "tags": [
-        "food"
-      ],
-      "why": "A wintry lounge set-up at Earls in the Pru, bookable for groups.",
-      "url": "https://www.opentable.com/r/earls-kitchen-and-bar-boston-prudential-center-boston",
-      "linkLabel": "Info",
-      "id": "2026-12-08-winter-wonder-lounge-at-earls",
-      "added": "2026-12-08"
-    },
-    {
-      "name": "Assembly Row Ugly Sweater Crawl",
-      "date": "2026-12-10",
-      "time": "6–9 PM",
-      "startTime": "18:00",
-      "endTime": "21:00",
-      "venue": "Assembly Row restaurants",
-      "area": "Somerville",
-      "tags": [
-        "somerville",
-        "food"
-      ],
-      "why": "Holiday crawl through Assembly Row restaurants with bites and seasonal drinks.",
-      "url": "https://assemblyrow.com/event/ugly-sweater-crawl/",
-      "linkLabel": "Tickets",
-      "id": "2026-12-10-assembly-row-ugly-sweater-crawl",
-      "added": "2026-11-25"
-    },
-    {
-      "name": "Batman Returns on 35mm (Cult Classics)",
-      "date": "2026-12-10",
-      "venue": "Coolidge Corner Theatre",
-      "area": "Brookline",
-      "tags": [
-        "film"
-      ],
-      "why": "Tim Burton's gothic Christmas-set sequel on 35mm.",
-      "url": "https://coolidge.org/films/batman-returns",
-      "linkLabel": "Info",
-      "id": "2026-12-10-batman-returns-on-35mm-cult-classics",
-      "added": "2026-11-13"
-    },
-    {
-      "id": "2026-12-10-bow-market-wreath-making",
-      "name": "Wreath Making Workshop at Bow Market",
-      "date": "2026-12-10",
-      "time": "7–8 PM",
-      "startTime": "19:00",
-      "endTime": "20:00",
-      "venue": "Bow Market, 1 Bow Market Way",
-      "area": "Somerville",
-      "price": "$75",
-      "tags": [
-        "somerville",
-        "market"
-      ],
-      "why": "Build and decorate your own fresh evergreen wreath with ribbons, berries and pinecones. No experience needed.",
-      "url": "https://www.eventbrite.com/e/wreath-making-workshop-tickets-2005402937169",
-      "linkLabel": "Tickets",
-      "added": "2026-12-09"
-    },
-    {
-      "id": "2026-12-10-daniel-bell-experience",
-      "name": "Experience + Daniel Bell",
-      "date": "2026-12-10",
-      "time": "9 PM–2 AM",
-      "startTime": "21:00",
-      "endTime": "02:00",
-      "venue": "100 Stuart St (bsmnt)",
-      "area": "Boston",
-      "price": "$23–$34.50",
-      "tags": [
-        "house",
-        "djs"
-      ],
-      "why": "Daniel Bell headlines Experience, a Thursday house night. 21+.",
-      "url": "https://ra.co/events/2585783",
-      "linkLabel": "Tickets",
-      "added": "2026-11-24"
-    },
-    {
-      "name": "Elena Clamen: Gallery Opening & Mixer",
-      "date": "2026-12-10",
-      "time": "6:30 PM",
-      "startTime": "18:30",
-      "venue": "Somerville Media Center",
-      "area": "Somerville",
-      "tags": [
-        "somerville"
-      ],
-      "why": "Gallery opening and mixer for artist Elena Clamen.",
-      "url": "https://www.thebostoncalendar.com/events/elena-clamen-gallery-opening-mixer",
-      "linkLabel": "Info",
-      "id": "2026-12-10-elena-clamen-gallery-opening-mixer",
-      "added": "2026-12-07"
-    },
-    {
-      "name": "Free Thursday Night at the Gardner",
-      "date": "2026-12-10",
-      "time": "5–9 PM",
-      "startTime": "17:00",
-      "endTime": "21:00",
-      "venue": "Isabella Stewart Gardner Museum, 25 Evans Way",
-      "area": "Fenway",
-      "free": true,
-      "note": "Timed-entry reservation strongly recommended",
-      "why": "Free evening admission to the Gardner Museum.",
-      "url": "https://www.gardnermuseum.org/experience/thursday-nights",
-      "linkLabel": "Info",
-      "id": "2026-12-10-free-thursday-night-at-the-gardner",
-      "added": "2026-12-07"
-    },
-    {
-      "name": "Harvard Ceramics Program Winter Show and Sale",
-      "date": "2026-12-10",
-      "endDate": "2026-12-13",
-      "venue": "Harvard Ceramics Program",
-      "area": "Allston",
-      "tags": [
-        "market"
-      ],
-      "why": "Harvard's ceramics studio holds its annual winter show and sale.",
-      "url": "https://ofa.fas.harvard.edu/show-and-sale",
-      "linkLabel": "Info",
-      "id": "2026-12-10-harvard-ceramics-program-winter-show-and-sale",
-      "added": "2026-11-13"
-    },
-    {
-      "name": "JP Holiday Light Show",
-      "date": "2026-12-10",
-      "time": "5:30 & 6:30 PM (English); 5:45 & 6:45 PM (Spanish)",
-      "startTime": "17:30",
-      "endTime": "19:30",
-      "venue": "First Baptist Church, 633 Centre St",
-      "area": "Jamaica Plain",
-      "free": true,
-      "note": "Also Dec 17 and Dec 21. Free cocoa for the first 50.",
-      "tags": [
-        "outdoors"
-      ],
-      "why": "Holiday light show projected onto the church façade, with an animation by local artist Sarah Coyne set to a holiday song, plus caroling.",
-      "url": "https://www.thebostoncalendar.com/events/jp-holiday-light-show--3",
-      "linkLabel": "Info",
-      "id": "2026-12-10-jp-holiday-light-show",
-      "added": "2026-12-07"
-    },
-    {
-      "id": "2026-12-10-mit-list-december-art-break",
-      "name": "December Art Break at the MIT List",
-      "date": "2026-12-10",
-      "endDate": "2026-12-11",
-      "time": "12 PM",
-      "startTime": "12:00",
-      "endTime": "18:00",
-      "venue": "MIT List Visual Arts Center",
-      "area": "Cambridge",
-      "price": "Free",
-      "free": true,
-      "tags": [],
-      "why": "Axios Boston lists December Art Break at the MIT List Visual Arts Center, noon to 6 PM Wednesday through Friday this week, free.",
-      "url": "https://www.axios.com/local/boston/2026/12/07/boston-events-guide-december-7-11-2026",
-      "linkLabel": "Info",
-      "added": "2026-12-10"
-    },
-    {
-      "name": "Pub Sing",
-      "date": "2026-12-10",
-      "time": "7–10 PM",
-      "startTime": "19:00",
-      "endTime": "22:00",
-      "venue": "Arts at the Armory café, 191 Highland Ave",
-      "area": "Somerville",
-      "tags": [
-        "somerville",
-        "music"
-      ],
-      "why": "A café sing-along of easy-to-learn songs, sung together as a chorus.",
-      "url": "https://artsatthearmory.org/events/pub-sing-6-2026-08-13-2026-09-10-2026-10-08-2026-11-12-2026-12-10/",
-      "linkLabel": "Info",
-      "id": "2026-12-10-pub-sing",
-      "added": "2026-12-07"
-    },
-    {
-      "name": "Twin Peaks: Fire Walk with Me",
-      "date": "2026-12-10",
-      "time": "6 PM",
-      "startTime": "18:00",
-      "venue": "Brattle Theatre, 40 Brattle St",
-      "area": "Cambridge",
-      "note": "Same day: Twin Peaks pilot at 4 PM and Return Parts 17–18 at 9 PM.",
-      "tags": [
-        "film"
-      ],
-      "why": "Lynch's 1992 horror prequel on the big screen, on the day the Brattle closes its Twin Peaks run.",
-      "url": "https://brattlefilm.org/movies/twin-peaks-fire-walk-with-me/",
-      "linkLabel": "Tickets",
-      "id": "2026-12-10-twin-peaks-fire-walk-with-me",
-      "added": "2026-11-28"
-    },
-    {
-      "name": "Twin Peaks: The Return, Parts 17 & 18 (finale)",
-      "date": "2026-12-10",
-      "time": "9 PM",
-      "startTime": "21:00",
-      "venue": "Brattle Theatre, 40 Brattle St",
-      "area": "Harvard Square",
-      "note": "Same night as Fire Walk with Me",
-      "tags": [
-        "film"
-      ],
-      "why": "The last two parts of Twin Peaks: The Return on the big screen (116 min), part of the Brattle's Lynch series.",
-      "url": "https://brattlefilm.org/coming-soon/",
-      "linkLabel": "Tickets",
-      "id": "2026-12-10-twin-peaks-the-return-parts-17-18-finale",
-      "added": "2026-12-07"
     },
     {
       "name": "Adult Night at LEGO Discovery Center Boston (18+)",
@@ -1081,6 +48,154 @@
       "added": "2026-11-13"
     },
     {
+      "id": "2026-12-11-the-room-after-midnite",
+      "name": "After Midnite: The Room",
+      "date": "2026-12-11",
+      "time": "11:59 PM",
+      "startTime": "23:59",
+      "venue": "Coolidge Corner Theatre, 290 Harvard St",
+      "area": "Brookline",
+      "tags": [
+        "film"
+      ],
+      "why": "A midnight screening of Tommy Wiseau's cult disaster film in the After Midnite series.",
+      "url": "https://coolidge.org/films/room",
+      "linkLabel": "Info",
+      "added": "2026-11-23"
+    },
+    {
+      "id": "2026-11-21-hfa-andrzej-wajda-at-100",
+      "name": "Andrzej Wajda at 100 (HFA series)",
+      "date": "2026-12-11",
+      "endDate": "2026-12-14",
+      "venue": "Harvard Film Archive, 24 Quincy St",
+      "area": "Cambridge",
+      "note": "See HFA for screening times",
+      "tags": [
+        "film"
+      ],
+      "url": "https://harvardfilmarchive.org/programs",
+      "linkLabel": "Info",
+      "added": "2026-11-19"
+    },
+    {
+      "name": "Avery Bar Chocolat at the Ritz-Carlton",
+      "date": "2026-12-11",
+      "endDate": "2026-12-27",
+      "time": "Saturdays & Sundays",
+      "venue": "The Ritz-Carlton, Boston (Avery Bar)",
+      "area": "Downtown",
+      "price": "$59",
+      "note": "Weekends through Dec 27",
+      "tags": [
+        "food"
+      ],
+      "why": "Seasonal table-side hot chocolate service at the Ritz's Avery Bar.",
+      "url": "https://www.thebostoncalendar.com/events/avery-bar-chocolat-returns-to-the-ritz-carlton-boston--2",
+      "linkLabel": "Info",
+      "id": "2026-12-05-avery-bar-chocolat-at-the-ritz-carlton",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "2026-12-03-byob-holiday-lights-trolley",
+      "name": "BYOB Holiday Lights Trolley Tours",
+      "date": "2026-12-11",
+      "endDate": "2026-12-26",
+      "time": "3–7 PM or 6:30–10:30 PM",
+      "venue": "Departs The Bebop / A.T. O'Keefe's, 1116 Boylston St",
+      "area": "Boston",
+      "price": "$89.95",
+      "note": "21+ for BYOB. Includes an appetizer at check-in.",
+      "tags": [
+        "outdoors"
+      ],
+      "why": "A vintage trolley tour past the Common, Greenway, Copley and Comm Ave lights, with music and trivia, and you can bring your own drinks.",
+      "url": "https://www.thebostoncalendar.com/events/byob-holiday-lights-trolley-tours-boston",
+      "linkLabel": "Tickets",
+      "added": "2026-11-08"
+    },
+    {
+      "id": "2026-12-04-black-nativity",
+      "name": "Black Nativity",
+      "date": "2026-12-11",
+      "endDate": "2026-12-20",
+      "venue": "Robert J. Orchard Stage, Emerson Paramount Center",
+      "area": "Boston",
+      "tags": [],
+      "why": "Holiday production at the Emerson Paramount Center, Dec 4–20, from the Globe's holiday roundup.",
+      "url": "https://www.bostonglobe.com/2026/11/06/arts/things-to-do-in-boston-holidays/",
+      "linkLabel": "Info",
+      "added": "2026-11-24"
+    },
+    {
+      "name": "Blitzen's at The Last Hurrah",
+      "date": "2026-12-11",
+      "endDate": "2027-01-11",
+      "time": "4 PM–midnight",
+      "startTime": "16:00",
+      "endTime": "23:59",
+      "venue": "The Last Hurrah, 60 School St",
+      "area": "Boston",
+      "note": "Daily",
+      "tags": [
+        "food"
+      ],
+      "why": "A holiday pop-up bar at the Omni Parker House's Last Hurrah.",
+      "url": "https://roamrecs.com/guide/best-christmas-bars-holiday-pop-ups-boston",
+      "linkLabel": "Info",
+      "id": "2026-12-08-blitzen-s-at-the-last-hurrah",
+      "added": "2026-12-08"
+    },
+    {
+      "id": "2026-11-27-boston-ballet-nutcracker",
+      "name": "Boston Ballet: The Nutcracker",
+      "date": "2026-12-11",
+      "endDate": "2026-12-31",
+      "venue": "Citizens Opera House",
+      "area": "Boston",
+      "tags": [],
+      "why": "Mikko Nissinen's Nutcracker runs through Dec 31 at the Citizens Opera House.",
+      "url": "https://www.bostonballet.org/performances/the-nutcracker/",
+      "linkLabel": "Tickets",
+      "added": "2026-11-24"
+    },
+    {
+      "name": "Boston Frostival holiday drone shows",
+      "date": "2026-12-11",
+      "endDate": "2026-12-19",
+      "time": "6 PM & 8 PM",
+      "venue": "Boston Common",
+      "area": "Boston",
+      "note": "Saturdays Dec 5, 12, 19; two 15-minute shows each night",
+      "tags": [
+        "outdoors"
+      ],
+      "why": "Drone light shows over Boston Common as part of the city's Frostival.",
+      "url": "https://www.goboston.com/whats-happening-boston",
+      "linkLabel": "Info",
+      "id": "2026-12-05-boston-frostival-holiday-drone-shows",
+      "added": "2026-11-22"
+    },
+    {
+      "name": "Boston Public Market Holiday Pop-Ups",
+      "date": "2026-12-11",
+      "endDate": "2026-12-20",
+      "time": "Saturdays & Sundays",
+      "venue": "Boston Public Market",
+      "area": "Downtown",
+      "free": true,
+      "note": "Weekends through Dec 20",
+      "tags": [
+        "food",
+        "market"
+      ],
+      "why": "Holiday vendor pop-ups inside the Boston Public Market food hall.",
+      "url": "https://www.thebostoncalendar.com/events/boston-public-market-holiday-pop-up-market",
+      "linkLabel": "Info",
+      "id": "2026-12-05-boston-public-market-holiday-pop-ups",
+      "added": "2026-12-04"
+    },
+    {
       "name": "Christmas Shoes",
       "date": "2026-12-11",
       "time": "9:30 PM (doors 9)",
@@ -1100,6 +215,63 @@
       "added": "2026-11-22"
     },
     {
+      "name": "Christmas Tree Farm at Assembly Row",
+      "date": "2026-12-11",
+      "endDate": "2026-12-23",
+      "time": "Daily from 12 PM",
+      "startTime": "12:00",
+      "venue": "Assembly Row",
+      "area": "Somerville",
+      "note": "Santa's Shed open daily too",
+      "tags": [
+        "somerville",
+        "outdoors",
+        "market"
+      ],
+      "why": "Seasonal Christmas tree farm at Assembly Row, open daily from Black Friday.",
+      "url": "https://assemblyrow.com/event/christmas-tree-farm/",
+      "linkLabel": "Info",
+      "id": "2026-11-27-christmas-tree-farm-at-assembly-row",
+      "added": "2026-11-25"
+    },
+    {
+      "name": "Club Drosselmeyer",
+      "date": "2026-12-11",
+      "endDate": "2026-12-13",
+      "time": "7:30–10:30 PM",
+      "startTime": "19:30",
+      "endTime": "22:30",
+      "venue": "Cambridge Masonic Temple, 1950 Mass Ave",
+      "area": "Cambridge",
+      "price": "$69 standing; tables $85–$249",
+      "note": "Dec 4–6 and Dec 10–13; doors 6:45 PM",
+      "tags": [
+        "music"
+      ],
+      "why": "Immersive swing-era Nutcracker set in a 1939 nightclub, with an 8-piece swing band, cocktails and dancing.",
+      "url": "https://www.clubdrosselmeyer.com/tickets",
+      "linkLabel": "Tickets",
+      "id": "2026-12-04-club-drosselmeyer",
+      "added": "2026-11-25"
+    },
+    {
+      "id": "2026-12-10-mit-list-december-art-break",
+      "name": "December Art Break at the MIT List",
+      "date": "2026-12-11",
+      "time": "12 PM",
+      "startTime": "12:00",
+      "endTime": "18:00",
+      "venue": "MIT List Visual Arts Center",
+      "area": "Cambridge",
+      "price": "Free",
+      "free": true,
+      "tags": [],
+      "why": "Axios Boston lists December Art Break at the MIT List Visual Arts Center, noon to 6 PM Wednesday through Friday this week, free.",
+      "url": "https://www.axios.com/local/boston/2026/12/07/boston-events-guide-december-7-11-2026",
+      "linkLabel": "Info",
+      "added": "2026-12-10"
+    },
+    {
       "id": "2026-12-11-diner-35mm-brattle",
       "name": "Diner (35mm) – Friday Film Matinee",
       "date": "2026-12-11",
@@ -1114,6 +286,57 @@
       "url": "https://brattlefilm.org/movies/diner/",
       "linkLabel": "Tickets",
       "added": "2026-12-09"
+    },
+    {
+      "id": "2026-12-03-ebenezers-bar-parker-house",
+      "name": "Ebenezer's Bar (Dickens holiday pop-up)",
+      "date": "2026-12-11",
+      "endDate": "2027-01-03",
+      "venue": "Parker's Bar, Omni Parker House",
+      "area": "Boston",
+      "note": "Daily",
+      "tags": [
+        "food"
+      ],
+      "why": "A Dickens-themed holiday pop-up bar with Victorian decor and festive cocktails, in the hotel where Dickens read A Christmas Carol.",
+      "url": "https://www.meetboston.com/event/ebenezer%e2%80%99s-bar-at-parker%e2%80%99s-bar/94394/",
+      "linkLabel": "Info",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-edge-of-elsewhere",
+      "name": "Edge of Elsewhere immersive art-game",
+      "date": "2026-12-11",
+      "endDate": "2026-12-31",
+      "time": "5 PM",
+      "venue": "Edge of Elsewhere, 8 Tyler St",
+      "area": "Somerville",
+      "price": "$45",
+      "note": "Thu–Fri 5–10 PM, Sat 12–10 PM, Sun 12–8 PM, Mon 5–10 PM; closed Tue–Wed",
+      "tags": [
+        "somerville"
+      ],
+      "why": "A new 12,000 sq ft immersive installation next to Aeronaut that is part art, part game and part story. Teams of 2 to 7 solve puzzles through neon alleys and a retro-futuristic city.",
+      "url": "https://www.thebostoncalendar.com/events/edge-of-elsewhere",
+      "linkLabel": "Info",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "2026-11-27-faneuil-hall-holiday-market",
+      "name": "Faneuil Hall Holiday Marketplace",
+      "date": "2026-12-11",
+      "endDate": "2026-12-24",
+      "venue": "Quincy Market, 4 S. Market St",
+      "area": "Boston",
+      "free": true,
+      "note": "Weekends through Dec 24",
+      "tags": [
+        "market"
+      ],
+      "why": "A weekend holiday market at Quincy Market running through Christmas Eve.",
+      "url": "https://www.bostonglobe.com/2026/11/19/arts/things-to-do-boston-this-weekend/",
+      "linkLabel": "Info",
+      "added": "2026-11-23"
     },
     {
       "name": "Friends of Somerville Public Library Book Sale",
@@ -1149,6 +372,21 @@
       "url": "https://events.ticketleap.com/tickets/forknshoe/goyles-night",
       "linkLabel": "Tickets",
       "added": "2026-11-24"
+    },
+    {
+      "name": "Harvard Ceramics Program Winter Show and Sale",
+      "date": "2026-12-11",
+      "endDate": "2026-12-13",
+      "venue": "Harvard Ceramics Program",
+      "area": "Allston",
+      "tags": [
+        "market"
+      ],
+      "why": "Harvard's ceramics studio holds its annual winter show and sale.",
+      "url": "https://ofa.fas.harvard.edu/show-and-sale",
+      "linkLabel": "Info",
+      "id": "2026-12-10-harvard-ceramics-program-winter-show-and-sale",
+      "added": "2026-11-13"
     },
     {
       "name": "Harvard Square Holiday Fair",
@@ -1188,6 +426,38 @@
       "added": "2026-12-08"
     },
     {
+      "id": "2026-12-11-longfellow-holiday-open-house",
+      "name": "Holiday Open House at Longfellow House",
+      "date": "2026-12-11",
+      "time": "1–8 PM",
+      "startTime": "13:00",
+      "endTime": "20:00",
+      "venue": "Longfellow House–Washington's Headquarters, 105 Brattle St",
+      "area": "Cambridge",
+      "free": true,
+      "tags": [],
+      "why": "Free annual holiday open house at the historic house on Brattle Street.",
+      "url": "https://www.nps.gov/long/planyourvisit/holidays.htm",
+      "linkLabel": "Info",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "2026-12-03-holiday-pops",
+      "name": "Holiday Pops",
+      "date": "2026-12-11",
+      "endDate": "2026-12-24",
+      "venue": "Symphony Hall, 301 Massachusetts Ave",
+      "area": "Boston",
+      "tags": [
+        "music"
+      ],
+      "note": "32 performances",
+      "why": "The Boston Pops' holiday run, 32 performances at Symphony Hall.",
+      "url": "https://www.bso.org/events/holiday-pops-2026",
+      "linkLabel": "Tickets",
+      "added": "2026-11-24"
+    },
+    {
       "name": "Holidays on the Square",
       "date": "2026-12-11",
       "endDate": "2026-12-13",
@@ -1210,57 +480,69 @@
       "added": "2026-12-07"
     },
     {
-      "id": "2026-12-11-ica-exploding-plastic-revisited",
-      "name": "The Inevitable Return: Exploding Plastic Revisited",
+      "name": "Holly Jolly Bar at West End Johnnie's",
       "date": "2026-12-11",
-      "time": "7 PM",
-      "startTime": "19:00",
-      "endTime": "23:00",
-      "venue": "Institute of Contemporary Art, 25 Harbor Shore Dr",
+      "endDate": "2026-12-27",
+      "venue": "West End Johnnie's",
       "area": "Boston",
-      "price": "$20 (free for ICA members, $17 seniors, $15 students; includes museum admission)",
-      "note": "Strobe and flashing-light warning",
       "tags": [
-        "music"
+        "food"
       ],
-      "why": "A 60th-anniversary revival of Warhol and the Velvet Underground's 1966 Exploding Plastic Inevitable at the ICA, with noise and experimental electronic sets, installations and the Dregs Liquid Light Show. Performers include Pleasure Coffin, tante pabs, and Stephin Merritt with Luke Kempton Williams; it was an RA Pick.",
-      "url": "https://www.icaboston.org/events/the-inevitable-return-exploding-plastic-revisited/",
+      "why": "A holiday pop-up bar covered in tinsel and ornaments; the ticket includes a welcome cocktail.",
+      "url": "https://www.thebostoncalendar.com/events/the-13-most-festive-bars-and-restaurants-in-boston-this-holiday-season",
+      "linkLabel": "Info",
+      "id": "2026-11-30-holly-jolly-bar-at-west-end-johnnie-s",
+      "added": "2026-11-30"
+    },
+    {
+      "name": "Jingle Bar at Pazza on Porter",
+      "date": "2026-12-11",
+      "endDate": "2026-12-23",
+      "time": "5–10:30 PM",
+      "startTime": "17:00",
+      "endTime": "22:30",
+      "venue": "Pazza on Porter, 107 Porter St",
+      "area": "East Boston",
+      "price": "From $15",
+      "note": "Ticketed sessions; regular sessions 21+",
+      "tags": [
+        "food"
+      ],
+      "why": "New holiday pop-up bar with festive cocktails, snacks and games.",
+      "url": "https://www.thebostoncalendar.com/events/the-jingle-bar-boston-at-pazza-on-porter",
       "linkLabel": "Tickets",
-      "added": "2026-12-10",
-      "pick": true
+      "id": "2026-12-03-jingle-bar-at-pazza-on-porter",
+      "added": "2026-11-29"
     },
     {
-      "id": "2026-12-11-longfellow-holiday-open-house",
-      "name": "Holiday Open House at Longfellow House",
+      "name": "Knowledge Is Myth: Chimeric Continuities (closing)",
       "date": "2026-12-11",
-      "time": "1–8 PM",
-      "startTime": "13:00",
-      "endTime": "20:00",
-      "venue": "Longfellow House–Washington's Headquarters, 105 Brattle St",
+      "endDate": "2026-12-13",
+      "venue": "Carpenter Center for the Visual Arts, Harvard",
       "area": "Cambridge",
-      "free": true,
       "tags": [],
-      "why": "Free annual holiday open house at the historic house on Brattle Street.",
-      "url": "https://www.nps.gov/long/planyourvisit/holidays.htm",
+      "why": "Companion show to the Alfonso Ossorio exhibition at Harvard Art Museums.",
+      "url": "https://www.wbur.org/news/2026/08/24/2026-fall-art-exhibits-boston-massachusetts",
       "linkLabel": "Info",
-      "added": "2026-12-09"
+      "id": "2026-11-21-knowledge-is-myth-chimeric-continuities-closing",
+      "added": "2026-11-21"
     },
     {
-      "id": "2026-12-11-midwinter-revels",
-      "name": "Midwinter Revels: An American Celebration of the Solstice",
+      "id": "2026-11-18-krampus-christmas-loyall",
+      "name": "Krampus Christmas pop-up",
       "date": "2026-12-11",
-      "endDate": "2026-12-28",
-      "venue": "Sanders Theatre, 45 Quincy St",
-      "area": "Cambridge",
-      "price": "$47–$107 (preview Dec 11 $20–$75)",
+      "endDate": "2027-01-02",
+      "time": "Wed–Thu 6 PM–midnight; Fri–Sat 6 PM–1 AM",
+      "venue": "Loyall Counting Room, InterContinental Boston, 510 Atlantic Ave",
+      "area": "Boston",
+      "note": "Closed Sun–Tue. Reservations through Resy.",
       "tags": [
-        "music"
+        "food"
       ],
-      "note": "Preview Fri Dec 11 7 PM; shows Dec 12–13, 18–21, 23, 26–28",
-      "why": "The annual Revels solstice show, this year built on 19th-century songs and stories of the Great Plains. Patrons 35 and under can get $35 balcony seats with a promo code.",
-      "url": "https://revels.org/?p=22731",
+      "why": "A holiday speakeasy pop-up built around the Krampus legend, with themed cocktails and holiday bites.",
+      "url": "https://www.thebostoncalendar.com/events/krampus-christmas",
       "linkLabel": "Info",
-      "added": "2026-11-24"
+      "added": "2026-11-19"
     },
     {
       "name": "MYCORRHIZA: Unseen Connections – opening reception",
@@ -1280,6 +562,142 @@
       "linkLabel": "Info",
       "id": "2026-12-11-mycorrhiza-unseen-connections-opening-reception",
       "added": "2026-12-07"
+    },
+    {
+      "name": "Maccabee Bar Hanukkah pop-up",
+      "date": "2026-12-11",
+      "endDate": "2026-12-31",
+      "venue": "Noir, The Charles Hotel, 1 Bennett St",
+      "area": "Cambridge",
+      "tags": [
+        "food"
+      ],
+      "why": "Hanukkah-themed pop-up bar with Manischewitz craft cocktails, latkes and sufganiyot, plus trivia and candle-making nights.",
+      "url": "https://bostonmagazine.com/restaurants/holiday-pop-ups-boston-restaurants",
+      "linkLabel": "Info",
+      "id": "2026-11-27-maccabee-bar-hanukkah-pop-up",
+      "added": "2026-11-27"
+    },
+    {
+      "id": "2026-11-27-mariah-carey-holiday-bar",
+      "name": "Mariah Carey's Holiday Bar",
+      "date": "2026-12-11",
+      "endDate": "2027-01-03",
+      "time": "From 5 PM",
+      "startTime": "17:00",
+      "venue": "Tuscan Kitchen Seaport",
+      "area": "Seaport",
+      "note": "Ticketed 90-minute reservations, mostly standing room. Weekend brunch available.",
+      "tags": [
+        "food"
+      ],
+      "why": "A Mariah Carey-themed holiday pop-up bar with photo ops, merchandise and holiday cocktails.",
+      "url": "https://do617.com/events/2026/11/27/mariah-careys-holiday-bar-tickets",
+      "linkLabel": "Tickets",
+      "added": "2026-11-09"
+    },
+    {
+      "id": "2026-12-04-mexodus",
+      "name": "Mexodus (A.R.T.)",
+      "date": "2026-12-11",
+      "endDate": "2027-01-10",
+      "venue": "Loeb Drama Center, 64 Brattle St",
+      "area": "Cambridge",
+      "price": "$45–$131",
+      "tags": [
+        "music"
+      ],
+      "why": "Helen Hayes Award-winning hip-hop musical, built on live-looped music, about the Underground Railroad that ran south into Mexico.",
+      "url": "https://americanrepertorytheater.org/shows-events/mexodus/",
+      "linkLabel": "Tickets",
+      "added": "2026-11-24"
+    },
+    {
+      "id": "2026-12-11-midwinter-revels",
+      "name": "Midwinter Revels: An American Celebration of the Solstice",
+      "date": "2026-12-11",
+      "endDate": "2026-12-28",
+      "venue": "Sanders Theatre, 45 Quincy St",
+      "area": "Cambridge",
+      "price": "$47–$107 (preview Dec 11 $20–$75)",
+      "tags": [
+        "music"
+      ],
+      "note": "Preview Fri Dec 11 7 PM; shows Dec 12–13, 18–21, 23, 26–28",
+      "why": "The annual Revels solstice show, this year built on 19th-century songs and stories of the Great Plains. Patrons 35 and under can get $35 balcony seats with a promo code.",
+      "url": "https://revels.org/?p=22731",
+      "linkLabel": "Info",
+      "added": "2026-11-24"
+    },
+    {
+      "id": "2026-11-20-miracle-holiday-pop-up-cambridge",
+      "name": "Miracle Holiday Pop-Up Bar",
+      "date": "2026-12-11",
+      "endDate": "2026-12-31",
+      "time": "Sun–Wed 5–10 PM, Thu–Fri 5–11 PM, Sat 4–11 PM",
+      "venue": "Kimpton Marlowe Hotel, 25 Edwin H. Land Blvd",
+      "area": "Cambridge",
+      "note": "First come, first served. Closed Thanksgiving Day.",
+      "tags": [
+        "food"
+      ],
+      "why": "The ninth year of the holiday-themed cocktail pop-up, with new 2026 drinks, decorations and a 6-foot Santa.",
+      "url": "https://do617.com/events/2026/11/20/miracle-holiday-pop-up-in-cambridge-tickets",
+      "linkLabel": "Info",
+      "added": "2026-11-09"
+    },
+    {
+      "name": "Miracle Pop-up Bar at Mystic Station",
+      "date": "2026-12-11",
+      "endDate": "2026-12-31",
+      "time": "Mon–Tue from 5 PM; Wed–Sun from 11:30 AM",
+      "startTime": "17:00",
+      "venue": "Mystic Station, 139 Pleasant St",
+      "area": "Malden",
+      "price": "Pay as you go; optional $10/person reservation",
+      "note": "21+. Closed Christmas Eve and Christmas Day. Mon–Tue walk-in only.",
+      "tags": [
+        "food"
+      ],
+      "why": "The kitschy Miracle Christmas cocktail pop-up in Malden, a second location beyond the Kimpton Marlowe one.",
+      "url": "https://www.thebostoncalendar.com/events/miracle-pop-up-bar-at-mystic-station--2",
+      "linkLabel": "Info",
+      "id": "2026-11-30-miracle-pop-up-bar-at-mystic-station",
+      "added": "2026-11-30"
+    },
+    {
+      "name": "Mudflat Open Studio & Pottery Sale",
+      "date": "2026-12-11",
+      "endDate": "2026-12-13",
+      "venue": "Mudflat Studio",
+      "area": "Somerville",
+      "tags": [
+        "somerville",
+        "market"
+      ],
+      "why": "Mudflat's ceramics studio holds its holiday open studio and pottery sale.",
+      "note": "Check Mudflat's page for hours",
+      "url": "https://www.mudflat.org/open-studio-pottery-sales",
+      "linkLabel": "Info",
+      "id": "2026-12-04-mudflat-open-studio-pottery-sale",
+      "added": "2026-11-13"
+    },
+    {
+      "id": "2026-11-06-naughty-list-lounge-88-club",
+      "name": "Naughty List Lounge holiday pop-up bar",
+      "date": "2026-12-11",
+      "endDate": "2027-01-10",
+      "time": "Thu–Fri 7 PM–1 AM; Sat 6 PM–1 AM; Sun 6:30–9 PM",
+      "venue": "The 88 Club, 50 Dalton St",
+      "area": "Boston",
+      "note": "Closed Mon–Wed.",
+      "tags": [
+        "food"
+      ],
+      "why": "Holiday pop-up bar with themed cocktails, live piano and singalongs.",
+      "url": "https://www.88club.boston/naughtylistlounge",
+      "linkLabel": "Info",
+      "added": "2026-11-19"
     },
     {
       "name": "Naughty or Nice Holiday Party",
@@ -1318,6 +736,92 @@
       "added": "2026-12-08"
     },
     {
+      "name": "Publico's Winter Market Holiday Pop-up",
+      "date": "2026-12-11",
+      "endDate": "2026-12-31",
+      "time": "11 AM–12 AM",
+      "startTime": "11:00",
+      "venue": "Publico Street Bistro & Garden, 11 Dorchester St",
+      "area": "South Boston",
+      "note": "Seated reservations, 90-minute limit",
+      "tags": [
+        "food"
+      ],
+      "why": "The garden turns into a holiday market setup with a lit 16-foot tree and market-style drinks.",
+      "url": "https://www.thebostoncalendar.com/events/publico-s-winter-market-holiday-pop-up",
+      "linkLabel": "Info",
+      "id": "2026-12-01-publico-s-winter-market-holiday-pop-up",
+      "added": "2026-11-29"
+    },
+    {
+      "name": "Rooftop Après at Deck 12",
+      "date": "2026-12-11",
+      "endDate": "2027-02-07",
+      "time": "From 5 PM; dates vary",
+      "venue": "Yotel (Deck 12), 65 Seaport Blvd",
+      "area": "Boston",
+      "tags": [
+        "food",
+        "outdoors"
+      ],
+      "why": "Ski-lodge rooftop series with skyline views, fondue and warm cocktails.",
+      "url": "https://do617.com/events/2026/11/13/rooftop-apres-tickets",
+      "linkLabel": "Info",
+      "id": "2026-11-17-rooftop-apr-s-at-deck-12",
+      "added": "2026-11-17"
+    },
+    {
+      "name": "SOLSTICE: Reflections on Winter Light",
+      "date": "2026-12-11",
+      "endDate": "2026-12-21",
+      "time": "Evenings from 5 PM, timed entry",
+      "startTime": "17:00",
+      "venue": "Mount Auburn Cemetery, 580 Mount Auburn St",
+      "area": "Cambridge",
+      "price": "$25–$45",
+      "note": "Timed tickets; some nights already sold out",
+      "tags": [
+        "outdoors",
+        "music"
+      ],
+      "why": "Nighttime walk through light-and-sound installations at Mount Auburn; this year adds four new works.",
+      "url": "https://happeningnext.com/event/solstice-2026-eid1ef0l5caxnxa",
+      "linkLabel": "Tickets",
+      "id": "2026-12-05-solstice-reflections-on-winter-light",
+      "added": "2026-11-21"
+    },
+    {
+      "name": "Sanctuary of Unquiet: The Feminine Divine",
+      "date": "2026-12-11",
+      "endDate": "2027-01-08",
+      "time": "12–6 PM",
+      "startTime": "12:00",
+      "endTime": "18:00",
+      "venue": "Mosesian Center for the Arts, 321 Arsenal St",
+      "area": "Watertown",
+      "tags": [],
+      "why": "An immersive installation exploring power, silence and voice, running alongside the exhibition Tan Vatan (Body and Homeland).",
+      "url": "https://www.mosesianarts.org/events/sanctuary-of-unquiet/",
+      "linkLabel": "Info",
+      "id": "2026-12-08-sanctuary-of-unquiet-the-feminine-divine",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "Santa's Cantina at Loco Fenway",
+      "date": "2026-12-11",
+      "endDate": "2027-01-10",
+      "venue": "Loco Fenway",
+      "area": "Boston",
+      "tags": [
+        "food"
+      ],
+      "why": "A Santa-themed winter-wonderland makeover of a taqueria, with a holiday prix fixe lunch.",
+      "url": "https://www.thebostoncalendar.com/events/the-13-most-festive-bars-and-restaurants-in-boston-this-holiday-season",
+      "linkLabel": "Info",
+      "id": "2026-11-30-santa-s-cantina-at-loco-fenway",
+      "added": "2026-11-30"
+    },
+    {
       "id": "2026-12-11-sht-faced-shakespeare-romeo-juliet",
       "name": "Sh!t-Faced Shakespeare: Romeo & Juliet",
       "date": "2026-12-11",
@@ -1336,6 +840,24 @@
       "added": "2026-12-10"
     },
     {
+      "name": "Sippin' Santa at Shore Leave",
+      "date": "2026-12-11",
+      "endDate": "2026-12-31",
+      "time": "Tue–Wed 5 PM–12 AM; Thu–Sat 5 PM–1 AM",
+      "startTime": "17:00",
+      "venue": "Shore Leave, 11 William E Mullins Way",
+      "area": "Boston",
+      "note": "Closed Sun–Mon. Drag show 12/3, live music from The Electric Heaters 12/17, Laotian pop-up Phaeng & Phiu at dinner",
+      "tags": [
+        "food"
+      ],
+      "why": "Tropical tiki-Christmas pop-up in Shore Leave's downstairs bar, with hot buttered rum and holiday tiki drinks.",
+      "url": "https://www.thebostoncalendar.com/events/sippin-santa-at-shore-leave",
+      "linkLabel": "Info",
+      "id": "2026-11-24-sippin-santa-at-shore-leave",
+      "added": "2026-11-27"
+    },
+    {
       "id": "2026-12-11-smokey-robinson-chevalier",
       "name": "Smokey Robinson",
       "date": "2026-12-11",
@@ -1351,6 +873,79 @@
       "url": "https://americanarenas.com/venue/chevalier-theatre/",
       "linkLabel": "Info",
       "added": "2026-11-24"
+    },
+    {
+      "name": "Snowport Curling Lanes",
+      "date": "2026-12-11",
+      "endDate": "2027-02-28",
+      "venue": "111 Harbor Way, Seaport",
+      "area": "Boston",
+      "price": "Free",
+      "free": true,
+      "tags": [
+        "outdoors"
+      ],
+      "why": "Free curling lanes next to the Snowport market, all winter.",
+      "url": "https://www.bostonseaport.xyz/event/snowport-curling",
+      "linkLabel": "Info",
+      "id": "2026-11-10-snowport-curling-lanes",
+      "added": "2026-11-10"
+    },
+    {
+      "id": "2026-11-06-snowport",
+      "name": "Snowport Holiday Market",
+      "date": "2026-12-11",
+      "endDate": "2026-12-27",
+      "venue": "Snowport, 100 Seaport Blvd",
+      "area": "Seaport",
+      "free": true,
+      "note": "Fri 11 AM–9 PM, Sat 10 AM–9 PM, Sun 10 AM–8 PM, Mon–Thu 3–8 PM",
+      "tags": [
+        "market",
+        "food"
+      ],
+      "why": "The big Seaport holiday market opens Nov 6; general admission is free.",
+      "url": "https://www.boston25news.com/news/local/snowport-holiday-market-returning-boston-seaport-2026-holiday-season/VOOAPT3EP5FXRI4SVYFRFDNRO4/",
+      "linkLabel": "Info",
+      "added": "2026-10-29"
+    },
+    {
+      "id": "2026-11-20-sowa-christmas-market",
+      "name": "SoWa Christmas Market",
+      "date": "2026-12-11",
+      "endDate": "2026-12-27",
+      "time": "4–9 PM",
+      "startTime": "16:00",
+      "endTime": "21:00",
+      "venue": "SoWa Power Station",
+      "area": "South End",
+      "price": "$10 at the door",
+      "tags": [
+        "market",
+        "food"
+      ],
+      "why": "Indoor holiday market, open Nov 20 to Dec 27.",
+      "url": "https://www.thebostoncalendar.com/events/11th-annual-sowa-christmas-market-november-20-december-27",
+      "linkLabel": "Info",
+      "added": "2026-10-29"
+    },
+    {
+      "id": "2026-12-03-somerville-illuminations",
+      "name": "Somerville Illuminations 2026 (self-guided lights tour)",
+      "date": "2026-12-11",
+      "endDate": "2027-01-05",
+      "venue": "Houses around Somerville (online map)",
+      "area": "Somerville",
+      "free": true,
+      "note": "Houses can add themselves to the map until Dec 10. No trolley tours this year.",
+      "tags": [
+        "somerville",
+        "outdoors"
+      ],
+      "why": "A month of holiday light displays at Somerville homes, toured on your own with an online map. Free.",
+      "url": "https://www.thebostoncalendar.com/events/somerville-illuminations-2023",
+      "linkLabel": "Info",
+      "added": "2026-12-03"
     },
     {
       "name": "Sound In Air V",
@@ -1373,22 +968,6 @@
       "added": "2026-12-08"
     },
     {
-      "id": "2026-12-11-the-room-after-midnite",
-      "name": "After Midnite: The Room",
-      "date": "2026-12-11",
-      "time": "11:59 PM",
-      "startTime": "23:59",
-      "venue": "Coolidge Corner Theatre, 290 Harvard St",
-      "area": "Brookline",
-      "tags": [
-        "film"
-      ],
-      "why": "A midnight screening of Tommy Wiseau's cult disaster film in the After Midnite series.",
-      "url": "https://coolidge.org/films/room",
-      "linkLabel": "Info",
-      "added": "2026-11-23"
-    },
-    {
       "id": "2026-12-11-tito-puente-jr-armory",
       "name": "Spotlight Series: Tito Puente Jr.",
       "date": "2026-12-11",
@@ -1405,6 +984,113 @@
       ],
       "why": "Tito Puente Jr. and his ensemble play a Latin dance concert, with Conjunto Obaye opening.",
       "url": "https://www.thebostoncalendar.com/events/arts-at-the-armory-spotlight-series-presents-tito-puente-jr",
+      "linkLabel": "Info",
+      "added": "2026-11-23"
+    },
+    {
+      "name": "The Art of Banksy",
+      "date": "2026-12-11",
+      "endDate": "2027-01-03",
+      "time": "10 AM–6 PM",
+      "startTime": "10:00",
+      "endTime": "18:00",
+      "venue": "Saunders Castle at Park Plaza, 130 Columbus Ave",
+      "area": "Boston",
+      "price": "From $34.50",
+      "note": "Unauthorized exhibit; not curated by Banksy",
+      "tags": [],
+      "why": "More than 150 Banksy works from private collections, including Flower Thrower and Girl with Balloon.",
+      "url": "https://feverup.com/m/833937",
+      "linkLabel": "Tickets",
+      "id": "2026-11-21-the-art-of-banksy",
+      "added": "2026-11-21"
+    },
+    {
+      "id": "2026-12-11-ica-exploding-plastic-revisited",
+      "name": "The Inevitable Return: Exploding Plastic Revisited",
+      "date": "2026-12-11",
+      "time": "7 PM",
+      "startTime": "19:00",
+      "endTime": "23:00",
+      "venue": "Institute of Contemporary Art, 25 Harbor Shore Dr",
+      "area": "Boston",
+      "price": "$20 (free for ICA members, $17 seniors, $15 students; includes museum admission)",
+      "note": "Strobe and flashing-light warning",
+      "tags": [
+        "music"
+      ],
+      "why": "A 60th-anniversary revival of Warhol and the Velvet Underground's 1966 Exploding Plastic Inevitable at the ICA, with noise and experimental electronic sets, installations and the Dregs Liquid Light Show. Performers include Pleasure Coffin, tante pabs, and Stephin Merritt with Luke Kempton Williams; it was an RA Pick.",
+      "url": "https://www.icaboston.org/events/the-inevitable-return-exploding-plastic-revisited/",
+      "linkLabel": "Tickets",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "2026-12-04-the-merriest-month-at-bow-market",
+      "name": "The Merriest Month at Bow Market",
+      "date": "2026-12-11",
+      "endDate": "2026-12-25",
+      "venue": "Bow Market, 1 Bow Market Way",
+      "area": "Somerville",
+      "tags": [
+        "somerville",
+        "market",
+        "food"
+      ],
+      "why": "Bow Market's month-long holiday program with a different theme each week: seasonal drinks, a community 5K, a book shop crawl and plant workshops.",
+      "url": "https://www.bowmarketsomerville.com/themerriestmonth",
+      "linkLabel": "Info",
+      "added": "2026-12-06"
+    },
+    {
+      "name": "The Rink at the Tall Ship",
+      "date": "2026-12-11",
+      "endDate": "2027-02-28",
+      "time": "From 11 AM",
+      "startTime": "11:00",
+      "venue": "The Tall Ship",
+      "area": "Boston",
+      "tags": [
+        "outdoors",
+        "food"
+      ],
+      "why": "Waterfront skating with ice bumper cars and chalet lounges; opens Black Friday.",
+      "url": "https://do617.com/events/2026/11/27/the-rink-1795522201",
+      "linkLabel": "Info",
+      "id": "2026-11-27-the-rink-at-the-tall-ship",
+      "added": "2026-11-25"
+    },
+    {
+      "name": "The Slutcracker",
+      "date": "2026-12-11",
+      "endDate": "2027-01-03",
+      "time": "8 PM",
+      "startTime": "20:00",
+      "venue": "Somerville Theatre",
+      "area": "Somerville",
+      "note": "Dec 4–5 on the theatre calendar",
+      "tags": [
+        "somerville"
+      ],
+      "why": "Somerville's long-running burlesque take on The Nutcracker; worth booking ahead.",
+      "url": "https://www.somervilletheatre.com/production/the-slutcracker/",
+      "linkLabel": "Tickets",
+      "id": "2026-12-04-the-slutcracker",
+      "added": "2026-11-04"
+    },
+    {
+      "id": "2026-12-11-weisstronauts-holiday-jubilee",
+      "name": "The Weisstronauts' 28th Annual Holiday Jubilee",
+      "date": "2026-12-11",
+      "time": "7 PM",
+      "startTime": "19:00",
+      "venue": "The Lilypad, 1353 Cambridge St",
+      "area": "Cambridge",
+      "price": "$20",
+      "tags": [
+        "music"
+      ],
+      "why": "The 28th edition of a long-running holiday show by Boston band the Weisstronauts, in Inman Square.",
+      "url": "https://www.lilypadinman.com/home",
       "linkLabel": "Info",
       "added": "2026-11-23"
     },
@@ -1443,6 +1129,22 @@
       "added": "2026-11-13"
     },
     {
+      "name": "Upside Down Holiday Trees at the Liberty Hotel",
+      "date": "2026-12-11",
+      "endDate": "2026-12-31",
+      "time": "Mon–Thu 11:30 AM–11 PM; Fri–Sat 12 PM–1 AM; Sun 10 AM–10 PM",
+      "venue": "Liberty Hotel, 215 Charles St",
+      "area": "Boston",
+      "tags": [
+        "food"
+      ],
+      "why": "Trees hung upside down in the former jail's 90-foot rotunda bar, with cocktails and small plates.",
+      "url": "https://www.thebostoncalendar.com/events/upside-down-holiday-trees-at-the-liberty-hotel-lobby-bar",
+      "linkLabel": "Info",
+      "id": "2026-11-21-upside-down-holiday-trees-at-the-liberty-hotel",
+      "added": "2026-11-21"
+    },
+    {
       "name": "Vinyl Takeover at Aeronaut",
       "date": "2026-12-11",
       "time": "6–10 PM",
@@ -1465,23 +1167,6 @@
       "added": "2026-11-13"
     },
     {
-      "id": "2026-12-11-weisstronauts-holiday-jubilee",
-      "name": "The Weisstronauts' 28th Annual Holiday Jubilee",
-      "date": "2026-12-11",
-      "time": "7 PM",
-      "startTime": "19:00",
-      "venue": "The Lilypad, 1353 Cambridge St",
-      "area": "Cambridge",
-      "price": "$20",
-      "tags": [
-        "music"
-      ],
-      "why": "The 28th edition of a long-running holiday show by Boston band the Weisstronauts, in Inman Square.",
-      "url": "https://www.lilypadinman.com/home",
-      "linkLabel": "Info",
-      "added": "2026-11-23"
-    },
-    {
       "id": "2026-12-11-whiskey-wonderland-short-path",
       "name": "Whiskey Wonderland at Short Path Distillery",
       "date": "2026-12-11",
@@ -1498,6 +1183,76 @@
       "url": "https://shortpathdistillery.com/barrelhouse-bar/",
       "linkLabel": "Info",
       "added": "2026-12-09"
+    },
+    {
+      "name": "Whoville Pop-Up at Park-9 Dog Bar",
+      "date": "2026-12-11",
+      "endDate": "2026-12-30",
+      "time": "From 5 PM",
+      "startTime": "17:00",
+      "venue": "Park-9 Dog Bar, 48 Waters Ave",
+      "area": "Everett",
+      "price": "Free entry without a dog; dog day pass $12 Mon–Thu, $15 Fri–Sun",
+      "note": "Closed Dec 24–25",
+      "tags": [
+        "food"
+      ],
+      "why": "Park-9's off-leash dog bar is decorated as Whoville through Dec 30.",
+      "url": "https://do617.com/events/2026/11/16/whoville-pop-up-1794499440",
+      "linkLabel": "Info",
+      "id": "2026-12-08-whoville-pop-up-at-park-9-dog-bar",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "Winter Oasis at View Boston",
+      "date": "2026-12-11",
+      "endDate": "2027-02-28",
+      "time": "12–10 PM",
+      "startTime": "12:00",
+      "endTime": "22:00",
+      "venue": "Stratus bar, View Boston (Prudential Tower)",
+      "area": "Boston",
+      "price": "$34",
+      "note": "Seating first come, first served",
+      "tags": [
+        "food"
+      ],
+      "why": "The bar atop the Pru is decked in icicles and lights, with holiday cocktails, small bites and city views.",
+      "url": "https://do617.com/events/2026/11/21/winter-oasis-at-view-boston-tickets",
+      "linkLabel": "Info",
+      "id": "2026-11-21-winter-oasis-at-view-boston",
+      "added": "2026-11-26"
+    },
+    {
+      "name": "Winter Wonder Lounge at Earls",
+      "date": "2026-12-11",
+      "endDate": "2027-01-03",
+      "venue": "Earls Kitchen + Bar, 800 Boylston St (Prudential Center)",
+      "area": "Boston",
+      "note": "Bookable for up to 12 via OpenTable",
+      "tags": [
+        "food"
+      ],
+      "why": "A wintry lounge set-up at Earls in the Pru, bookable for groups.",
+      "url": "https://www.opentable.com/r/earls-kitchen-and-bar-boston-prudential-center-boston",
+      "linkLabel": "Info",
+      "id": "2026-12-08-winter-wonder-lounge-at-earls",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "Wusong Wonderland holiday tiki pop-up",
+      "date": "2026-12-11",
+      "endDate": "2027-01-15",
+      "venue": "Wusong Road, 112 Mt. Auburn St",
+      "area": "Cambridge",
+      "tags": [
+        "food"
+      ],
+      "why": "Harvard Square tiki bar goes full holiday, with seasonal tiki mugs, festive cocktails and a seasonal menu.",
+      "url": "https://www.thebostoncalendar.com/events/the-13-most-festive-bars-and-restaurants-in-boston-this-holiday-season",
+      "linkLabel": "Info",
+      "id": "2026-12-01-wusong-wonderland-holiday-tiki-pop-up",
+      "added": "2026-11-27"
     },
     {
       "id": "2026-12-11-xmortis-uber-gothic-formal",
@@ -1520,25 +1275,24 @@
       "added": "2026-12-10"
     },
     {
-      "name": "SMALL ⭐ MART Holiday Market",
-      "date": "2026-12-12",
-      "time": "11 AM–4 PM",
-      "startTime": "11:00",
-      "venue": "Crystal Ballroom at Somerville Theatre, 55 Davis Sq",
-      "area": "Somerville",
-      "note": "Saturdays Dec 12 and 19",
+      "name": "ZooLights at Stone Zoo",
+      "date": "2026-12-11",
+      "endDate": "2027-01-03",
+      "time": "4–9:30 PM",
+      "startTime": "16:00",
+      "endTime": "21:30",
+      "venue": "Stone Zoo",
+      "area": "Stoneham",
+      "price": "Varies by date",
+      "note": "Nightly; closed Thanksgiving and Christmas",
       "tags": [
-        "somerville",
-        "market"
+        "outdoors"
       ],
-      "why": "About 50 local vendors selling art, handmade goods, vintage, records and gifts, with a full bar and snacks. Free admission.",
-      "url": "https://www.eventbrite.com/e/2005405603143",
+      "why": "The zoo's holiday light walk opens Nov 20.",
+      "url": "https://thrillzing.com/seasonal-events/zoolights-2026-stone-zoo/",
       "linkLabel": "Info",
-      "id": "2026-12-05-small-mart-holiday-market",
-      "added": "2026-11-30",
-      "endTime": "16:00",
-      "price": "Free",
-      "free": true
+      "id": "2026-11-20-zoolights-at-stone-zoo",
+      "added": "2026-11-05"
     },
     {
       "id": "2026-12-12-after-brunch-brunch-sessions",
@@ -1558,7 +1312,23 @@
       "url": "https://www.basslineboston.com/after-brunch/after-brunch-sessions-vol-1-citrus-and-salt-dec-12",
       "linkLabel": "Info",
       "added": "2026-11-08",
-      "endTime": "02:00"
+      "endTime": "02:00",
+      "pick": true
+    },
+    {
+      "id": "2026-12-12-the-shining-35mm-coolidge",
+      "name": "After Midnite: The Shining (35mm)",
+      "date": "2026-12-12",
+      "venue": "Coolidge Corner Theatre",
+      "area": "Brookline",
+      "tags": [
+        "film"
+      ],
+      "why": "Kubrick's The Shining on 35mm in the Coolidge's late-night After Midnite series.",
+      "url": "https://coolidge.org/films/shining",
+      "linkLabel": "Info",
+      "added": "2026-11-16",
+      "pick": true
     },
     {
       "name": "Anthony Williams' Urban Nutcracker (25th season)",
@@ -1712,22 +1482,6 @@
       "added": "2026-11-17"
     },
     {
-      "id": "2026-12-12-decline-of-western-civilization-part-ii-john-wilson",
-      "name": "The Decline of Western Civilization Part II: The Metal Years – intro by John Wilson",
-      "date": "2026-12-12",
-      "time": "9:30 PM",
-      "startTime": "21:30",
-      "venue": "Brattle Theatre, 40 Brattle St",
-      "area": "Cambridge",
-      "tags": [
-        "film"
-      ],
-      "why": "John Wilson introduces Penelope Spheeris's hair-metal documentary, the late show after his sold-out History of Concrete screening.",
-      "url": "https://brattlefilm.org/purchase/1765549/",
-      "linkLabel": "Tickets",
-      "added": "2026-12-06"
-    },
-    {
       "id": "2026-12-12-destruction-of-the-tea-town-meeting",
       "name": "Destruction of the Tea: Boston Tea Party Anniversary Town Meeting",
       "date": "2026-12-12",
@@ -1832,18 +1586,23 @@
       "added": "2026-12-09"
     },
     {
-      "name": "fruitstand presents: thot 100",
+      "name": "Founders Memorial Rink Opening Celebration",
       "date": "2026-12-12",
-      "venue": "Cambridge (see listing)",
-      "area": "Cambridge",
-      "price": "$15",
+      "time": "4:30–7:15 PM",
+      "startTime": "16:30",
+      "endTime": "19:15",
+      "venue": "Founders Memorial Rink",
+      "area": "Somerville",
+      "note": "Free public skate sessions 5–6 PM and 6:15–7:15 PM",
       "tags": [
-        "djs"
+        "somerville",
+        "outdoors"
       ],
-      "url": "https://www.thebostoncalendar.com/events/105-magical-things-to-do-in-boston-december-2026",
+      "why": "The City of Somerville opens its rink for the season with two free public skate sessions.",
+      "url": "https://www.somervillema.gov/events/2026/12/12/founders-memorial-rink-opening-celebration",
       "linkLabel": "Info",
-      "id": "2026-12-12-fruitstand-presents-thot-100",
-      "added": "2026-12-04"
+      "id": "2026-12-12-founders-memorial-rink-opening-celebrati",
+      "added": "2026-12-11"
     },
     {
       "name": "Great Brewery Bake Off: Holiday Edition",
@@ -1993,6 +1752,22 @@
       "added": "2026-11-23"
     },
     {
+      "name": "Marché de Noël: French Holiday Wine Tasting",
+      "date": "2026-12-12",
+      "time": "11 AM",
+      "startTime": "11:00",
+      "venue": "Ansonia Wines",
+      "area": "Boston",
+      "tags": [
+        "food"
+      ],
+      "why": "A Saturday French holiday wine tasting at Ansonia Wines.",
+      "url": "https://www.thebostoncalendar.com/events/ansonia-wines-marche-de-noel-french-holiday-wine-tasting",
+      "linkLabel": "Info",
+      "id": "2026-12-12-march-de-no-l-french-holiday-wine-tastin",
+      "added": "2026-12-11"
+    },
+    {
       "id": "2026-12-12-molecular-elar-lilypad",
       "name": "Molecular: ELAR live",
       "date": "2026-12-12",
@@ -2008,40 +1783,6 @@
       "url": "https://www.lilypadinman.com/home/2026/12/12/molecular",
       "linkLabel": "Info",
       "added": "2026-12-02"
-    },
-    {
-      "id": "2026-12-12-murder-at-the-art-museum-scavenger-hunt",
-      "name": "Watson Adventures' Murder at the Art Museum Scavenger Hunt",
-      "date": "2026-12-12",
-      "time": "2 PM",
-      "startTime": "14:00",
-      "endTime": "16:30",
-      "venue": "Museum of Fine Arts, Boston",
-      "area": "Boston",
-      "price": "$19 plus museum admission",
-      "note": "Advance purchase required",
-      "tags": [],
-      "why": "A team murder-mystery hunt for adults in the MFA galleries: you follow art-based clues about a murdered curator and a planned Leonardo purchase, then crack a code to name the killer.",
-      "url": "https://www.thebostoncalendar.com/events/watson-adventures-murder-at-the-art-museum-scavenger-hunt--8",
-      "linkLabel": "Info",
-      "added": "2026-12-10"
-    },
-    {
-      "name": "Premiere Series: Oysters, Champagne and Caviar",
-      "date": "2026-12-12",
-      "time": "7:30–9 PM",
-      "startTime": "19:30",
-      "endTime": "21:00",
-      "venue": "Formaggio Kitchen",
-      "area": "Cambridge",
-      "tags": [
-        "food"
-      ],
-      "why": "A Formaggio Kitchen tasting of caviar with sparkling wine and a selection of oysters.",
-      "url": "https://do617.com/events/2026/12/12/premiere-series-oysters-champagne-and-caviar-150-tickets",
-      "linkLabel": "Tickets",
-      "id": "2026-12-12-premiere-series-oysters-champagne-and-caviar",
-      "added": "2026-12-08"
     },
     {
       "name": "PROVINCE 44 presents Oden & Fatzo",
@@ -2062,6 +1803,38 @@
       "added": "2026-12-05"
     },
     {
+      "name": "Phaeng & Phiu Lao Pop-Up at Shore Leave",
+      "date": "2026-12-12",
+      "endDate": "2026-12-31",
+      "venue": "Shore Leave, 11 William E Mullins Way",
+      "area": "South Boston",
+      "tags": [
+        "food"
+      ],
+      "why": "Chef Veo's Phaeng & Phiu brings Lao food to Shore Leave for a December pop-up.",
+      "url": "https://www.thebostoncalendar.com/events/phaeng-phiu-lao-pop-up-at-shore-leave",
+      "linkLabel": "Info",
+      "id": "2026-12-12-phaeng-phiu-lao-pop-up-at-shore-leave",
+      "added": "2026-12-11"
+    },
+    {
+      "name": "Premiere Series: Oysters, Champagne and Caviar",
+      "date": "2026-12-12",
+      "time": "7:30–9 PM",
+      "startTime": "19:30",
+      "endTime": "21:00",
+      "venue": "Formaggio Kitchen",
+      "area": "Cambridge",
+      "tags": [
+        "food"
+      ],
+      "why": "A Formaggio Kitchen tasting of caviar with sparkling wine and a selection of oysters.",
+      "url": "https://do617.com/events/2026/12/12/premiere-series-oysters-champagne-and-caviar-150-tickets",
+      "linkLabel": "Tickets",
+      "id": "2026-12-12-premiere-series-oysters-champagne-and-caviar",
+      "added": "2026-12-08"
+    },
+    {
       "name": "SAF Holiday Art Fair at Bow Market",
       "date": "2026-12-12",
       "venue": "Bow Market, 1 Bow Market Way",
@@ -2075,6 +1848,47 @@
       "linkLabel": "Info",
       "id": "2026-12-12-saf-holiday-art-fair-at-bow-market",
       "added": "2026-11-21"
+    },
+    {
+      "name": "SMALL ⭐ MART Holiday Market",
+      "date": "2026-12-12",
+      "time": "11 AM–4 PM",
+      "startTime": "11:00",
+      "venue": "Crystal Ballroom at Somerville Theatre, 55 Davis Sq",
+      "area": "Somerville",
+      "note": "Saturdays Dec 12 and 19",
+      "tags": [
+        "somerville",
+        "market"
+      ],
+      "why": "About 50 local vendors selling art, handmade goods, vintage, records and gifts, with a full bar and snacks. Free admission.",
+      "url": "https://www.eventbrite.com/e/2005405603143",
+      "linkLabel": "Info",
+      "id": "2026-12-05-small-mart-holiday-market",
+      "added": "2026-11-30",
+      "endTime": "16:00",
+      "price": "Free",
+      "free": true
+    },
+    {
+      "name": "Santa Speedo Run",
+      "date": "2026-12-12",
+      "time": "11 AM–2 PM",
+      "startTime": "11:00",
+      "endTime": "14:00",
+      "venue": "BronCore Fitness, 42 Court St",
+      "area": "Boston",
+      "price": "Free",
+      "free": true,
+      "note": "Holiday outfits encouraged; donations to the Animal Rescue League welcome",
+      "tags": [
+        "outdoors"
+      ],
+      "why": "A one-mile holiday-costume run through Government Center, the North End and Faneuil Hall.",
+      "url": "https://www.thebostoncalendar.com/events/2026-santa-speedo-run",
+      "linkLabel": "Info",
+      "id": "2026-12-12-santa-speedo-run",
+      "added": "2026-12-11"
     },
     {
       "name": "Seaport Holiday Stroll",
@@ -2175,6 +1989,22 @@
       "added": "2026-12-08"
     },
     {
+      "name": "Taste the 254: Guided Kenyan Coffee Tasting",
+      "date": "2026-12-12",
+      "time": "11 AM",
+      "startTime": "11:00",
+      "venue": "First Street Market",
+      "area": "Cambridge",
+      "tags": [
+        "food"
+      ],
+      "why": "A guided tasting of Kenyan coffees on Saturday morning.",
+      "url": "https://www.thebostoncalendar.com/events/taste-the-254-guided-kenyan-coffee-tasting--3",
+      "linkLabel": "Info",
+      "id": "2026-12-12-taste-the-254-guided-kenyan-coffee-tasti",
+      "added": "2026-12-11"
+    },
+    {
       "name": "The 8-Bit Big Band: The Great Video Game Songbook",
       "date": "2026-12-12",
       "time": "8–11 PM",
@@ -2192,39 +2022,20 @@
       "added": "2026-12-07"
     },
     {
-      "name": "the L club: Holiday Reset",
+      "id": "2026-12-12-decline-of-western-civilization-part-ii-john-wilson",
+      "name": "The Decline of Western Civilization Part II: The Metal Years – intro by John Wilson",
       "date": "2026-12-12",
-      "time": "9:30 PM–1 AM",
+      "time": "9:30 PM",
       "startTime": "21:30",
-      "endTime": "01:00",
-      "venue": "nathálie wine bar, 186 Brookline Ave",
-      "area": "Boston",
-      "price": "$10 advance / $15 door",
-      "note": "21+",
-      "tags": [
-        "house",
-        "djs"
-      ],
-      "why": "Holiday edition of nathálie's LGBTQ+ dance night, with a house-focused set from DJ BLXSS.",
-      "url": "https://resy.com/cities/boston-ma/venues/nathalie-wine-bar/events/the-l-club-holiday-reset-lgbtqia-dance-party-in-fenway-boston-2026-12-12-6/preview/a511f38d-0330-4acc-91b5-d312df61cceb?date=2026-11-28&seats=2",
-      "linkLabel": "Tickets",
-      "id": "2026-12-12-the-l-club-holiday-reset",
-      "added": "2026-12-05"
-    },
-    {
-      "id": "2026-12-12-the-shining-35mm-coolidge",
-      "name": "After Midnite: The Shining (35mm)",
-      "date": "2026-12-12",
-      "venue": "Coolidge Corner Theatre",
-      "area": "Brookline",
+      "venue": "Brattle Theatre, 40 Brattle St",
+      "area": "Cambridge",
       "tags": [
         "film"
       ],
-      "why": "Kubrick's The Shining on 35mm in the Coolidge's late-night After Midnite series.",
-      "url": "https://coolidge.org/films/shining",
-      "linkLabel": "Info",
-      "added": "2026-11-16",
-      "pick": true
+      "why": "John Wilson introduces Penelope Spheeris's hair-metal documentary, the late show after his sold-out History of Concrete screening.",
+      "url": "https://brattlefilm.org/purchase/1765549/",
+      "linkLabel": "Tickets",
+      "added": "2026-12-06"
     },
     {
       "name": "Unsilent Night in Harvard Square",
@@ -2263,6 +2074,57 @@
       "linkLabel": "Info",
       "id": "2026-12-12-vintage-winter-wonderland-at-the-revere-hotel",
       "added": "2026-12-07"
+    },
+    {
+      "id": "2026-12-12-murder-at-the-art-museum-scavenger-hunt",
+      "name": "Watson Adventures' Murder at the Art Museum Scavenger Hunt",
+      "date": "2026-12-12",
+      "time": "2 PM",
+      "startTime": "14:00",
+      "endTime": "16:30",
+      "venue": "Museum of Fine Arts, Boston",
+      "area": "Boston",
+      "price": "$19 plus museum admission",
+      "note": "Advance purchase required",
+      "tags": [],
+      "why": "A team murder-mystery hunt for adults in the MFA galleries: you follow art-based clues about a murdered curator and a planned Leonardo purchase, then crack a code to name the killer.",
+      "url": "https://www.thebostoncalendar.com/events/watson-adventures-murder-at-the-art-museum-scavenger-hunt--8",
+      "linkLabel": "Info",
+      "added": "2026-12-10"
+    },
+    {
+      "name": "fruitstand presents: thot 100",
+      "date": "2026-12-12",
+      "venue": "Cambridge (see listing)",
+      "area": "Cambridge",
+      "price": "$15",
+      "tags": [
+        "djs"
+      ],
+      "url": "https://www.thebostoncalendar.com/events/105-magical-things-to-do-in-boston-december-2026",
+      "linkLabel": "Info",
+      "id": "2026-12-12-fruitstand-presents-thot-100",
+      "added": "2026-12-04"
+    },
+    {
+      "name": "the L club: Holiday Reset",
+      "date": "2026-12-12",
+      "time": "9:30 PM–1 AM",
+      "startTime": "21:30",
+      "endTime": "01:00",
+      "venue": "nathálie wine bar, 186 Brookline Ave",
+      "area": "Boston",
+      "price": "$10 advance / $15 door",
+      "note": "21+",
+      "tags": [
+        "house",
+        "djs"
+      ],
+      "why": "Holiday edition of nathálie's LGBTQ+ dance night, with a house-focused set from DJ BLXSS.",
+      "url": "https://resy.com/cities/boston-ma/venues/nathalie-wine-bar/events/the-l-club-holiday-reset-lgbtqia-dance-party-in-fenway-boston-2026-12-12-6/preview/a511f38d-0330-4acc-91b5-d312df61cceb?date=2026-11-28&seats=2",
+      "linkLabel": "Tickets",
+      "id": "2026-12-12-the-l-club-holiday-reset",
+      "added": "2026-12-05"
     },
     {
       "name": "vyo͞o 10th anniversary finale (w/ Steep): Taylor Shockley open to close",
@@ -2477,6 +2339,26 @@
       "added": "2026-11-18"
     },
     {
+      "name": "Lynn Vintage Warehouse (Bobby from Boston)",
+      "date": "2026-12-13",
+      "time": "11 AM–4 PM",
+      "startTime": "11:00",
+      "endTime": "16:00",
+      "venue": "545 Washington St",
+      "area": "Lynn",
+      "price": "Free",
+      "free": true,
+      "note": "Open to the public on Sundays",
+      "tags": [
+        "market"
+      ],
+      "why": "A large vintage clothing warehouse open for browsing on Sunday afternoons.",
+      "url": "https://www.thebostoncalendar.com/events/bobby-from-boston-vintage-market--29",
+      "linkLabel": "Info",
+      "id": "2026-12-13-lynn-vintage-warehouse-bobby-from-boston",
+      "added": "2026-12-11"
+    },
+    {
       "name": "Marketa Lazarová 4K (Werwulf Watch List)",
       "date": "2026-12-13",
       "endDate": "2026-12-15",
@@ -2527,23 +2409,18 @@
       "added": "2026-12-08"
     },
     {
-      "name": "Somerville Lantern-Making Workshop",
+      "name": "Pakeezah (restoration), Cinema Masala",
       "date": "2026-12-13",
-      "time": "4–7 PM",
-      "startTime": "16:00",
-      "endTime": "19:00",
-      "venue": "Connexion",
-      "area": "Somerville",
-      "free": true,
-      "note": "Another workshop Dec 16, 5:30–7:30 PM at Somerville Public Library",
+      "venue": "Coolidge Corner Theatre",
+      "area": "Brookline",
       "tags": [
-        "somerville"
+        "film"
       ],
-      "why": "Free workshop to make a lantern for the Dec 17 Somerville Lantern Parade on the Community Path.",
-      "url": "https://somervilleartscouncil.org/events/lantern-parade/",
-      "linkLabel": "Info",
-      "id": "2026-12-13-somerville-lantern-making-workshop",
-      "added": "2026-12-07"
+      "why": "A one-time screening of the restored 1972 Bollywood classic in the Coolidge's Cinema Masala series.",
+      "url": "https://coolidge.org/films/pakeezah",
+      "linkLabel": "Tickets",
+      "id": "2026-12-13-pakeezah-restoration-cinema-masala",
+      "added": "2026-12-11"
     },
     {
       "id": "2026-12-13-sowa-vintage-market",
@@ -2563,6 +2440,25 @@
       "url": "https://www.thebostoncalendar.com/events/sowa-vintage-market--408",
       "linkLabel": "Info",
       "added": "2026-12-10"
+    },
+    {
+      "name": "Somerville Lantern-Making Workshop",
+      "date": "2026-12-13",
+      "time": "4–7 PM",
+      "startTime": "16:00",
+      "endTime": "19:00",
+      "venue": "Connexion",
+      "area": "Somerville",
+      "free": true,
+      "note": "Another workshop Dec 16, 5:30–7:30 PM at Somerville Public Library",
+      "tags": [
+        "somerville"
+      ],
+      "why": "Free workshop to make a lantern for the Dec 17 Somerville Lantern Parade on the Community Path.",
+      "url": "https://somervilleartscouncil.org/events/lantern-parade/",
+      "linkLabel": "Info",
+      "id": "2026-12-13-somerville-lantern-making-workshop",
+      "added": "2026-12-07"
     },
     {
       "id": "2026-12-13-the-women-illeana-douglas-brattle",
@@ -2917,23 +2813,6 @@
       "added": "2026-11-26"
     },
     {
-      "id": "2026-12-17-kiss-kiss-bang-bang-rewind",
-      "name": "Rewind!: Kiss Kiss Bang Bang",
-      "date": "2026-12-17",
-      "time": "7 PM",
-      "startTime": "19:00",
-      "venue": "Coolidge Corner Theatre, 290 Harvard St",
-      "area": "Brookline",
-      "note": "Separate-ticket 21+ afterparty",
-      "tags": [
-        "film"
-      ],
-      "why": "Shane Black's Christmas-set dark-comedy noir in the Rewind! series, with an afterparty.",
-      "url": "https://coolidge.org/films/kiss-kiss-bang-bang-2005",
-      "linkLabel": "Info",
-      "added": "2026-11-23"
-    },
-    {
       "id": "2026-12-17-lectures-on-tap-conscious-machines",
       "name": "Lectures On Tap: Conscious Machines",
       "date": "2026-12-17",
@@ -2969,6 +2848,23 @@
       "linkLabel": "Info",
       "id": "2026-12-17-noise-christmas-party",
       "added": "2026-12-05"
+    },
+    {
+      "id": "2026-12-17-kiss-kiss-bang-bang-rewind",
+      "name": "Rewind!: Kiss Kiss Bang Bang",
+      "date": "2026-12-17",
+      "time": "7 PM",
+      "startTime": "19:00",
+      "venue": "Coolidge Corner Theatre, 290 Harvard St",
+      "area": "Brookline",
+      "note": "Separate-ticket 21+ afterparty",
+      "tags": [
+        "film"
+      ],
+      "why": "Shane Black's Christmas-set dark-comedy noir in the Rewind! series, with an afterparty.",
+      "url": "https://coolidge.org/films/kiss-kiss-bang-bang-2005",
+      "linkLabel": "Info",
+      "added": "2026-11-23"
     },
     {
       "id": "2026-12-17-roller-rink-jam-spy-bar",
@@ -3048,22 +2944,6 @@
       "added": "2026-11-30"
     },
     {
-      "id": "2026-12-15-dune-part-three-70mm",
-      "name": "Dune: Part Three in 70mm",
-      "date": "2026-12-18",
-      "endDate": "2026-12-24",
-      "venue": "Coolidge Corner Theatre, 290 Harvard St",
-      "area": "Brookline",
-      "note": "Tue 12/15 6 PM and Thu 12/17 6:30 PM, then daily from Fri 12/18",
-      "tags": [
-        "film"
-      ],
-      "why": "The Coolidge is showing Dune: Part Three on a 70mm print in Moviehouse 1.",
-      "url": "https://coolidge.org/node/76142",
-      "linkLabel": "Info",
-      "added": "2026-11-23"
-    },
-    {
       "name": "After Midnite: Hundreds of Beavers",
       "date": "2026-12-18",
       "venue": "Coolidge Corner Theatre, 290 Harvard St",
@@ -3090,6 +2970,22 @@
       "linkLabel": "Tickets",
       "id": "2026-12-18-dial-code-santa-claus-restoration",
       "added": "2026-11-21"
+    },
+    {
+      "id": "2026-12-15-dune-part-three-70mm",
+      "name": "Dune: Part Three in 70mm",
+      "date": "2026-12-18",
+      "endDate": "2026-12-24",
+      "venue": "Coolidge Corner Theatre, 290 Harvard St",
+      "area": "Brookline",
+      "note": "Tue 12/15 6 PM and Thu 12/17 6:30 PM, then daily from Fri 12/18",
+      "tags": [
+        "film"
+      ],
+      "why": "The Coolidge is showing Dune: Part Three on a 70mm print in Moviehouse 1.",
+      "url": "https://coolidge.org/node/76142",
+      "linkLabel": "Info",
+      "added": "2026-11-23"
     },
     {
       "name": "Hole Show: Crone Hole",
@@ -3162,22 +3058,6 @@
       "added": "2026-11-24"
     },
     {
-      "id": "2026-12-18-speedway-holiday-stroll",
-      "name": "The Speedway Holiday Stroll",
-      "date": "2026-12-18",
-      "endDate": "2026-12-20",
-      "venue": "Charles River Speedway",
-      "area": "Brighton",
-      "free": true,
-      "tags": [
-        "market"
-      ],
-      "why": "A free three-day holiday stroll at the Speedway, the food-and-shop complex by the Charles.",
-      "url": "https://www.thebostoncalendar.com/events/105-magical-things-to-do-in-boston-december-2026",
-      "linkLabel": "Info",
-      "added": "2026-12-02"
-    },
-    {
       "id": "2026-12-18-street-dogs-wreck-the-halls",
       "name": "Street Dogs: Wreck the Halls",
       "date": "2026-12-18",
@@ -3192,6 +3072,22 @@
       "url": "https://www.bostonglobe.com/2026/11/06/arts/things-to-do-in-boston-holidays/",
       "linkLabel": "Info",
       "added": "2026-11-24"
+    },
+    {
+      "id": "2026-12-18-speedway-holiday-stroll",
+      "name": "The Speedway Holiday Stroll",
+      "date": "2026-12-18",
+      "endDate": "2026-12-20",
+      "venue": "Charles River Speedway",
+      "area": "Brighton",
+      "free": true,
+      "tags": [
+        "market"
+      ],
+      "why": "A free three-day holiday stroll at the Speedway, the food-and-shop complex by the Charles.",
+      "url": "https://www.thebostoncalendar.com/events/105-magical-things-to-do-in-boston-december-2026",
+      "linkLabel": "Info",
+      "added": "2026-12-02"
     },
     {
       "name": "Vortex Ecstatic Dance: Return of the Light",
@@ -3280,24 +3176,6 @@
       "added": "2026-12-02"
     },
     {
-      "id": "2026-12-19-copley-square-outdoor-holiday-movies",
-      "name": "Free Outdoor Holiday Movies in Copley Square",
-      "date": "2026-12-19",
-      "endDate": "2026-12-20",
-      "venue": "Copley Square",
-      "area": "Boston",
-      "price": "Free",
-      "free": true,
-      "tags": [
-        "film",
-        "outdoors"
-      ],
-      "why": "Free outdoor screenings of Elf and The Grinch in Copley Square.",
-      "url": "https://www.boston.com/community/the-b-side/a-free-holiday-happy-hour/",
-      "linkLabel": "Info",
-      "added": "2026-12-06"
-    },
-    {
       "name": "Desnuda Basement with Joe Tagessian",
       "date": "2026-12-19",
       "time": "8 PM–1 AM",
@@ -3319,6 +3197,24 @@
       "added": "2026-12-08"
     },
     {
+      "id": "2026-12-19-copley-square-outdoor-holiday-movies",
+      "name": "Free Outdoor Holiday Movies in Copley Square",
+      "date": "2026-12-19",
+      "endDate": "2026-12-20",
+      "venue": "Copley Square",
+      "area": "Boston",
+      "price": "Free",
+      "free": true,
+      "tags": [
+        "film",
+        "outdoors"
+      ],
+      "why": "Free outdoor screenings of Elf and The Grinch in Copley Square.",
+      "url": "https://www.boston.com/community/the-b-side/a-free-holiday-happy-hour/",
+      "linkLabel": "Info",
+      "added": "2026-12-06"
+    },
+    {
       "name": "Holiday Feast (Front Porch Arts Collective)",
       "date": "2026-12-19",
       "endDate": "2026-12-20",
@@ -3332,24 +3228,6 @@
       "linkLabel": "Info",
       "id": "2026-12-19-holiday-feast-front-porch-arts-collective",
       "added": "2026-11-25"
-    },
-    {
-      "name": "hyperlinked v8: girl EDM + hyperpop party",
-      "date": "2026-12-19",
-      "time": "9 PM–2 AM",
-      "startTime": "21:00",
-      "endTime": "02:00",
-      "venue": "52 Church St",
-      "area": "Cambridge",
-      "price": "$10 before 10 PM, $15 after (cash)",
-      "note": "21+; RSVP at hyperlinked.party",
-      "tags": [
-        "djs"
-      ],
-      "url": "https://hyperlinked.party/",
-      "linkLabel": "Info",
-      "id": "2026-12-19-hyperlinked-v8-girl-edm-hyperpop-party",
-      "added": "2026-12-04"
     },
     {
       "name": "Illuminations Bike Tour",
@@ -3459,6 +3337,24 @@
       "url": "https://www.eventticketscenter.com/the-sweetback-sisters-country-christmas-sign-along-spectacular-somerville-tickets/1506957/e",
       "linkLabel": "Tickets",
       "added": "2026-11-16"
+    },
+    {
+      "name": "hyperlinked v8: girl EDM + hyperpop party",
+      "date": "2026-12-19",
+      "time": "9 PM–2 AM",
+      "startTime": "21:00",
+      "endTime": "02:00",
+      "venue": "52 Church St",
+      "area": "Cambridge",
+      "price": "$10 before 10 PM, $15 after (cash)",
+      "note": "21+; RSVP at hyperlinked.party",
+      "tags": [
+        "djs"
+      ],
+      "url": "https://hyperlinked.party/",
+      "linkLabel": "Info",
+      "id": "2026-12-19-hyperlinked-v8-girl-edm-hyperpop-party",
+      "added": "2026-12-04"
     },
     {
       "name": "Feast of Seven Fishes at Marzae",
@@ -3911,6 +3807,44 @@
       "added": "2026-12-07"
     },
     {
+      "id": "2026-12-31-lamplighter-cx-nye",
+      "name": "2010s NYE House Party at Lamplighter CX",
+      "date": "2026-12-31",
+      "time": "8 PM",
+      "startTime": "20:00",
+      "venue": "Lamplighter CX taproom, Cambridge Crossing",
+      "area": "Cambridge",
+      "price": "Free (RSVP requested)",
+      "free": true,
+      "note": "21+. Pizza pop-up until 11 PM.",
+      "tags": [
+        "djs",
+        "food"
+      ],
+      "why": "A free New Year's Eve party at Lamplighter's Cambridge Crossing taproom with a DJ playing 2010s hits.",
+      "url": "https://partiful.com/e/7WIixjmUoz0vKS33DXjo",
+      "linkLabel": "Info",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "A Little Plant Magic: Charms & Tarot Night",
+      "date": "2026-12-31",
+      "time": "7–8 PM",
+      "startTime": "19:00",
+      "endTime": "20:00",
+      "venue": "Bow Market",
+      "area": "Somerville",
+      "price": "$50",
+      "tags": [
+        "somerville"
+      ],
+      "why": "Make a crystal copper plant stake and get a tarot reading at Bow Market, with drinks from market vendors.",
+      "url": "https://www.eventbrite.com/e/a-little-plant-magic-charms-tarot-night-tickets-2005473576453",
+      "linkLabel": "Tickets",
+      "id": "2026-12-31-a-little-plant-magic-charms-tarot-night",
+      "added": "2026-12-11"
+    },
+    {
       "name": "A Medieval New Year's Eve at Aeronaut",
       "date": "2026-12-31",
       "time": "7:30 PM",
@@ -3973,41 +3907,6 @@
       "added": "2026-12-04"
     },
     {
-      "id": "2026-12-31-fruitstand-nye",
-      "name": "fruitstand NYE: 2027 Minutes in Heaven",
-      "date": "2026-12-31",
-      "time": "9:30 PM",
-      "startTime": "21:30",
-      "venue": "The Sinclair, 52 Church St",
-      "area": "Cambridge",
-      "price": "$20 box office, $30.37 online, $25 cash at door",
-      "note": "100 spots held for door sales",
-      "tags": [
-        "djs"
-      ],
-      "why": "Queer dance party fruitstand's New Year's Eve, with DJs Thickk and Frazzo and a drag set by Brooke Poole.",
-      "url": "https://partiful.com/e/vWNBUOKDCfC7kJ5874QY",
-      "linkLabel": "Info",
-      "added": "2026-12-03"
-    },
-    {
-      "id": "2026-12-31-grand-nye-avdrey-lombardi-dougherty",
-      "name": "NYE 2027 at The Grand: AVDREY, Bobby Lombardi & Shane Dougherty",
-      "date": "2026-12-31",
-      "time": "9 PM",
-      "startTime": "21:00",
-      "venue": "The Grand",
-      "area": "Boston",
-      "tags": [
-        "house",
-        "djs"
-      ],
-      "why": "The Grand's New Year's Eve party with three house DJs.",
-      "url": "https://www.technoairlines.com/event/new-years-eve-2027-avdrey-bobby-lombardi-shane-dougherty-the-grand-2026-12-31",
-      "linkLabel": "Info",
-      "added": "2026-12-09"
-    },
-    {
       "name": "Infra presents: VOLTS NYE",
       "date": "2026-12-31",
       "time": "10 PM–2 AM",
@@ -4026,26 +3925,6 @@
       "linkLabel": "Tickets",
       "id": "2026-12-31-infra-presents-volts-nye",
       "added": "2026-12-05"
-    },
-    {
-      "id": "2026-12-31-lamplighter-cx-nye",
-      "name": "2010s NYE House Party at Lamplighter CX",
-      "date": "2026-12-31",
-      "time": "8 PM",
-      "startTime": "20:00",
-      "venue": "Lamplighter CX taproom, Cambridge Crossing",
-      "area": "Cambridge",
-      "price": "Free (RSVP requested)",
-      "free": true,
-      "note": "21+. Pizza pop-up until 11 PM.",
-      "tags": [
-        "djs",
-        "food"
-      ],
-      "why": "A free New Year's Eve party at Lamplighter's Cambridge Crossing taproom with a DJ playing 2010s hits.",
-      "url": "https://partiful.com/e/7WIixjmUoz0vKS33DXjo",
-      "linkLabel": "Info",
-      "added": "2026-12-03"
     },
     {
       "id": "2026-12-31-lights-out-nye-night-shift-lovejoy",
@@ -4086,18 +3965,21 @@
       "added": "2026-12-08"
     },
     {
-      "name": "NYE at the Brattle: Stop Making Sense + The Thin Man double",
+      "id": "2026-12-31-grand-nye-avdrey-lombardi-dougherty",
+      "name": "NYE 2027 at The Grand: AVDREY, Bobby Lombardi & Shane Dougherty",
       "date": "2026-12-31",
-      "venue": "Brattle Theatre, 40 Brattle St",
-      "area": "Cambridge",
+      "time": "9 PM",
+      "startTime": "21:00",
+      "venue": "The Grand",
+      "area": "Boston",
       "tags": [
-        "film",
-        "music"
+        "house",
+        "djs"
       ],
-      "url": "https://brattlefilm.org/2026/11/03/announcing-the-brattles-new-holidays-2026-calendar/",
+      "why": "The Grand's New Year's Eve party with three house DJs.",
+      "url": "https://www.technoairlines.com/event/new-years-eve-2027-avdrey-bobby-lombardi-shane-dougherty-the-grand-2026-12-31",
       "linkLabel": "Info",
-      "id": "2026-12-31-nye-at-the-brattle-stop-making-sense-the-thin-man-",
-      "added": "2026-12-04"
+      "added": "2026-12-09"
     },
     {
       "name": "NYE Dinner & Dance Party at Marzae",
@@ -4115,6 +3997,20 @@
       "linkLabel": "Info",
       "id": "2026-12-31-nye-dinner-dance-party-at-marzae",
       "added": "2026-12-08"
+    },
+    {
+      "name": "NYE at the Brattle: Stop Making Sense + The Thin Man double",
+      "date": "2026-12-31",
+      "venue": "Brattle Theatre, 40 Brattle St",
+      "area": "Cambridge",
+      "tags": [
+        "film",
+        "music"
+      ],
+      "url": "https://brattlefilm.org/2026/11/03/announcing-the-brattles-new-holidays-2026-calendar/",
+      "linkLabel": "Info",
+      "id": "2026-12-31-nye-at-the-brattle-stop-making-sense-the-thin-man-",
+      "added": "2026-12-04"
     },
     {
       "name": "Y2K27: 90s-Themed NYE Party at Portico",
@@ -4135,6 +4031,24 @@
       "linkLabel": "Tickets",
       "id": "2026-12-31-y2k27-90s-themed-nye-party-at-portico",
       "added": "2026-12-05"
+    },
+    {
+      "id": "2026-12-31-fruitstand-nye",
+      "name": "fruitstand NYE: 2027 Minutes in Heaven",
+      "date": "2026-12-31",
+      "time": "9:30 PM",
+      "startTime": "21:30",
+      "venue": "The Sinclair, 52 Church St",
+      "area": "Cambridge",
+      "price": "$20 box office, $30.37 online, $25 cash at door",
+      "note": "100 spots held for door sales",
+      "tags": [
+        "djs"
+      ],
+      "why": "Queer dance party fruitstand's New Year's Eve, with DJs Thickk and Frazzo and a drag set by Brooke Poole.",
+      "url": "https://partiful.com/e/vWNBUOKDCfC7kJ5874QY",
+      "linkLabel": "Info",
+      "added": "2026-12-03"
     },
     {
       "name": "251st Flag Raising at Prospect Hill",
@@ -4270,29 +4184,6 @@
   ],
   "comedyShows": [
     {
-      "comedian": "Peter Liu",
-      "date": "2026-12-10",
-      "time": "7 PM",
-      "startTime": "19:00",
-      "venue": "Laugh Boston",
-      "area": "Boston",
-      "price": "From $33",
-      "onSale": "On sale now",
-      "url": "https://www.tixr.com/groups/laughboston/events/peter-liu-204068",
-      "added": "2026-11-26"
-    },
-    {
-      "comedian": "Whitmer Thomas",
-      "date": "2026-12-10",
-      "time": "8 PM",
-      "startTime": "20:00",
-      "venue": "Arts at the Armory",
-      "area": "Somerville",
-      "onSale": "On sale now",
-      "url": "https://seatgeek.com/whitmer-thomas-tickets/comedy/2026-12-10-8-pm/18827245",
-      "added": "2026-11-25"
-    },
-    {
       "comedian": "Jay Jurden",
       "date": "2026-12-11",
       "venue": "The Comedy Studio",
@@ -4425,7 +4316,8 @@
       "venue": "The Wilbur",
       "area": "Boston",
       "url": "https://comedy.tickets/venue/wilbur-theatre-ma/",
-      "added": "2026-10-29"
+      "added": "2026-10-29",
+      "onSale": "Sold out"
     },
     {
       "comedian": "Bob Marley",
@@ -5137,7 +5029,7 @@
   ],
   "comedianWatchlist": [],
   "ticker": [
-    "ICA Exploding Plastic, Fri",
+    "After Brunch Sessions, Sat",
     "The Shining 35mm, Coolidge, Sat",
     "Free: Unsilent Night, Sat"
   ]

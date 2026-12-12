@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-12",
+  "headline": "Celtics beat Spurs 94-84 for first NBA Cup; Tatum named MVP",
+  "ticker": [
+    "Celtics win NBA Cup, 94-84",
+    "Lions extend LaPorta",
+    "Bussi fastest to 40 wins",
+    "Rangers 5, Red Wings 4 (OT)",
+    "Flyers 4, Flames 0"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "Celtics beat Spurs 94-84 for first NBA Cup; Tatum named MVP",
+      "summary": "Boston beat San Antonio 94-84 in Friday's Cup final at Hinkle Fieldhouse. Paul George led the Celtics with 22, and Victor Wembanyama had a game-high 30 in his second straight losing final. Tatum won MVP for the whole tournament, averaging 27.9 points, 9.1 rebounds and 6.4 assists in Cup play. The final doesn't count in the standings.",
+      "source": "NBA.com",
+      "url": "https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates"
+    },
+    {
+      "league": "nfl",
+      "headline": "Lions give Sam LaPorta a four-year, $76 million extension",
+      "summary": "Detroit and its tight end agreed to a four-year, $76 million deal with $43 million guaranteed, and the team said it runs through 2030. It locks in a core piece of the 9-3 Lions' offense.",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/lions-sam-laporta-four-year-76-million-contract-extension"
+    },
+    {
+      "league": "nhl",
+      "headline": "Aho wins it in OT; Bussi fastest goalie to 40 wins",
+      "summary": "Sebastian Aho scored 56 seconds into overtime as Carolina beat the Islanders 3-2. Brandon Bussi made 32 saves and became the fastest goalie in NHL history to 40 wins, in 52 games. The Hurricanes (24-4-3) are 12-1-1 in their last 14; the Islanders have lost four straight.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/new-york-islanders-carolina-hurricanes-game-recap-december-11-2026"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "No game Friday; Lions extend LaPorta as final injury reports set Week 14",
+      "stories": [
+        {
+          "headline": "Lions give Sam LaPorta a four-year, $76 million extension",
+          "summary": "Detroit and its tight end agreed to a four-year, $76 million deal with $43 million guaranteed, and the team said it runs through 2030. It locks in a core piece of the 9-3 Lions' offense.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/lions-sam-laporta-four-year-76-million-contract-extension"
+        },
+        {
+          "headline": "Lions: Sewell out, Gibbs questionable; Wagner promoted",
+          "summary": "Detroit ruled out OT Penei Sewell (knee) and listed Jahmyr Gibbs (ankle) as questionable for Sunday against the Titans. The Lions also signed LB Bobby Wagner to the active roster from the practice squad, and he is expected to play.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11"
+        },
+        {
+          "headline": "Saints rule out Shough; Dolphins' Willis questionable",
+          "summary": "New Orleans QB Tyler Shough (right shoulder) is out Sunday against Carolina. Miami QB Malik Willis (groin) is questionable against the 10-2 Bears. Both teams may start a backup.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11"
+        },
+        {
+          "headline": "Bills lose Rousseau; Eagles thin at corner",
+          "summary": "Buffalo ruled out Gregory Rousseau (knee) against Green Bay and hopes he returns next week. The Eagles ruled out TE Dallas Goedert, LB Jeremiah Trotter Jr. and CBs Jonathan Jones, Kelee Ringo and Tariq Woolen for Sunday against the Colts.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11"
+        },
+        {
+          "headline": "Falcons extend Jake Moody; Vikings' Bartholomew out weeks",
+          "summary": "Atlanta gave kicker Jake Moody a two-year, $6 million extension, per Mike Garafolo. Vikings TE Gavin Bartholomew sprained his MCL in Thursday's win over the Patriots and will miss the next few weeks, per Ian Rapoport.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Lions sign TE Sam LaPorta to a 4-year, $76M extension; promote LB Bobby Wagner from the practice squad",
+          "url": "https://nfltraderumors.co/nfl-transactions-friday-12-11-2/"
+        },
+        {
+          "text": "Falcons sign K Jake Moody to a 2-year, $6M extension",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11"
+        },
+        {
+          "text": "Saints promote WR Cedric Tillman from the practice squad, place RB C.J. Donaldson on IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-friday-12-11-2/"
+        },
+        {
+          "text": "Bears place DB Josh Blackwell on IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-friday-12-11-2/"
+        },
+        {
+          "text": "Colts waive DB Cameron Mitchell from IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-friday-12-11-2/"
+        },
+        {
+          "text": "Broncos release DT Jordan Miller from the practice squad",
+          "url": "https://nfltraderumors.co/nfl-transactions-friday-12-11-2/"
+        },
+        {
+          "text": "Cowboys LB coach Scott Symons leaves to become Virginia Tech's defensive coordinator",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Celtics win the NBA Cup; Fox hurt; Nets-Pelicans trade official",
+      "stories": [
+        {
+          "headline": "Celtics beat Spurs 94-84 for first NBA Cup; Tatum named MVP",
+          "summary": "Boston beat San Antonio 94-84 in Friday's Cup final at Hinkle Fieldhouse. Paul George led the Celtics with 22, and Victor Wembanyama had a game-high 30 in his second straight losing final. Tatum won MVP for the whole tournament, averaging 27.9 points, 9.1 rebounds and 6.4 assists in Cup play. The final doesn't count in the standings.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates"
+        },
+        {
+          "headline": "Fox leaves Cup final with hamstring injury",
+          "summary": "Spurs guard De'Aaron Fox grabbed his right hamstring after a missed layup in the third quarter and didn't return. He had 3 points on 1-of-8 shooting. No timeline yet, and San Antonio is already without Keldon Johnson.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/deaaron-fox-injury-spurs-star-032443756.html"
+        },
+        {
+          "headline": "Wembanyama sets NBA Cup scoring record",
+          "summary": "Wembanyama's 30 in the final gave him 216 points in the tournament, the most ever in a Cup run. That included 40 against Dallas and 35 against Memphis in the knockout rounds.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/emirates-nba-cup-championship-spurs-celtics-live-updates"
+        },
+        {
+          "headline": "Nets-Pelicans trade is official",
+          "summary": "New Orleans announced the deal Friday: it gets Michael Porter Jr., Terance Mann, two first-round picks and two second-round picks, and Brooklyn gets Trey Murphy III and Jordan Poole.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/pelicans/news/michael-porter-jr-terance-mann-trey-murphy-iii-jordan-poole-trade-pelicans-nets-12-10-2026"
+        },
+        {
+          "headline": "LaMelo Ball cleared for contact, still out Saturday",
+          "summary": "The Timberwolves said Ball (left ankle sprain) is cleared for 5-on-5 work. He's ruled out Saturday at Phoenix, which would be his seventh straight missed game. Minnesota is 4-2 without him.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/lamelo-ball-injury-guard-return-011400130.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Spurs",
+          "awayScore": 84,
+          "home": "Celtics",
+          "homeScore": 94,
+          "note": "Upset"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Victor Wembanyama",
+          "team": "Spurs",
+          "line": "30 PTS · 14 REB · 12-22 FG",
+          "note": "Game-high 30, finishing with a record 216 points for the tournament."
+        },
+        {
+          "name": "Paul George",
+          "team": "Celtics",
+          "line": "22 PTS · 6 REB · 5 AST",
+          "note": "Scored 15 of his 22 in the fourth quarter to close it out."
+        },
+        {
+          "name": "Jayson Tatum",
+          "team": "Celtics",
+          "line": "14 PTS · 18 REB · 7 AST",
+          "note": "Shot 5-of-21 in the final but won Cup MVP for the tournament."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Pelicans complete trade with Nets: Porter Jr., Mann, two firsts and two seconds to New Orleans; Murphy III and Poole to Brooklyn",
+          "url": "https://www.nba.com/pelicans/news/michael-porter-jr-terance-mann-trey-murphy-iii-jordan-poole-trade-pelicans-nets-12-10-2026"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Bussi becomes fastest goalie to 40 wins as Hurricanes win in OT",
+      "stories": [
+        {
+          "headline": "Aho wins it in OT; Bussi fastest goalie to 40 wins",
+          "summary": "Sebastian Aho scored 56 seconds into overtime as Carolina beat the Islanders 3-2. Brandon Bussi made 32 saves and became the fastest goalie in NHL history to 40 wins, in 52 games. The Hurricanes (24-4-3) are 12-1-1 in their last 14; the Islanders have lost four straight.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/new-york-islanders-carolina-hurricanes-game-recap-december-11-2026"
+        },
+        {
+          "headline": "Rangers blow 4-0 lead, win in OT on Cuylle's second goal",
+          "summary": "Detroit's Justin Faulk tied it with 39 seconds left in regulation before Will Cuylle won it in overtime, 5-4. The win ended the Rangers' three-game skid. Detroit (10-17-4) has lost seven straight.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/new-york-rangers-detroit-red-wings-game-recap-december-11-2026"
+        },
+        {
+          "headline": "Rangers lose Tolvanen for three to four months",
+          "summary": "Eeli Tolvanen has a lower-body injury from the 9-2 loss to New Jersey. It's a long-term hit for a 16-14-2 team.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-11-2026"
+        },
+        {
+          "headline": "Foerster natural hat trick, Woll shutout end Flyers' skid",
+          "summary": "Tyson Foerster scored three straight goals and Joseph Woll made 33 saves in a 4-0 win over Calgary. It ended Philadelphia's five-game losing streak.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/calgary-flames-philadelphia-flyers-game-recap-december-11-2026"
+        },
+        {
+          "headline": "Celebrini, Stenberg run point streaks to nine",
+          "summary": "Macklin Celebrini had three assists and Ivar Stenberg a goal and an assist in San Jose's 5-2 win over the Kings. Both have nine-game point streaks. Kings forward Quinton Byfield was a late scratch (lower body) and is day to day.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/los-angeles-kings-san-jose-sharks-game-recap-december-11-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Rangers",
+          "awayScore": 5,
+          "home": "Red Wings",
+          "homeScore": 4,
+          "note": "OT"
+        },
+        {
+          "away": "Islanders",
+          "awayScore": 2,
+          "home": "Hurricanes",
+          "homeScore": 3,
+          "note": "OT"
+        },
+        {
+          "away": "Flames",
+          "awayScore": 0,
+          "home": "Flyers",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Kings",
+          "awayScore": 2,
+          "home": "Sharks",
+          "homeScore": 5,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Tyson Foerster",
+          "team": "Flyers",
+          "line": "3 G · 0 A",
+          "note": "The Flyers' first natural hat trick since Sean Couturier in January 2019."
+        },
+        {
+          "name": "Joseph Woll",
+          "team": "Flyers",
+          "line": "33 SV · 1.000",
+          "note": "His first shutout with Philadelphia and fifth of his career."
+        },
+        {
+          "name": "Will Cuylle",
+          "team": "Rangers",
+          "line": "2 G · 1 A",
+          "note": "Scored the overtime winner after Detroit erased a 4-0 deficit."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Oilers place D Alec Regula on waivers",
+          "url": "https://www.tsn.ca/nhl/article/oilers-place-d-regula-on-waivers/"
+        },
+        {
+          "text": "Devils place F Cody Glass (lower body) on IR, retroactive to Dec. 7",
+          "url": "https://www.rotowire.com/hockey/headlines/cody-glass-injury-placed-on-injured-reserve-603250"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Lockout talks resume Dec. 17 as Arizona officials press Manfred",
+      "stories": [
+        {
+          "headline": "Arizona officials press Manfred; talks resume Dec. 17",
+          "summary": "Arizona Gov. Katie Hobbs and other officials wrote to Rob Manfred about the lockout's threat to spring training economies, per The Athletic. MLB and the union meet again Thursday, Dec. 17, before a holiday break. The league is still pushing a cap and floor the players oppose.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/the-opener-arenado-rays-stadium-cactus-league.html"
+        },
+        {
+          "headline": "Daniels withdraws from Angels search; Mozeliak's stint ends",
+          "summary": "Jon Daniels interviewed for the Angels' top baseball job but withdrew for personal reasons, per Ken Rosenthal. Interim GM John Mozeliak has wrapped up ahead of his Dec. 15 contract expiration. The search is in its second round while the sale to Stan Kroenke awaits approval.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/jon-daniels-withdraws-from-angels-front-office-search.html"
+        },
+        {
+          "headline": "Arenado heads to winter ball, citing the lockout",
+          "summary": "The Diamondbacks third baseman was set to debut Friday for Leones de Ponce in Puerto Rico, partly to learn first base. He told The Athletic he probably wouldn't do it in a normal offseason.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/the-opener-arenado-rays-stadium-cactus-league.html"
+        },
+        {
+          "headline": "Former Reds shortstop Leo Cardenas dies at 87",
+          "summary": "The Reds announced the death of the five-time All-Star and 1965 Gold Glove winner. He entered the Reds Hall of Fame in 1981.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/leo-cardenas-passes-away.html"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Cubs acquire INF Javier Rivas from the Pirates for RHP Zac Leigh (minor league trade)",
+          "url": "https://www.mlbtraderumors.com/2026/12/pirates-acquire-zac-leigh-from-cubs-for-javier-rivas.html"
+        },
+        {
+          "text": "Brewers sign RHPs Simeon Woods Richardson and Sem Robberse to minor league deals",
+          "url": "https://www.mlbtraderumors.com/2026/12/brewers-sign-simeon-woods-richardson-sem-robberse-to-minors-deals.html"
+        },
+        {
+          "text": "Red Sox sign RHP Nash Walters to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-nash-walters-to-minor-league-deal.html"
+        },
+        {
+          "text": "KBO's Kia Tigers re-sign James Naile, Adam Oller and Harold Castro",
+          "url": "https://www.mlbtraderumors.com/2026/12/kbo-leagues-kia-tigers-re-sign-james-naile-adam-oller-harold-castro.html"
+        }
+      ]
+    }
+  ]
+}

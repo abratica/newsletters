@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-13",
+  "headline": "Devils beat Bruins for 10th straight win",
+  "ticker": [
+    "Devils win 10th straight",
+    "Heat 104, Knicks 98",
+    "Curry back; Warriors win",
+    "Lions put Sewell on IR",
+    "Oilers 1, Senators 0 (OT)"
+  ],
+  "top": [
+    {
+      "league": "nhl",
+      "headline": "Devils beat Bruins for 10th straight win",
+      "summary": "Timo Meier scored twice in a 5-3 win in Boston, New Jersey's season-high 10th straight. The Devils have scored five or more in six straight games, a franchise first, and reached 50 points in 34 games, the fastest pace in team history.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/new-jersey-devils-boston-bruins-game-recap-december-12-2026"
+    },
+    {
+      "league": "nfl",
+      "headline": "Lions put Sewell on IR, activate Pacheco",
+      "summary": "Detroit placed Penei Sewell on injured reserve with a sprained MCL, and ESPN reports he is expected to miss six weeks. Isiah Pacheco came off IR and is set to make his Lions debut against the Titans. Jahmyr Gibbs (ankle) is still questionable.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir"
+    },
+    {
+      "league": "nba",
+      "headline": "Curry returns in Warriors win",
+      "summary": "Stephen Curry scored 24 in his first game back after missing nine with an abdominal strain. Golden State won 116-106 at Cleveland despite 38 from Donovan Mitchell. The Warriors (14-10) have won three straight; the Cavaliers (10-15) have lost seven of eight.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/recap?gameId=401910093"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "No Saturday game; Sewell to IR and McCord starts for Miami as 13 Week 14 games kick off Sunday",
+      "stories": [
+        {
+          "headline": "Lions put Sewell on IR, activate Pacheco",
+          "summary": "Detroit placed Penei Sewell on injured reserve with a sprained MCL, and ESPN reports he is expected to miss six weeks. Isiah Pacheco came off IR and is set to make his Lions debut against the Titans. Jahmyr Gibbs (ankle) is still questionable.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50764510/isiah-pacheco-set-make-lions-debut-ot-penei-sewell-ir"
+        },
+        {
+          "headline": "Willis out, McCord starts for Dolphins",
+          "summary": "Malik Willis (groin) was downgraded to out and was not activated from IR. Kyle McCord will make his fifth start of the season against the Bears. LB Trey Moore (ankle) is also out.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-12"
+        },
+        {
+          "headline": "Penix out; Falcons elevate Daniel Jones",
+          "summary": "Michael Penix Jr. (shoulder) is out against the Browns, and Andy Dalton is in line to start. Atlanta elevated QB Daniel Jones from the practice squad and activated DE Samson Ebukam from IR.",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring"
+        },
+        {
+          "headline": "Dobbins set for Jaguars debut Monday",
+          "summary": "Coach Liam Coen said J.K. Dobbins will debut Monday against the Steelers. Jacksonville signed him Dec. 7 after Denver released him. WR Parker Washington (shoulder) is out and RB Bhayshul Tuten (ankle/foot) is questionable.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-12"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Lions place T Penei Sewell and LB Joe Bachie on IR; activate RB Isiah Pacheco",
+          "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-12-2/"
+        },
+        {
+          "text": "Chiefs elevate K Justin Tucker and DE Tyreke Smith from the practice squad",
+          "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-12-2/"
+        },
+        {
+          "text": "Falcons elevate QB Daniel Jones and DT Zacch Pickens; activate DE Samson Ebukam from IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-12-2/"
+        },
+        {
+          "text": "Eagles waive LB A.J. Epenesa; activate RB Tank Bigsby from IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-12-2/"
+        },
+        {
+          "text": "Giants activate RB Tyrone Tracy Jr. from IR; waive RB Gregory Desrosiers",
+          "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-12-2/"
+        },
+        {
+          "text": "Commanders place WR Luke McCaffrey on IR; sign LB Austin Keys from the practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-12-26"
+        },
+        {
+          "text": "Ravens sign DT David Olajiga from the practice squad; waive DB K'Von Wallace",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-12-26"
+        },
+        {
+          "text": "Packers activate OL Jacob Monk and DT Jonathan Ford from IR; waive DT Jordon Riley",
+          "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-12-2/"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Curry returns, Knicks lose again, and Wagner and Jalen Johnson go down with ankle injuries",
+      "stories": [
+        {
+          "headline": "Curry returns in Warriors win",
+          "summary": "Stephen Curry scored 24 in his first game back after missing nine with an abdominal strain. Golden State won 116-106 at Cleveland despite 38 from Donovan Mitchell. The Warriors (14-10) have won three straight; the Cavaliers (10-15) have lost seven of eight.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910093"
+        },
+        {
+          "headline": "Heat beat Knicks; New York drops sixth of seven",
+          "summary": "Miami won 104-98. Giannis Antetokounmpo had 23 points, 15 rebounds and 7 assists, and hit a 3 with 2:01 left to stop a Knicks rally. The defending champions have lost six of their last seven.",
+          "source": "AP",
+          "url": "https://abcnews.com/Sports/wireStory/antetokounmpo-scores-23-heat-hold-off-knicks-104-138881575"
+        },
+        {
+          "headline": "Franz Wagner sprains left ankle",
+          "summary": "Wagner left Orlando's 118-100 win at Philadelphia in the third quarter with 18 points and will be reevaluated in Orlando. He leads the Magic at 25.2 points per game and hadn't missed a game this season.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50766283/magic-forward-franz-wagner-exits-vs-76ers-ankle-injury"
+        },
+        {
+          "headline": "Flemings sets teen assists record; Jalen Johnson hurt",
+          "summary": "Hawks guard Kingston Flemings had 17 assists in a 121-114 win at Portland, an NBA single-game record for a teenager. Atlanta lost Jalen Johnson to a left ankle injury in the first quarter, with no timetable announced as of early Sunday.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/3-takeaways-hawks-121-114-071504933.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Timberwolves",
+          "awayScore": 131,
+          "home": "Suns",
+          "homeScore": 119,
+          "note": ""
+        },
+        {
+          "away": "Magic",
+          "awayScore": 118,
+          "home": "76ers",
+          "homeScore": 100,
+          "note": ""
+        },
+        {
+          "away": "Bucks",
+          "awayScore": 103,
+          "home": "Grizzlies",
+          "homeScore": 136,
+          "note": ""
+        },
+        {
+          "away": "Knicks",
+          "awayScore": 98,
+          "home": "Heat",
+          "homeScore": 104,
+          "note": ""
+        },
+        {
+          "away": "Hawks",
+          "awayScore": 121,
+          "home": "Trail Blazers",
+          "homeScore": 114,
+          "note": ""
+        },
+        {
+          "away": "Warriors",
+          "awayScore": 116,
+          "home": "Cavaliers",
+          "homeScore": 106,
+          "note": ""
+        },
+        {
+          "away": "Nuggets",
+          "awayScore": 137,
+          "home": "Jazz",
+          "homeScore": 123,
+          "note": ""
+        },
+        {
+          "away": "Hornets",
+          "awayScore": 96,
+          "home": "Wizards",
+          "homeScore": 90,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Kingston Flemings",
+          "team": "Hawks",
+          "line": "16 PTS · 4 REB · 17 AST",
+          "note": "His 17 assists set an NBA single-game record for a teenager."
+        },
+        {
+          "name": "Cedric Coward",
+          "team": "Grizzlies",
+          "line": "25 PTS · 11 REB · 7 AST",
+          "note": "Led a 136-103 rout of the Bucks alongside Cam Spencer's 25."
+        },
+        {
+          "name": "Giannis Antetokounmpo",
+          "team": "Heat",
+          "line": "23 PTS · 15 REB · 7 AST",
+          "note": "His late 3 stopped a Knicks rally in a 104-98 win."
+        }
+      ],
+      "moves": []
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Devils win 10th straight, Oilers seventh; seven of 13 games go past regulation",
+      "stories": [
+        {
+          "headline": "Devils beat Bruins for 10th straight win",
+          "summary": "Timo Meier scored twice in a 5-3 win in Boston, New Jersey's season-high 10th straight. The Devils have scored five or more in six straight games, a franchise first, and reached 50 points in 34 games, the fastest pace in team history.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/new-jersey-devils-boston-bruins-game-recap-december-12-2026"
+        },
+        {
+          "headline": "Oilers win seventh straight in OT",
+          "summary": "Ryan Nugent-Hopkins scored 1:07 into overtime and Devon Levi made 24 saves in a 1-0 win at Ottawa. Connor McDavid had an assist to extend his point streak to 11 games.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/edmonton-oilers-ottawa-senators-game-recap-december-12-2026"
+        },
+        {
+          "headline": "Kaprizov to IR as Wild beat Jets",
+          "summary": "Minnesota put Kirill Kaprizov on injured reserve with a lower-body injury, and GM Bill Guerin expects him to miss 7 to 14 days. The Wild scored three unanswered goals to beat Winnipeg 3-1.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/winnipeg-jets-minnesota-wild-game-recap-december-12-2026"
+        },
+        {
+          "headline": "Capitals shut out Avalanche",
+          "summary": "Logan Thompson made 24 saves in a 2-0 win at Colorado, Washington's fourth straight. It was the first time the Avalanche have been shut out this season. Rookie defenseman Cole Hutson stretched his point streak to nine games.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/washington-capitals-colorado-avalance-game-recap-december-12-2026"
+        },
+        {
+          "headline": "Canucks end nine-game skid",
+          "summary": "Marco Rossi scored the go-ahead goal late in the third in a 3-2 win at Los Angeles. Kevin Lankinen got his first win since Sept. 29.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/vancouver-canucks-los-angeles-kings-game-recap-december-12-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Devils",
+          "awayScore": 5,
+          "home": "Bruins",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Canadiens",
+          "awayScore": 5,
+          "home": "Blue Jackets",
+          "homeScore": 2,
+          "note": ""
+        },
+        {
+          "away": "Penguins",
+          "awayScore": 2,
+          "home": "Lightning",
+          "homeScore": 1,
+          "note": "SO"
+        },
+        {
+          "away": "Jets",
+          "awayScore": 1,
+          "home": "Wild",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Golden Knights",
+          "awayScore": 3,
+          "home": "Maple Leafs",
+          "homeScore": 4,
+          "note": "OT"
+        },
+        {
+          "away": "Oilers",
+          "awayScore": 1,
+          "home": "Senators",
+          "homeScore": 0,
+          "note": "OT"
+        },
+        {
+          "away": "Panthers",
+          "awayScore": 5,
+          "home": "Red Wings",
+          "homeScore": 4,
+          "note": "SO"
+        },
+        {
+          "away": "Ducks",
+          "awayScore": 2,
+          "home": "Sabres",
+          "homeScore": 3,
+          "note": "OT"
+        },
+        {
+          "away": "Blues",
+          "awayScore": 4,
+          "home": "Stars",
+          "homeScore": 8,
+          "note": ""
+        },
+        {
+          "away": "Capitals",
+          "awayScore": 2,
+          "home": "Avalanche",
+          "homeScore": 0,
+          "note": ""
+        },
+        {
+          "away": "Mammoth",
+          "awayScore": 7,
+          "home": "Blackhawks",
+          "homeScore": 1,
+          "note": ""
+        },
+        {
+          "away": "Predators",
+          "awayScore": 3,
+          "home": "Kraken",
+          "homeScore": 2,
+          "note": "OT"
+        },
+        {
+          "away": "Canucks",
+          "awayScore": 3,
+          "home": "Kings",
+          "homeScore": 2,
+          "note": "Close"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Wyatt Johnston",
+          "team": "Stars",
+          "line": "2 G · 1 A",
+          "note": "Led a season-high eight-goal night in an 8-4 win over the Blues."
+        },
+        {
+          "name": "Devon Levi",
+          "team": "Oilers",
+          "line": "24 SV · 1.000",
+          "note": "His second shutout of the season, both 1-0."
+        },
+        {
+          "name": "Logan Thompson",
+          "team": "Capitals",
+          "line": "24 SV · 1.000",
+          "note": "Handed Colorado its first shutout loss of the season."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Wild place F Kirill Kaprizov (lower body) on IR; expected out 7 to 14 days",
+          "url": "https://www.nhl.com/news/winnipeg-jets-minnesota-wild-game-recap-december-12-2026"
+        },
+        {
+          "text": "Bruins place D Nikita Zadorov on IR after surgery on a fractured right forearm; out at least two months",
+          "url": "https://www.nhl.com/news/new-jersey-devils-boston-bruins-game-recap-december-12-2026"
+        },
+        {
+          "text": "Bruins recall D Jordan Harris from Providence (AHL) on an emergency basis",
+          "url": "https://www.nhl.com/news/new-jersey-devils-boston-bruins-game-recap-december-12-2026"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Quiet lockout weekend; Refsnyder joins Cardinals front office",
+      "stories": [
+        {
+          "headline": "Refsnyder joins Cardinals front office",
+          "summary": "St. Louis named Rob Refsnyder a hitting analyst in baseball operations, pointing to his retirement after 11 MLB seasons. He played four years in Boston under Chaim Bloom, who now runs the Cardinals' baseball operations.",
+          "source": "Yardbarker",
+          "url": "https://www.yardbarker.com/mlb/articles/rob_refsnyder_retires_joins_cardinals_in_baseball_ops_role/s1_13237_44699168"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Rays sign LHP Ryan Borucki to a minor league deal",
+          "url": "https://mlbtraderumors.com/2026/12/rays-to-sign-ryan-borucki-to-minors-deal.html"
+        },
+        {
+          "text": "Mets sign RHP Rafael Montero to a minor league deal",
+          "url": "https://mlbtraderumors.com/2026/12/mets-sign-rafael-montero-to-minor-league-contract.html"
+        },
+        {
+          "text": "Tigers agree to minor league deals with UT Dylan Moore and RHP Joey Estes",
+          "url": "https://sports.yahoo.com/mlb/articles/detroit-tigers-chance-former-gold-184500625.html"
+        },
+        {
+          "text": "Red Sox get INF Danny Serretti from the Diamondbacks as the player to be named in the Johan Oviedo trade",
+          "url": "https://www.mlbtraderumors.com/transactions"
+        },
+        {
+          "text": "NPB's Rakuten Eagles re-sign Luke Voit, Jose Urena, Yunior Marte and Carson McCusker; sign 1B Neftali Soto",
+          "url": "https://www.mlbtraderumors.com/transactions"
+        },
+        {
+          "text": "NPB's Yokohama BayStars sign RHP Carlos Hernandez",
+          "url": "https://www.mlbtraderumors.com/transactions"
+        }
+      ]
+    }
+  ]
+}

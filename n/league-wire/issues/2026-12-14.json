@@ -1,0 +1,452 @@
+{
+  "date": "2026-12-14",
+  "headline": "Bills rally past Packers on Allen's late sneak",
+  "ticker": [
+    "Bills 40, Packers 37",
+    "49ers clinch NFC West",
+    "Spurs 111, Clippers 106 (OT)",
+    "Colts 27, Eagles 0",
+    "Hurricanes win 4th straight"
+  ],
+  "top": [
+    {
+      "league": "nfl",
+      "headline": "Bills rally past Packers on Allen's late sneak",
+      "summary": "Josh Allen led four touchdown drives in the final 25 minutes and scored on a one-yard sneak with 21 seconds left, giving Buffalo a 40-37 win at Lambeau after Green Bay led by 10 at halftime. The Bills moved to 11-2. The Packers fell to 7-6, behind Seattle and the Rams for the NFC's final wild card.",
+      "source": "theScore",
+      "url": "https://www.thescore.com/nfl/news/3682982/sunday-rundown-key-takeaways-from-week-14-s-biggest-games"
+    },
+    {
+      "league": "nba",
+      "headline": "Wembanyama's 46 fuels Spurs' 24-point comeback in OT",
+      "summary": "Victor Wembanyama had 46 points, 15 rebounds and eight assists as the Spurs rallied from 24 points down in the first half to beat the Clippers 111-106 in overtime. San Antonio is now 21-5, while the Clippers fell to 5-19 with their fourth straight loss.",
+      "source": "AP (via ESPN)",
+      "url": "https://www.espn.com/nba/recap/_/gameId/401910102"
+    },
+    {
+      "league": "nfl",
+      "headline": "49ers clinch NFC West, first team to clinch a playoff spot",
+      "summary": "San Francisco beat the Rams 27-12 to win the NFC West with four games left, and became the first team in the league to clinch a playoff berth. At 12-1, the 49ers lead Chicago by one game for the NFC's lone first-round bye.",
+      "source": "AP via CBS San Francisco",
+      "url": "https://www.cbsnews.com/sanfrancisco/news/the-49ers-clinch-the-nfc-west-with-a-27-12-victory-over-the-rams/"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Allen's late sneak beats the Packers 40-37; 49ers first to clinch; Jaguars-Steelers tonight",
+      "stories": [
+        {
+          "headline": "Bills rally past Packers on Allen's late sneak",
+          "summary": "Josh Allen led four touchdown drives in the final 25 minutes and scored on a one-yard sneak with 21 seconds left, giving Buffalo a 40-37 win at Lambeau after Green Bay led by 10 at halftime. The Bills moved to 11-2. The Packers fell to 7-6, behind Seattle and the Rams for the NFC's final wild card.",
+          "source": "theScore",
+          "url": "https://www.thescore.com/nfl/news/3682982/sunday-rundown-key-takeaways-from-week-14-s-biggest-games"
+        },
+        {
+          "headline": "49ers clinch NFC West, first team to clinch a playoff spot",
+          "summary": "San Francisco beat the Rams 27-12 to win the NFC West with four games left, and became the first team in the league to clinch a playoff berth. At 12-1, the 49ers lead Chicago by one game for the NFC's lone first-round bye.",
+          "source": "AP via CBS San Francisco",
+          "url": "https://www.cbsnews.com/sanfrancisco/news/the-49ers-clinch-the-nfc-west-with-a-27-12-victory-over-the-rams/"
+        },
+        {
+          "headline": "Bengals top Chiefs, take AFC North lead",
+          "summary": "Cincinnati beat Kansas City 30-20. Mahomes threw two interceptions, including one in the end zone late in the fourth quarter, and lost a strip-sack in his own end zone for a Bengals touchdown. The 9-4 Bengals moved a half game ahead of Pittsburgh in the AFC North, while the 9-4 Chiefs trail Denver (10-3) in the AFC West.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap/_/gameId/401873119"
+        },
+        {
+          "headline": "Bucs win on final play, Ravens drop eighth straight",
+          "summary": "Baker Mayfield hit Cade Otton for a 10-yard touchdown on the game's last play, upheld on replay, for a 33-32 win in Baltimore. Mayfield threw for 306 yards and four touchdowns. Tampa Bay (5-8) stays within two games of the NFC South lead, and Baltimore fell to 4-9.",
+          "source": "AP via ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/mayfields-td-pass-otton-final-play-tampa-bay-138891890"
+        },
+        {
+          "headline": "Seahawks rout Giants, jump into wild-card spot",
+          "summary": "Sam Darnold threw five touchdown passes, three to Jaxon Smith-Njigba, in a 38-10 win over the Giants. Seattle (8-5) moved into position for the NFC's final wild card. The Giants (7-5-1) have lost two straight, and their NFC East lead over Washington is down to one game.",
+          "source": "AP via ClickOnDetroit",
+          "url": "https://www.clickondetroit.com/sports/2026/12/14/jaxon-smith-njigba-catches-3-of-sam-darnolds-5-td-passes-as-seahawks-rout-giants-38-10/"
+        }
+      ],
+      "scoresLabel": "Week 14",
+      "scores": [
+        {
+          "away": "Vikings",
+          "awayScore": 10,
+          "home": "Patriots",
+          "homeScore": 9,
+          "note": "Close"
+        },
+        {
+          "away": "Buccaneers",
+          "awayScore": 33,
+          "home": "Ravens",
+          "homeScore": 32,
+          "note": "Upset"
+        },
+        {
+          "away": "Saints",
+          "awayScore": 35,
+          "home": "Panthers",
+          "homeScore": 52,
+          "note": ""
+        },
+        {
+          "away": "Falcons",
+          "awayScore": 13,
+          "home": "Browns",
+          "homeScore": 27,
+          "note": ""
+        },
+        {
+          "away": "Titans",
+          "awayScore": 24,
+          "home": "Lions",
+          "homeScore": 31,
+          "note": "Close"
+        },
+        {
+          "away": "Bears",
+          "awayScore": 29,
+          "home": "Dolphins",
+          "homeScore": 23,
+          "note": "Close"
+        },
+        {
+          "away": "Broncos",
+          "awayScore": 24,
+          "home": "Jets",
+          "homeScore": 22,
+          "note": "Close"
+        },
+        {
+          "away": "Colts",
+          "awayScore": 27,
+          "home": "Eagles",
+          "homeScore": 0,
+          "note": "Upset"
+        },
+        {
+          "away": "Texans",
+          "awayScore": 19,
+          "home": "Commanders",
+          "homeScore": 22,
+          "note": "OT"
+        },
+        {
+          "away": "Chiefs",
+          "awayScore": 20,
+          "home": "Bengals",
+          "homeScore": 30,
+          "note": "Upset"
+        },
+        {
+          "away": "Chargers",
+          "awayScore": 41,
+          "home": "Raiders",
+          "homeScore": 18,
+          "note": "Upset"
+        },
+        {
+          "away": "Rams",
+          "awayScore": 12,
+          "home": "49ers",
+          "homeScore": 27,
+          "note": ""
+        },
+        {
+          "away": "Giants",
+          "awayScore": 10,
+          "home": "Seahawks",
+          "homeScore": 38,
+          "note": ""
+        },
+        {
+          "away": "Bills",
+          "awayScore": 40,
+          "home": "Packers",
+          "homeScore": 37,
+          "note": "Close"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Jaxon Smith-Njigba",
+          "team": "Seahawks",
+          "line": "7 REC · 171 YDS · 3 TD",
+          "note": "All three scores came in the second half, including an 89-yarder, and he tied Doug Baldwin's franchise record of 14 receiving TDs in a season."
+        },
+        {
+          "name": "Sam Darnold",
+          "team": "Seahawks",
+          "line": "14-18 · 234 YDS · 5 TD · 0 INT",
+          "note": "He posted a 158.3 passer rating in the second five-TD game of his career."
+        },
+        {
+          "name": "Josh Allen",
+          "team": "Bills",
+          "line": "28-34 · 256 YDS · 4 TD · 1 INT",
+          "note": "He also ran for 49 yards and the winning touchdown, a one-yard sneak with 21 seconds left at Green Bay."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Broncos activated DL Eyioma Uwazurike from IR",
+          "url": "https://www.profootballrumors.com/2026/12/broncos-designate-dl-eyioma-uwazurike-for-return-te-caleb-lohners-practice-window-closes"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Wembanyama's 46 leads a 24-point Spurs comeback; Porter Jr. scores 28 in Pelicans debut",
+      "stories": [
+        {
+          "headline": "Wembanyama's 46 fuels Spurs' 24-point comeback in OT",
+          "summary": "Victor Wembanyama had 46 points, 15 rebounds and eight assists as the Spurs rallied from 24 points down in the first half to beat the Clippers 111-106 in overtime. San Antonio is now 21-5, while the Clippers fell to 5-19 with their fourth straight loss.",
+          "source": "AP (via ESPN)",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910102"
+        },
+        {
+          "headline": "Porter Jr. scores 28 in Pelicans debut after Murphy trade",
+          "summary": "Michael Porter Jr. had 28 points and seven rebounds in his first game for New Orleans, a 122-110 win at Sacramento that ended a three-game skid. The Pelicans got Porter, Terance Mann and four draft picks from Brooklyn last week for Trey Murphy III and Jordan Poole.",
+          "source": "AP (via ESPN)",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910103"
+        },
+        {
+          "headline": "Bulls end Rockets' seven-game win streak",
+          "summary": "Jordan Hawkins scored 19 and Matas Buzelis added 18 as the Bulls beat the Rockets 115-107 in Chicago. Amen Thompson scored 31 for Houston (19-6), which had won seven in a row.",
+          "source": "AP (via ESPN)",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910101"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Celtics",
+          "awayScore": 115,
+          "home": "Nets",
+          "homeScore": 105,
+          "note": ""
+        },
+        {
+          "away": "Raptors",
+          "awayScore": 110,
+          "home": "Thunder",
+          "homeScore": 116,
+          "note": ""
+        },
+        {
+          "away": "Pistons",
+          "awayScore": 108,
+          "home": "Pacers",
+          "homeScore": 122,
+          "note": ""
+        },
+        {
+          "away": "Rockets",
+          "awayScore": 107,
+          "home": "Bulls",
+          "homeScore": 115,
+          "note": ""
+        },
+        {
+          "away": "Clippers",
+          "awayScore": 106,
+          "home": "Spurs",
+          "homeScore": 111,
+          "note": "OT"
+        },
+        {
+          "away": "Pelicans",
+          "awayScore": 122,
+          "home": "Kings",
+          "homeScore": 110,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Victor Wembanyama",
+          "team": "Spurs",
+          "line": "46 PTS · 15 REB · 8 AST",
+          "note": "Shot 18 of 35 with three blocks and three steals as San Antonio came back from 24 down to win in overtime."
+        },
+        {
+          "name": "Jayson Tatum",
+          "team": "Celtics",
+          "line": "36 PTS · 6 REB · 11 AST",
+          "note": "Led Boston to its sixth straight win in its first game back after the NBA Cup."
+        },
+        {
+          "name": "Ivica Zubac",
+          "team": "Pacers",
+          "line": "28 PTS · 16 REB · 3 AST",
+          "note": "Shot 13 of 20 in what AP called his best game of the season, a 122-108 win over Detroit."
+        }
+      ],
+      "moves": []
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Four-game Sunday: Hurricanes win fourth straight, Point's four points snap Lightning skid",
+      "stories": [
+        {
+          "headline": "Hurricanes roll on as Blake stretches point streak to 10",
+          "summary": "Jackson Blake scored in a 4-1 win over the Bruins, extending his point streak to 10 games as Carolina won its fourth straight. The Hurricanes (25-4-3) are 13-1-1 in their past 15, and Blake is the first player in franchise history since relocation to have two 10-game point streaks in one season.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/boston-bruins-carolina-hurricanes-game-recap-december-13-2026"
+        },
+        {
+          "headline": "Point's four-point night ends Lightning skid",
+          "summary": "Brayden Point had two goals and two assists as Tampa Bay scored four times in the second period and beat the Blues 7-2. The Lightning had gone nine straight games scoring two or fewer goals and had lost four in a row (0-2-2); St. Louis has now lost three straight in regulation.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/tampa-bay-lightning-st-louis-blues-game-recap-december-13-2026"
+        },
+        {
+          "headline": "Matthew Tkachuk day to day for Panthers",
+          "summary": "Matthew Tkachuk sustained an upper-body injury in Florida's 5-4 shootout win at Detroit on Saturday and is listed as day to day. Coach Paul Maurice said it is not expected to be long term; Tkachuk leads the Panthers with 40 points in 33 games.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-13-2026"
+        },
+        {
+          "headline": "Carlsson's late winner drops Maple Leafs again",
+          "summary": "Leo Carlsson scored twice, including the go-ahead goal at 13:51 of the third, as the Ducks won 4-3 in Toronto. John Tavares picked up his 1,200th point, but Sergei Bobrovsky fell to 0-9-1 in his past 10 starts and the Maple Leafs (12-17-5) are 1-3-1 in their past five.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/anaheim-ducks-toronto-maple-leafs-game-recap-december-13-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Bruins",
+          "awayScore": 1,
+          "home": "Hurricanes",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Blue Jackets",
+          "awayScore": 1,
+          "home": "Rangers",
+          "homeScore": 2,
+          "note": "Close"
+        },
+        {
+          "away": "Ducks",
+          "awayScore": 4,
+          "home": "Maple Leafs",
+          "homeScore": 3,
+          "note": "Close"
+        },
+        {
+          "away": "Lightning",
+          "awayScore": 7,
+          "home": "Blues",
+          "homeScore": 2,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Brayden Point",
+          "team": "Lightning",
+          "line": "2 G · 2 A",
+          "note": "Helped end a four-game Tampa Bay skid with a 7-2 win in St. Louis."
+        },
+        {
+          "name": "Leo Carlsson",
+          "team": "Ducks",
+          "line": "2 G · 1 A",
+          "note": "Put eight shots on goal and scored the winner with 6:09 left in Toronto."
+        },
+        {
+          "name": "Dylan Garand",
+          "team": "Rangers",
+          "line": "21 SV · .955",
+          "note": "Allowed only a first-period power-play goal as New York beat Columbus 2-1."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Kings acquire F Riley Thompson and a 2027 fourth from the Flyers for G Erik Portillo and a 2027 fifth",
+          "url": "https://www.espn.com/nhl/transactions"
+        },
+        {
+          "text": "Maple Leafs place D Oliver Ekman-Larsson on injured reserve and recall G Artur Akhtyamov; 2024 first-rounder Ben Danford made his NHL debut",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-13-2026"
+        },
+        {
+          "text": "Canadiens place D Kaiden Guhle on injured reserve and activate F Zachary Bolduc",
+          "url": "https://www.espn.com/nhl/transactions"
+        },
+        {
+          "text": "Lightning sign D Grant Spada to a three-year, entry-level contract",
+          "url": "https://www.espn.com/nhl/transactions"
+        },
+        {
+          "text": "Sharks place G Kyle Keyser on waivers",
+          "url": "https://www.espn.com/nhl/transactions"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Talks resume Thursday; Giants buy bonus pool space from Yankees",
+      "stories": [
+        {
+          "headline": "MLB, union set for final pre-holiday bargaining session Thursday",
+          "summary": "MLB and the MLBPA meet again Dec. 17, a week after their first session since the lockout began. The Dec. 10 meeting lasted under an hour, and the union rejected proposals for a 154-game season and best-of-seven Division Series. The sides have reported progress only on non-economic issues and plan to break for the holidays after this week.",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mlb-mlbpa-meeting"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Red Sox sign RHP Alexis Diaz to a minor league deal with a spring training invite",
+          "url": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-alexis-diaz-to-minor-league-contract.html"
+        },
+        {
+          "text": "Giants trade IF/OF Evan Estévez and RHP José Trevizo to the Yankees for international bonus pool space",
+          "url": "https://www.mlbtraderumors.com/2026/12/giants-acquire-international-bonus-money-from-yankees.html"
+        },
+        {
+          "text": "Royals sign OF Austin Slater to a minor league deal with a spring training invite",
+          "url": "https://www.mlbtraderumors.com/2026/12/royals-sign-austin-slater-to-minors-contract.html"
+        },
+        {
+          "text": "Braves sign RHP Jose Leclerc and UT Luke Williams to minor league deals",
+          "url": "https://www.mlbtraderumors.com/2026/12/braves-sign-jose-leclerc-luke-williams-to-minor-league-deals.html"
+        },
+        {
+          "text": "Mariners sign C Korey Lee, OF Steward Berroa and RHP Eiberson Castellano to minor league deals",
+          "url": "https://www.mlbtraderumors.com/2026/12/mariners-sign-korey-lee-steward-berroa-eiberson-castellano-to-minors-deals.html"
+        },
+        {
+          "text": "Rockies sign RHP Adam Kloffenstein to a minor league deal with a spring training invite",
+          "url": "https://www.mlbtraderumors.com/2026/12/rockies-adam-kloffenstein-agree-to-minor-league-deal.html"
+        },
+        {
+          "text": "Angels sign RHP Ryan Burr to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/angels-sign-ryan-burr-to-minor-league-contract.html"
+        },
+        {
+          "text": "Braves hire former Red Sox bench coach Ramón Vázquez as a minor league coach",
+          "url": "https://www.mlbtraderumors.com/2026/12/braves-to-hire-ramon-vazquez-as-minor-league-coach.html"
+        },
+        {
+          "text": "KBO's Kiwoom Heroes re-sign Keston Hiura, Matt Davidson and Raúl Alcántara",
+          "url": "https://www.mlbtraderumors.com/2026/12/kbos-kiwoom-heroes-re-sign-keston-hiura-matt-davidson-raul-alcantara.html"
+        },
+        {
+          "text": "KBO's Lotte Giants re-sign RHPs Elvin Rodriguez and Jeremy Beasley",
+          "url": "https://www.mlbtraderumors.com/2026/12/kbos-lotte-giants-re-sign-elvin-rodriguez-jeremy-beasley.html"
+        }
+      ]
+    }
+  ]
+}

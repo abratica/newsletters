@@ -1,0 +1,1085 @@
+{
+  "date": "2026-12-15",
+  "headline": "Jaguars beat Steelers 27-9, Lawrence enters concussion protocol",
+  "ticker": [
+    "Jaguars 27, Steelers 9",
+    "Lawrence enters protocol",
+    "Nets 108, Pistons 106",
+    "Canadiens snap Oilers' streak",
+    "Coward 44 beats Curry's 40"
+  ],
+  "powerRankingsDay": true,
+  "top": [
+    {
+      "league": "nfl",
+      "headline": "Jaguars beat Steelers 27-9, Lawrence enters concussion protocol",
+      "summary": "Jacksonville ran for 128 yards against the league's top-ranked run defense, held Pittsburgh to three field goals and stopped three fourth-down tries. At 9-4, the Jaguars clinch the AFC South with a win at Houston on Sunday. The Steelers fall to 8-5.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50771972/2026-nfl-week-14-pittsburgh-steelers-jacksonville-jaguars"
+    },
+    {
+      "league": "nba",
+      "headline": "Randle's buzzer-beater lifts Nets past Pistons",
+      "summary": "Julius Randle hit a turnaround jumper as time expired, and Brooklyn won 108-106 in Detroit as an 8.5-point underdog. The Nets are 9-16; the Pistons fell to 15-10.",
+      "source": "AP (via ESPN)",
+      "url": "https://www.espn.com/nba/recap/_/gameId/401910105"
+    },
+    {
+      "league": "nhl",
+      "headline": "Canadiens end Oilers' seven-game win streak",
+      "summary": "Dylan Larkin scored in his fourth straight game and added two assists as Montreal beat Edmonton 4-1. Connor McDavid scored to stretch his point streak to 12 games, and Mattias Ekholm got a standing ovation in his 1,000th NHL game.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/edmonton-oilers-montreal-canadiens-game-recap-december-14-2026"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Jaguars rout Steelers on MNF but Lawrence enters concussion protocol; Eagles' top doctor on leave",
+      "stories": [
+        {
+          "headline": "Jaguars beat Steelers 27-9, Lawrence enters concussion protocol",
+          "summary": "Jacksonville ran for 128 yards against the league's top-ranked run defense, held Pittsburgh to three field goals and stopped three fourth-down tries. At 9-4, the Jaguars clinch the AFC South with a win at Houston on Sunday. The Steelers fall to 8-5.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50771972/2026-nfl-week-14-pittsburgh-steelers-jacksonville-jaguars"
+        },
+        {
+          "headline": "Trevor Lawrence in concussion protocol after MNF win",
+          "summary": "The Jaguars placed Trevor Lawrence in the concussion protocol after Monday's win over Pittsburgh, and he did not speak to reporters. His status for Sunday's game at Houston, where Jacksonville can clinch the division, is now in question.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/jaguars-qb-trevor-lawrence-placed-in-concussion-protocol-following-monday-night-win"
+        },
+        {
+          "headline": "Eagles' chief medical officer on leave amid Hurts review",
+          "summary": "Eagles chief medical officer Arsh Dhanota has taken personal leave and missed Philadelphia's last two games, the Philadelphia Inquirer reported. The NFL and NFLPA are jointly reviewing the care Jalen Hurts received in October for a leg blood clot that spread to his lungs.",
+          "source": "NBC Sports / ProFootballTalk",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-chief-medical-officer-arsh-dhanota-takes-leave-from-team"
+        }
+      ],
+      "scoresLabel": "Week 14",
+      "scores": [
+        {
+          "away": "Vikings",
+          "awayScore": 10,
+          "home": "Patriots",
+          "homeScore": 9,
+          "note": "Close"
+        },
+        {
+          "away": "Buccaneers",
+          "awayScore": 33,
+          "home": "Ravens",
+          "homeScore": 32,
+          "note": "Upset"
+        },
+        {
+          "away": "Saints",
+          "awayScore": 35,
+          "home": "Panthers",
+          "homeScore": 52,
+          "note": ""
+        },
+        {
+          "away": "Falcons",
+          "awayScore": 13,
+          "home": "Browns",
+          "homeScore": 27,
+          "note": ""
+        },
+        {
+          "away": "Titans",
+          "awayScore": 24,
+          "home": "Lions",
+          "homeScore": 31,
+          "note": "Close"
+        },
+        {
+          "away": "Bears",
+          "awayScore": 29,
+          "home": "Dolphins",
+          "homeScore": 23,
+          "note": "Close"
+        },
+        {
+          "away": "Broncos",
+          "awayScore": 24,
+          "home": "Jets",
+          "homeScore": 22,
+          "note": "Close"
+        },
+        {
+          "away": "Colts",
+          "awayScore": 27,
+          "home": "Eagles",
+          "homeScore": 0,
+          "note": "Upset"
+        },
+        {
+          "away": "Texans",
+          "awayScore": 19,
+          "home": "Commanders",
+          "homeScore": 22,
+          "note": "OT"
+        },
+        {
+          "away": "Chiefs",
+          "awayScore": 20,
+          "home": "Bengals",
+          "homeScore": 30,
+          "note": "Upset"
+        },
+        {
+          "away": "Chargers",
+          "awayScore": 41,
+          "home": "Raiders",
+          "homeScore": 18,
+          "note": "Upset"
+        },
+        {
+          "away": "Rams",
+          "awayScore": 12,
+          "home": "49ers",
+          "homeScore": 27,
+          "note": ""
+        },
+        {
+          "away": "Giants",
+          "awayScore": 10,
+          "home": "Seahawks",
+          "homeScore": 38,
+          "note": ""
+        },
+        {
+          "away": "Bills",
+          "awayScore": 40,
+          "home": "Packers",
+          "homeScore": 37,
+          "note": "Close"
+        },
+        {
+          "away": "Steelers",
+          "awayScore": 9,
+          "home": "Jaguars",
+          "homeScore": 27,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Jaxon Smith-Njigba",
+          "team": "Seahawks",
+          "line": "7 REC · 171 YDS · 3 TD",
+          "note": "All three scores came in the second half, and he tied Doug Baldwin's franchise record of 14 receiving TDs in a season."
+        },
+        {
+          "name": "Shedeur Sanders",
+          "team": "Browns",
+          "line": "30-33 · 235 YDS · 1 TD · 0 INT",
+          "note": "Completed his first 16 passes in a 27-13 win over Atlanta."
+        },
+        {
+          "name": "Tommy Tremble",
+          "team": "Panthers",
+          "line": "5 REC · 87 YDS · 2 TD",
+          "note": "Scored twice as Carolina tied its franchise record with 52 points against New Orleans."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Lions placed S Chuck Clark on the reserve/suspended list after his ejection for punching Titans OT JC Latham",
+          "url": "https://nfltraderumors.co/nfl-transactions-monday-12-14-2/"
+        },
+        {
+          "text": "Dolphins placed T Chukwuebuka Godrick on IR and signed DB Tyrique Stevenson to the practice squad",
+          "url": "https://nfltraderumors.co/nfl-transactions-monday-12-14-2/"
+        },
+        {
+          "text": "Chargers placed LB Denzel Perryman on IR, waived LB Bud Dupree and claimed RB Gregory Desrosiers off waivers from the Giants",
+          "url": "https://nfltraderumors.co/nfl-transactions-monday-12-14-2/"
+        },
+        {
+          "text": "Patriots waived DT Christian Barmore with a non-injury settlement",
+          "url": "https://nfltraderumors.co/nfl-transactions-monday-12-14-2/"
+        },
+        {
+          "text": "Buccaneers waived DT DeMonte Capehart",
+          "url": "https://nfltraderumors.co/nfl-transactions-monday-12-14-2/"
+        }
+      ],
+      "powerRankings": {
+        "sources": [
+          "FOX Sports (Dec 14)",
+          "Yahoo Sports (Dec 14)",
+          "CBS Sports (Dec 15)"
+        ],
+        "teams": [
+          {
+            "team": "49ers",
+            "rank": 1,
+            "prev": 1,
+            "avg": 1.0
+          },
+          {
+            "team": "Bears",
+            "rank": 2,
+            "prev": 2,
+            "avg": 2.0
+          },
+          {
+            "team": "Bills",
+            "rank": 3,
+            "prev": 3,
+            "avg": 3.0
+          },
+          {
+            "team": "Broncos",
+            "rank": 4,
+            "prev": 8,
+            "avg": 4.33
+          },
+          {
+            "team": "Lions",
+            "rank": 5,
+            "prev": 6,
+            "avg": 5.0
+          },
+          {
+            "team": "Vikings",
+            "rank": 6,
+            "prev": 5,
+            "avg": 5.67
+          },
+          {
+            "team": "Jaguars",
+            "rank": 7,
+            "prev": 7,
+            "avg": 7.67
+          },
+          {
+            "team": "Bengals",
+            "rank": 8,
+            "prev": 9,
+            "avg": 8.33
+          },
+          {
+            "team": "Chiefs",
+            "rank": 9,
+            "prev": 4,
+            "avg": 8.33
+          },
+          {
+            "team": "Seahawks",
+            "rank": 10,
+            "prev": 10,
+            "avg": 9.67
+          },
+          {
+            "team": "Browns",
+            "rank": 11,
+            "prev": 15,
+            "avg": 11.33
+          },
+          {
+            "team": "Packers",
+            "rank": 12,
+            "prev": 13,
+            "avg": 12.67
+          },
+          {
+            "team": "Rams",
+            "rank": 13,
+            "prev": 12,
+            "avg": 13.67
+          },
+          {
+            "team": "Steelers",
+            "rank": 14,
+            "prev": 14,
+            "avg": 13.67
+          },
+          {
+            "team": "Giants",
+            "rank": 15,
+            "prev": 11,
+            "avg": 15.0
+          },
+          {
+            "team": "Panthers",
+            "rank": 16,
+            "prev": 17,
+            "avg": 15.67
+          },
+          {
+            "team": "Patriots",
+            "rank": 17,
+            "prev": 16,
+            "avg": 16.0
+          },
+          {
+            "team": "Commanders",
+            "rank": 18,
+            "prev": 22,
+            "avg": 18.0
+          },
+          {
+            "team": "Buccaneers",
+            "rank": 19,
+            "prev": 20,
+            "avg": 19.33
+          },
+          {
+            "team": "Texans",
+            "rank": 20,
+            "prev": 18,
+            "avg": 20.33
+          },
+          {
+            "team": "Cowboys",
+            "rank": 21,
+            "prev": 21,
+            "avg": 21.0
+          },
+          {
+            "team": "Raiders",
+            "rank": 22,
+            "prev": 19,
+            "avg": 22.33
+          },
+          {
+            "team": "Jets",
+            "rank": 23,
+            "prev": 25,
+            "avg": 24.0
+          },
+          {
+            "team": "Ravens",
+            "rank": 24,
+            "prev": 23,
+            "avg": 24.33
+          },
+          {
+            "team": "Colts",
+            "rank": 25,
+            "prev": 30,
+            "avg": 25.67
+          },
+          {
+            "team": "Saints",
+            "rank": 26,
+            "prev": 28,
+            "avg": 26.0
+          },
+          {
+            "team": "Falcons",
+            "rank": 27,
+            "prev": 27,
+            "avg": 26.0
+          },
+          {
+            "team": "Cardinals",
+            "rank": 28,
+            "prev": 26,
+            "avg": 27.33
+          },
+          {
+            "team": "Eagles",
+            "rank": 29,
+            "prev": 24,
+            "avg": 27.67
+          },
+          {
+            "team": "Chargers",
+            "rank": 30,
+            "prev": 32,
+            "avg": 30.0
+          },
+          {
+            "team": "Titans",
+            "rank": 31,
+            "prev": 29,
+            "avg": 31.0
+          },
+          {
+            "team": "Dolphins",
+            "rank": 32,
+            "prev": 31,
+            "avg": 32.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Randle's buzzer-beater sinks Detroit; Coward's 44 tops Curry's 40; Knicks win in Houston",
+      "stories": [
+        {
+          "headline": "Randle's buzzer-beater lifts Nets past Pistons",
+          "summary": "Julius Randle hit a turnaround jumper as time expired, and Brooklyn won 108-106 in Detroit as an 8.5-point underdog. The Nets are 9-16; the Pistons fell to 15-10.",
+          "source": "AP (via ESPN)",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910105"
+        },
+        {
+          "headline": "Coward's career-high 44 outduels Curry's 40",
+          "summary": "Cedric Coward scored a career-high 44 points, and Memphis beat Golden State 135-129 despite 40 from Stephen Curry. The Grizzlies moved to 18-9, and the Warriors fell to 14-11.",
+          "source": "AP (via ESPN)",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910110"
+        },
+        {
+          "headline": "Knicks win in Houston behind Bridges' 30",
+          "summary": "Mikal Bridges scored a season-high 30, and New York beat the Rockets 113-107 as a 4.5-point underdog. Houston dropped to 13-2 at home.",
+          "source": "AP (via ESPN)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401910111/knicks-rockets"
+        },
+        {
+          "headline": "Flagg posts 35 and 11 as Mavericks beat Bucks",
+          "summary": "Cooper Flagg had 35 points, 11 assists and seven rebounds in Dallas' 119-104 win over Milwaukee. The Mavericks are 14-10, and the Bucks fell to 5-22.",
+          "source": "AP (via ESPN)",
+          "url": "https://www.espn.com/nba/game/_/gameId/401910109/bucks-mavericks"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Raptors",
+          "awayScore": 99,
+          "home": "Hornets",
+          "homeScore": 110,
+          "note": ""
+        },
+        {
+          "away": "Nets",
+          "awayScore": 108,
+          "home": "Pistons",
+          "homeScore": 106,
+          "note": "Upset"
+        },
+        {
+          "away": "76ers",
+          "awayScore": 101,
+          "home": "Magic",
+          "homeScore": 133,
+          "note": ""
+        },
+        {
+          "away": "Wizards",
+          "awayScore": 103,
+          "home": "Celtics",
+          "homeScore": 134,
+          "note": ""
+        },
+        {
+          "away": "Heat",
+          "awayScore": 125,
+          "home": "Bulls",
+          "homeScore": 120,
+          "note": "Close"
+        },
+        {
+          "away": "Bucks",
+          "awayScore": 104,
+          "home": "Mavericks",
+          "homeScore": 119,
+          "note": ""
+        },
+        {
+          "away": "Warriors",
+          "awayScore": 129,
+          "home": "Grizzlies",
+          "homeScore": 135,
+          "note": "Upset"
+        },
+        {
+          "away": "Knicks",
+          "awayScore": 113,
+          "home": "Rockets",
+          "homeScore": 107,
+          "note": "Upset"
+        },
+        {
+          "away": "Hawks",
+          "awayScore": 106,
+          "home": "Suns",
+          "homeScore": 124,
+          "note": ""
+        },
+        {
+          "away": "Timberwolves",
+          "awayScore": 119,
+          "home": "Jazz",
+          "homeScore": 115,
+          "note": "Close"
+        },
+        {
+          "away": "Pelicans",
+          "awayScore": 103,
+          "home": "Lakers",
+          "homeScore": 111,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Cedric Coward",
+          "team": "Grizzlies",
+          "line": "44 PTS · 6 REB · 6 AST",
+          "note": "A career high, enough to beat Stephen Curry's 40 in a 135-129 win."
+        },
+        {
+          "name": "Cooper Flagg",
+          "team": "Mavericks",
+          "line": "35 PTS · 7 REB · 11 AST",
+          "note": "Led Dallas to a 119-104 win over Milwaukee."
+        },
+        {
+          "name": "Giannis Antetokounmpo",
+          "team": "Heat",
+          "line": "28 PTS · 13 REB · 10 AST",
+          "note": "A triple-double in Miami's 125-120 win at Chicago."
+        }
+      ],
+      "moves": [],
+      "powerRankings": {
+        "sources": [
+          "NBA.com (Dec 14)",
+          "NBC Sports (Dec 14)",
+          "ESPN (Dec 9)"
+        ],
+        "teams": [
+          {
+            "team": "Spurs",
+            "rank": 1,
+            "prev": 1,
+            "avg": 1.33
+          },
+          {
+            "team": "Rockets",
+            "rank": 2,
+            "prev": 2,
+            "avg": 2.33
+          },
+          {
+            "team": "Celtics",
+            "rank": 3,
+            "prev": 11,
+            "avg": 3.67
+          },
+          {
+            "team": "Lakers",
+            "rank": 4,
+            "prev": 4,
+            "avg": 4.0
+          },
+          {
+            "team": "Timberwolves",
+            "rank": 5,
+            "prev": 3,
+            "avg": 4.67
+          },
+          {
+            "team": "Heat",
+            "rank": 6,
+            "prev": 5,
+            "avg": 6.33
+          },
+          {
+            "team": "Grizzlies",
+            "rank": 7,
+            "prev": 8,
+            "avg": 7.33
+          },
+          {
+            "team": "76ers",
+            "rank": 8,
+            "prev": 6,
+            "avg": 8.0
+          },
+          {
+            "team": "Hawks",
+            "rank": 9,
+            "prev": 7,
+            "avg": 8.33
+          },
+          {
+            "team": "Pistons",
+            "rank": 10,
+            "prev": 10,
+            "avg": 9.67
+          },
+          {
+            "team": "Trail Blazers",
+            "rank": 11,
+            "prev": 9,
+            "avg": 12.67
+          },
+          {
+            "team": "Warriors",
+            "rank": 12,
+            "prev": 17,
+            "avg": 13.0
+          },
+          {
+            "team": "Magic",
+            "rank": 13,
+            "prev": 15,
+            "avg": 13.33
+          },
+          {
+            "team": "Mavericks",
+            "rank": 14,
+            "prev": 14,
+            "avg": 13.67
+          },
+          {
+            "team": "Knicks",
+            "rank": 15,
+            "prev": 12,
+            "avg": 14.33
+          },
+          {
+            "team": "Nuggets",
+            "rank": 16,
+            "prev": 13,
+            "avg": 14.67
+          },
+          {
+            "team": "Thunder",
+            "rank": 17,
+            "prev": 16,
+            "avg": 16.0
+          },
+          {
+            "team": "Pacers",
+            "rank": 18,
+            "prev": 22,
+            "avg": 18.67
+          },
+          {
+            "team": "Raptors",
+            "rank": 19,
+            "prev": 18,
+            "avg": 19.33
+          },
+          {
+            "team": "Cavaliers",
+            "rank": 20,
+            "prev": 19,
+            "avg": 19.67
+          },
+          {
+            "team": "Suns",
+            "rank": 21,
+            "prev": 21,
+            "avg": 21.0
+          },
+          {
+            "team": "Bulls",
+            "rank": 22,
+            "prev": 20,
+            "avg": 22.0
+          },
+          {
+            "team": "Wizards",
+            "rank": 23,
+            "prev": 23,
+            "avg": 23.67
+          },
+          {
+            "team": "Nets",
+            "rank": 24,
+            "prev": 26,
+            "avg": 24.33
+          },
+          {
+            "team": "Jazz",
+            "rank": 25,
+            "prev": 25,
+            "avg": 24.33
+          },
+          {
+            "team": "Pelicans",
+            "rank": 26,
+            "prev": 24,
+            "avg": 24.67
+          },
+          {
+            "team": "Clippers",
+            "rank": 27,
+            "prev": 27,
+            "avg": 27.33
+          },
+          {
+            "team": "Hornets",
+            "rank": 28,
+            "prev": 29,
+            "avg": 27.67
+          },
+          {
+            "team": "Bucks",
+            "rank": 29,
+            "prev": 28,
+            "avg": 29.0
+          },
+          {
+            "team": "Kings",
+            "rank": 30,
+            "prev": 30,
+            "avg": 30.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Canadiens snap Oilers' seven-game streak; Celebrini and Stenberg reach 10-game point streaks",
+      "stories": [
+        {
+          "headline": "Canadiens end Oilers' seven-game win streak",
+          "summary": "Dylan Larkin scored in his fourth straight game and added two assists as Montreal beat Edmonton 4-1. Connor McDavid scored to stretch his point streak to 12 games, and Mattias Ekholm got a standing ovation in his 1,000th NHL game.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/edmonton-oilers-montreal-canadiens-game-recap-december-14-2026"
+        },
+        {
+          "headline": "Celebrini, Stenberg push point streaks to 10 as Sharks beat Canucks",
+          "summary": "Macklin Celebrini had two assists and Ivar Stenberg a goal and an assist in San Jose's 5-2 win over Vancouver. They are the second pair of teammates aged 20 or younger with simultaneous point streaks of 10 or more games; Gretzky and Kurri were the first, in 1980-81.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/vancouver-canucks-san-jose-sharks-game-recap-december-14-2026"
+        },
+        {
+          "headline": "Mammoth top Avalanche in OT",
+          "summary": "Dylan Guenther scored in overtime and Dmitri Simashev scored twice as Utah beat Colorado 3-2 for the franchise's 100th regular-season win. The Avalanche have lost three straight after an eight-game winning streak.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/utah-mammoth-colorado-avalanche-game-recap-december-14-2026"
+        },
+        {
+          "headline": "Matthew Tkachuk out with upper-body injury",
+          "summary": "Matthew Tkachuk missed Florida's shootout loss in Philadelphia and will sit out Tuesday's game at Boston. Paul Maurice called it minor and said there's a good chance he plays Saturday against Calgary. Tkachuk leads the Panthers with 40 points in 33 games.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-14-2026"
+        },
+        {
+          "headline": "Sabres rally past Senators in OT before Ottawa heads to Germany",
+          "summary": "Konsta Helenius scored in overtime as Buffalo came back from two goals down to win 4-3 in Ottawa. Tim Stutzle scored twice for the Senators, who play Chicago twice at the NHL Global Series in Düsseldorf this weekend.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/buffalo-sabres-ottawa-senators-game-recap-december-14-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Sabres",
+          "awayScore": 4,
+          "home": "Senators",
+          "homeScore": 3,
+          "note": "OT"
+        },
+        {
+          "away": "Panthers",
+          "awayScore": 3,
+          "home": "Flyers",
+          "homeScore": 4,
+          "note": "SO"
+        },
+        {
+          "away": "Oilers",
+          "awayScore": 1,
+          "home": "Canadiens",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Mammoth",
+          "awayScore": 3,
+          "home": "Avalanche",
+          "homeScore": 2,
+          "note": "OT"
+        },
+        {
+          "away": "Canucks",
+          "awayScore": 2,
+          "home": "Sharks",
+          "homeScore": 5,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Dylan Larkin",
+          "team": "Canadiens",
+          "line": "1 G · 2 A",
+          "note": "Scored in his fourth straight game as Montreal ended Edmonton's seven-game streak."
+        },
+        {
+          "name": "Dmitri Simashev",
+          "team": "Mammoth",
+          "line": "2 G · 0 A",
+          "note": "Scored both of Utah's regulation goals in a 3-2 overtime win at Colorado."
+        },
+        {
+          "name": "Will Smith",
+          "team": "Sharks",
+          "line": "2 G · 0 A",
+          "note": "Scored twice, once on a 5-on-3 power play, in a 5-2 win over Vancouver."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Penguins placed F James van Riemsdyk on injured reserve and recalled D Ilya Solovyov",
+          "url": "https://www.espn.com/nhl/transactions"
+        },
+        {
+          "text": "Senators recalled D Carter Yakemchuk, D Jorian Donovan and G Jackson Parsons from Belleville (AHL)",
+          "url": "https://www.espn.com/nhl/transactions"
+        },
+        {
+          "text": "Flames placed D Brayden Pachal on waivers",
+          "url": "https://www.espn.com/nhl/transactions"
+        },
+        {
+          "text": "Flyers recalled G Erik Portillo and D Oliver Bonk, assigned G Aleksei Kolosov to Lehigh Valley",
+          "url": "https://www.espn.com/nhl/transactions"
+        },
+        {
+          "text": "Stars recalled D Kyle Capobianco and reinstated him from long-term injured reserve",
+          "url": "https://www.espn.com/nhl/transactions"
+        }
+      ],
+      "powerRankings": {
+        "sources": [
+          "NHL.com Super 16 (Dec 10)",
+          "ESPN (Dec 11)",
+          "The Hockey News (Dec 9)"
+        ],
+        "teams": [
+          {
+            "team": "Hurricanes",
+            "rank": 1,
+            "prev": 1,
+            "avg": 1.0
+          },
+          {
+            "team": "Devils",
+            "rank": 2,
+            "prev": 3,
+            "avg": 2.0
+          },
+          {
+            "team": "Oilers",
+            "rank": 3,
+            "prev": 4,
+            "avg": 3.67
+          },
+          {
+            "team": "Wild",
+            "rank": 4,
+            "prev": 2,
+            "avg": 4.0
+          },
+          {
+            "team": "Avalanche",
+            "rank": 5,
+            "prev": 5,
+            "avg": 4.33
+          },
+          {
+            "team": "Senators",
+            "rank": 6,
+            "prev": 6,
+            "avg": 6.67
+          },
+          {
+            "team": "Stars",
+            "rank": 7,
+            "prev": 8,
+            "avg": 7.33
+          },
+          {
+            "team": "Golden Knights",
+            "rank": 8,
+            "prev": 7,
+            "avg": 7.67
+          },
+          {
+            "team": "Panthers",
+            "rank": 9,
+            "prev": 10,
+            "avg": 8.67
+          },
+          {
+            "team": "Lightning",
+            "rank": 10,
+            "prev": 9,
+            "avg": 9.67
+          },
+          {
+            "team": "Blues",
+            "rank": 11,
+            "prev": 16,
+            "avg": 11.67
+          },
+          {
+            "team": "Bruins",
+            "rank": 12,
+            "prev": 11,
+            "avg": 12.0
+          },
+          {
+            "team": "Predators",
+            "rank": 13,
+            "prev": 12,
+            "avg": 13.67
+          },
+          {
+            "team": "Mammoth",
+            "rank": 14,
+            "prev": 14,
+            "avg": 14.0
+          },
+          {
+            "team": "Canadiens",
+            "rank": 15,
+            "prev": 13,
+            "avg": 14.67
+          },
+          {
+            "team": "Capitals",
+            "rank": 16,
+            "prev": 19,
+            "avg": 15.5
+          },
+          {
+            "team": "Islanders",
+            "rank": 17,
+            "prev": 15,
+            "avg": 16.33
+          },
+          {
+            "team": "Jets",
+            "rank": 18,
+            "prev": 18,
+            "avg": 17.5
+          },
+          {
+            "team": "Sabres",
+            "rank": 19,
+            "prev": 20,
+            "avg": 19.5
+          },
+          {
+            "team": "Kings",
+            "rank": 20,
+            "prev": 23,
+            "avg": 20.5
+          },
+          {
+            "team": "Rangers",
+            "rank": 21,
+            "prev": 17,
+            "avg": 21.0
+          },
+          {
+            "team": "Kraken",
+            "rank": 22,
+            "prev": 22,
+            "avg": 22.5
+          },
+          {
+            "team": "Blue Jackets",
+            "rank": 23,
+            "prev": 28,
+            "avg": 23.0
+          },
+          {
+            "team": "Ducks",
+            "rank": 24,
+            "prev": 21,
+            "avg": 23.0
+          },
+          {
+            "team": "Sharks",
+            "rank": 25,
+            "prev": 29,
+            "avg": 24.5
+          },
+          {
+            "team": "Maple Leafs",
+            "rank": 26,
+            "prev": 24,
+            "avg": 26.5
+          },
+          {
+            "team": "Penguins",
+            "rank": 27,
+            "prev": 30,
+            "avg": 27.0
+          },
+          {
+            "team": "Flames",
+            "rank": 28,
+            "prev": 27,
+            "avg": 27.5
+          },
+          {
+            "team": "Blackhawks",
+            "rank": 29,
+            "prev": 25,
+            "avg": 29.5
+          },
+          {
+            "team": "Red Wings",
+            "rank": 30,
+            "prev": 31,
+            "avg": 29.5
+          },
+          {
+            "team": "Flyers",
+            "rank": 31,
+            "prev": 26,
+            "avg": 31.0
+          },
+          {
+            "team": "Canucks",
+            "rank": 32,
+            "prev": 32,
+            "avg": 32.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Bargaining resumes Thursday; Whitley heads to SoftBank",
+      "stories": [
+        {
+          "headline": "MLB, union set for final pre-holiday bargaining session Thursday",
+          "summary": "MLB and the MLBPA meet again Dec. 17, a week after their first session since the lockout began. The union rejected proposals for a 154-game season and best-of-seven Division Series, and the sides have reported progress only on non-economic issues.",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mlb-mlbpa-meeting"
+        }
+      ],
+      "moves": [
+        {
+          "text": "RHP Forrest Whitley to sign with NPB's Fukuoka SoftBank Hawks",
+          "url": "https://www.mlbtraderumors.com/2026/12/forrest-whitley-to-sign-with-npbs-fukuoka-softbank-hawks.html"
+        },
+        {
+          "text": "Brewers sign RHP Cody Laweryson to a minor league deal with a spring training invite",
+          "url": "https://www.mlbtraderumors.com/2026/12/brewers-to-sign-cody-laweryson.html"
+        },
+        {
+          "text": "Braves sign LHPs Luis Peralta and Parker Mushinski to minor league deals",
+          "url": "https://www.mlbtraderumors.com/2026/12/braves-sign-luis-peralta-parker-mushinski-to-minor-league-deals.html"
+        },
+        {
+          "text": "Rockies sign IF/OF Trei Cruz to a minor league deal with a spring training invite",
+          "url": "https://www.mlbtraderumors.com/2026/12/rockies-sign-trei-cruz-minors.html"
+        }
+      ]
+    }
+  ]
+}

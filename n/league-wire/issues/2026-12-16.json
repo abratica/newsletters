@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-16",
+  "headline": "Wembanyama scores 39 as Spurs win fifth straight at Cleveland",
+  "ticker": [
+    "Spurs 117, Cavaliers 113",
+    "Rangers end Devils' streak",
+    "Jokic, Morant ejected",
+    "Ovechkin scores No. 932",
+    "Capitals 3, Stars 1"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "Wembanyama scores 39 as Spurs win fifth straight at Cleveland",
+      "summary": "Victor Wembanyama had 39 points and 12 rebounds, 19 of them in the fourth quarter, as San Antonio won 117-113. Stephon Castle added 23 points and a season-high 14 assists. The Spurs are 22-5, the NBA's best record, while the Cavaliers have dropped eight of their last nine.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/recap?gameId=401910115"
+    },
+    {
+      "league": "nhl",
+      "headline": "Zibanejad's late goal lifts Rangers, ends Devils' 10-game win streak",
+      "summary": "Mika Zibanejad scored with 13 seconds left as the Rangers erased a 2-0 deficit with three third-period goals to beat New Jersey 3-2. It was the Devils' first loss since Nov. 21. The Rangers have won three straight.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/new-york-rangers-new-jersey-devils-game-recap-december-15-2026"
+    },
+    {
+      "league": "nba",
+      "headline": "Jokic and Morant ejected after late scuffle in Nuggets' win",
+      "summary": "Denver won 120-111 at Portland, but Nikola Jokic and Ja Morant were both ejected after they shoved each other in the fourth quarter and stumbled into the Portland bench. Jokic finished with 30 points. Portland has lost four straight.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/nikola-jokic-ja-morant-ejected-for-fighting-late-after-errant-groin-kick-in-nuggets-win-over-trail-blazers-065607017.html"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Lawrence's status for Houston is in doubt; Eagles, Vikings and Bears lose defenders to IR",
+      "stories": [
+        {
+          "headline": "Lawrence faces 'tight' timeline to play at Houston",
+          "summary": "Jaguars coach Liam Coen said Tuesday the timeline will be 'tight, obviously' for Trevor Lawrence to clear the concussion protocol before Sunday's game at Houston. It is Lawrence's third career concussion, and Coen said he has confidence in backup Quinn Ewers. The Jaguars (9-4) clinch the AFC South with a win or a tie.",
+          "source": "Florida Times-Union via Miami Herald",
+          "url": "https://www.miamiherald.com/sports/article318566804.html"
+        },
+        {
+          "headline": "Week 15 clinching scenarios: Bills-Bears, Lions-Vikings headline",
+          "summary": "Buffalo (11-2) clinches the AFC East with a win or tie against Chicago (11-2) on Saturday night, and Chicago clinches a playoff berth with a win or tie. Detroit and Minnesota, both 10-3, meet Sunday night. San Francisco (12-1) is the only team to have clinched so far.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-15-2026-nfl-season"
+        },
+        {
+          "headline": "Contenders lose defenders to IR",
+          "summary": "Philadelphia put OLBs Jonathan Greenard and Jalyx Hunt on injured reserve, and Greenard is scheduled for ankle surgery, per ESPN's Adam Schefter. Minnesota placed LB Andrew Van Ginkel (shoulder) on IR and Chicago did the same with LB Devin Bush (knee). Carolina LB Devin Lloyd is expected to miss about two weeks with an adductor strain.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-15"
+        },
+        {
+          "headline": "Pritzker signs bill that could keep Bears in Illinois",
+          "summary": "Illinois Gov. JB Pritzker signed the Local Stadium Authority Act on Tuesday, creating a path for Arlington Heights or Chicago to host a new Bears stadium. The team would not pay property taxes on it. Indiana's competing stadium authority holds its first meeting Wednesday.",
+          "source": "AP via NFL.com",
+          "url": "https://www.nfl.com/news/gov-pritzker-signs-bill-that-could-lead-to-new-bears-stadium-in-illinois"
+        }
+      ],
+      "standouts": [],
+      "moves": [
+        {
+          "text": "Texans claimed DT Christian Barmore off waivers from the Patriots and placed T Blake Fisher on IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-tuesday-12-15-2/"
+        },
+        {
+          "text": "Eagles placed LBs Jonathan Greenard and Jalyx Hunt on IR and signed LB A.J. Epenesa",
+          "url": "https://nfltraderumors.co/nfl-transactions-tuesday-12-15-2/"
+        },
+        {
+          "text": "Vikings signed LB Josh Ross off the Seahawks' practice squad and placed LB Andrew Van Ginkel and TE Gavin Bartholomew on IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-tuesday-12-15-2/"
+        },
+        {
+          "text": "Bears placed LB Devin Bush and TE Stephen Carlson on IR and promoted LB Buddy Johnson from the practice squad",
+          "url": "https://nfltraderumors.co/nfl-transactions-tuesday-12-15-2/"
+        },
+        {
+          "text": "Chargers designated S Derwin James to return from injured reserve",
+          "url": "https://nfltraderumors.co/nfl-transactions-tuesday-12-15-2/"
+        },
+        {
+          "text": "Titans claimed DT DeMonte Capehart off waivers from the Buccaneers",
+          "url": "https://nfltraderumors.co/nfl-transactions-tuesday-12-15-2/"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Wembanyama's 39 push the Spurs to 22-5; Jokic and Morant ejected in Denver's win at Portland",
+      "stories": [
+        {
+          "headline": "Wembanyama scores 39 as Spurs win fifth straight at Cleveland",
+          "summary": "Victor Wembanyama had 39 points and 12 rebounds, 19 of them in the fourth quarter, as San Antonio won 117-113. Stephon Castle added 23 points and a season-high 14 assists. The Spurs are 22-5, the NBA's best record, while the Cavaliers have dropped eight of their last nine.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910115"
+        },
+        {
+          "headline": "Jokic and Morant ejected after late scuffle in Nuggets' win",
+          "summary": "Denver won 120-111 at Portland, but Nikola Jokic and Ja Morant were both ejected after they shoved each other in the fourth quarter and stumbled into the Portland bench. Jokic finished with 30 points. Portland has lost four straight.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/nikola-jokic-ja-morant-ejected-for-fighting-late-after-errant-groin-kick-in-nuggets-win-over-trail-blazers-065607017.html"
+        },
+        {
+          "headline": "Spectrum SportsNet to stop paying Lakers rights fees",
+          "summary": "Spectrum SportsNet told the Lakers it will stop paying rights fees for the rest of 2026-27, saying the deal is no longer economically viable. The Lakers said they will fight to keep their games on the air. The team's sale to a group led by Joshua Kushner and Bob Iger is still pending.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/spectrum-sportsnet-stopping-payments-to-lakers.html"
+        },
+        {
+          "headline": "Jazz rookie Darryn Peterson out 1-2 weeks with groin strain",
+          "summary": "Peterson, the No. 2 overall pick, left Monday's game against Minnesota with a right groin strain, per ESPN's Tim MacMahon. He is expected to miss Utah's four-game road trip after starting all 27 games.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/darryn-peterson-groin-expected-to-miss-1-2-weeks.html"
+        },
+        {
+          "headline": "88 players become trade-eligible as trade season opens",
+          "summary": "As of Dec. 15, 88 players who signed as free agents in the offseason can be traded, and 10 of them can veto a deal. The date usually marks the start of the busy stretch before the Feb. 11 deadline.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/88-nba-players-newly-eligible-to-be-traded.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Spurs",
+          "awayScore": 117,
+          "home": "Cavaliers",
+          "homeScore": 113,
+          "note": "Close"
+        },
+        {
+          "away": "Nuggets",
+          "awayScore": 120,
+          "home": "Trail Blazers",
+          "homeScore": 111,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Victor Wembanyama",
+          "team": "Spurs",
+          "line": "39 PTS · 12 REB · 1 AST",
+          "note": "Scored 19 in the fourth quarter to lift San Antonio to its fifth straight win."
+        },
+        {
+          "name": "Stephon Castle",
+          "team": "Spurs",
+          "line": "23 PTS · 6 REB · 14 AST",
+          "note": "His 14 assists were a season high in the win at Cleveland."
+        },
+        {
+          "name": "Nikola Jokic",
+          "team": "Nuggets",
+          "line": "30 PTS · 5 REB · 6 AST",
+          "note": "Led Denver past Portland before being ejected late in the fourth quarter."
+        }
+      ],
+      "moves": []
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Rangers end the Devils' 10-game streak; Ovechkin's 932nd caps a fifth straight Caps win; six games past regulation",
+      "stories": [
+        {
+          "headline": "Zibanejad's late goal lifts Rangers, ends Devils' 10-game win streak",
+          "summary": "Mika Zibanejad scored with 13 seconds left as the Rangers erased a 2-0 deficit with three third-period goals to beat New Jersey 3-2. It was the Devils' first loss since Nov. 21. The Rangers have won three straight.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/new-york-rangers-new-jersey-devils-game-recap-december-15-2026"
+        },
+        {
+          "headline": "Ovechkin scores 932nd goal as Capitals win fifth straight",
+          "summary": "Alex Ovechkin broke a tie in Washington's 3-1 win at Dallas for his 932nd career goal and 142nd game-winner. The Capitals finished a six-game road trip 5-1-0, and Cole Hutson's point streak reached 10 games.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/washington-capitals-dallas-stars-game-recap-december-15-2026"
+        },
+        {
+          "headline": "Hurricanes beat Blue Jackets 8-2 for fifth straight win",
+          "summary": "Jackson Blake had two goals and two assists, and Logan Stankoven had a goal and three assists, in Carolina's 8-2 win at Columbus. The Hurricanes have won 10 of their last 11. Columbus has lost three in a row.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/recap?gameId=401892936"
+        },
+        {
+          "headline": "Huberdeau hurt in season debut as Sabres beat Flames in OT",
+          "summary": "Jonathan Huberdeau played his first NHL game since February, after hip resurfacing surgery, and left in the third period with an upper-body injury coach Ryan Huska said is separate from the hip. Tage Thompson's overtime breakaway, his 20th goal, gave Buffalo a 4-3 win and its first three-game winning streak since late October.",
+          "source": "Yahoo Sports Canada (CP)",
+          "url": "https://ca.news.yahoo.com/three-takeaways-flames-rally-fall-042631428.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Panthers",
+          "awayScore": 3,
+          "home": "Bruins",
+          "homeScore": 4,
+          "note": "OT"
+        },
+        {
+          "away": "Flames",
+          "awayScore": 3,
+          "home": "Sabres",
+          "homeScore": 4,
+          "note": "OT"
+        },
+        {
+          "away": "Rangers",
+          "awayScore": 3,
+          "home": "Devils",
+          "homeScore": 2,
+          "note": "Upset"
+        },
+        {
+          "away": "Lightning",
+          "awayScore": 2,
+          "home": "Penguins",
+          "homeScore": 6,
+          "note": "Upset"
+        },
+        {
+          "away": "Hurricanes",
+          "awayScore": 8,
+          "home": "Blue Jackets",
+          "homeScore": 2,
+          "note": ""
+        },
+        {
+          "away": "Kings",
+          "awayScore": 0,
+          "home": "Red Wings",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Jets",
+          "awayScore": 2,
+          "home": "Blues",
+          "homeScore": 1,
+          "note": "SO"
+        },
+        {
+          "away": "Kraken",
+          "awayScore": 8,
+          "home": "Predators",
+          "homeScore": 2,
+          "note": "Upset"
+        },
+        {
+          "away": "Maple Leafs",
+          "awayScore": 2,
+          "home": "Wild",
+          "homeScore": 3,
+          "note": "OT"
+        },
+        {
+          "away": "Islanders",
+          "awayScore": 3,
+          "home": "Mammoth",
+          "homeScore": 2,
+          "note": "OT"
+        },
+        {
+          "away": "Capitals",
+          "awayScore": 3,
+          "home": "Stars",
+          "homeScore": 1,
+          "note": "Upset"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Jackson Blake",
+          "team": "Hurricanes",
+          "line": "2 G · 2 A",
+          "note": "Led an 8-2 rout at Columbus and stretched his point streak to 11 games."
+        },
+        {
+          "name": "Matty Beniers",
+          "team": "Kraken",
+          "line": "2 G · 2 A",
+          "note": "The first four-point game of his career, as Seattle beat Nashville 8-2 to end a three-game skid."
+        },
+        {
+          "name": "Michal Postava",
+          "team": "Red Wings",
+          "line": "30 SV · 1.000 SV%",
+          "note": "First career shutout in his second NHL start, ending Detroit's seven-game losing streak."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Wild signed F Arthur Kaliyev to a one-year contract, then placed him on waivers",
+          "url": "https://www.cbssports.com/nhl/transactions/"
+        },
+        {
+          "text": "Blues placed D Calle Rosen on waivers",
+          "url": "https://www.yardbarker.com/nhl/articles/two_nhl_players_placed_on_waivers_for_dec_15/s1_16958_44717169"
+        },
+        {
+          "text": "Maple Leafs D Jani Hakanpaa retired",
+          "url": "https://www.cbssports.com/nhl/transactions/"
+        },
+        {
+          "text": "Golden Knights placed F Brett Howden (arm) on IR and recalled Jonas Rondbjerg and Tanner Laczynski",
+          "url": "https://www.cbssports.com/nhl/transactions/"
+        },
+        {
+          "text": "Flames D Brayden Pachal cleared waivers",
+          "url": "https://www.prohockeyrumors.com/waivers"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Lockout in its third week; bargaining resumes Thursday",
+      "stories": [
+        {
+          "headline": "MLB and union to hold second post-lockout bargaining session Thursday",
+          "summary": "MLB and the players' union meet again Thursday in New York, their second session since the owners' lockout began Dec. 2. At the first, on Dec. 10, the union rejected the league's proposal to cut the season to 154 games, and there was no progress on major economic issues. Major league transactions stay frozen until a deal.",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026"
+        },
+        {
+          "headline": "Report: Pirates offered Brandon Lowe three years, $54M",
+          "summary": "The Pirates made a three-year, $54 million offer to free agent Brandon Lowe in late November, according to DK Pittsburgh Sports. It would be the largest free agent commitment in Pirates history. Lowe remains unsigned, and nothing can be finalized until the lockout ends.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/brandon-lowe-rumors-pirates-three-year-offer-54-million-rays-twins.html"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Brewers signed C René Pinto to a minor league deal with a big league camp invite",
+          "url": "https://www.mlbtraderumors.com/2026/12/brewers-sign-rene-pinto-to-minor-league-deal.html"
+        },
+        {
+          "text": "Giants acquired $250K in international bonus pool space from the Yankees for prospects Evan Estévez and José Trevizo",
+          "url": "https://www.mlbtraderumors.com/2026/12/giants-acquire-international-bonus-money-from-yankees.html"
+        },
+        {
+          "text": "Mariners announced their 2027 coaching staff under manager Jason Kanzler, with Tanner Swanson as bench coach",
+          "url": "https://www.mlbtraderumors.com/2026/12/mariners-announce-2027-coaching-staff.html"
+        },
+        {
+          "text": "Padres promoting Triple-A pitching coach Scott Mitchell to bullpen coach",
+          "url": "https://www.mlbtraderumors.com/2026/12/padres-to-promote-scott-mitchell-to-bullpen-coach.html"
+        }
+      ]
+    }
+  ]
+}

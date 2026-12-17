@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-17",
+  "headline": "Doncic scores 31 in first quarter, Lakers hold off Wolves",
+  "ticker": [
+    "Lakers 121, Wolves 118",
+    "Ex-Cards exec charged",
+    "Celebrini, Stenberg at 11",
+    "Suns 120, Pistons 108",
+    "Kraft (MCL) to IR"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "Doncic scores 31 in first quarter, Lakers hold off Wolves",
+      "summary": "Luka Doncic had 42 points in his return from a bruised calf, and his 31-point first quarter is the most in Lakers history. The Lakers blew a 20-point lead and trailed with 1:43 left before closing it out at the line for a 121-118 win. Austin Reaves added 35 points and 10 rebounds.",
+      "source": "AP via ABC News",
+      "url": "https://abcnews.com/Sports/wireStory/lakers-hold-off-timberwolves-121-118-luka-doncics-138997176"
+    },
+    {
+      "league": "nhl",
+      "headline": "Celebrini, Stenberg pass Gretzky and Kurri as Sharks win in shootout",
+      "summary": "San Jose won 4-3 in a shootout at Vegas, and Macklin Celebrini and Ivar Stenberg each stretched their point streaks to 11 games. NHL.com says no pair of teammates 20 or younger had done that at the same time, topping Gretzky and Kurri's 10-game overlap in 1981. The Sharks have won two straight for the first time this season; Vegas has lost three in a row.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-recap-december-16-2026"
+    },
+    {
+      "league": "nfl",
+      "headline": "Ex-Cardinals scouting director charged in federal betting case",
+      "summary": "Ryan Gold, Arizona's former director of college scouting, faces a felony charge in Brooklyn federal court tied to illegal sports betting; ESPN sources describe it as one count of wire fraud conspiracy. The NFL suspended him indefinitely in July after finding he leaked the Cardinals' 2026 draft picks before they were announced and bet parlays on NFL and college games. He is scheduled to plead guilty Jan. 19.",
+      "source": "Covers",
+      "url": "https://www.covers.com/industry/suspended-arizona-cardinals-executive-charged-in-federal-betting-case-dec-16-2026"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Ex-Cardinals scout charged in betting case; 12-1 49ers open Week 15 tonight at the 2-11 Chargers",
+      "stories": [
+        {
+          "headline": "Ex-Cardinals scouting director charged in federal betting case",
+          "summary": "Ryan Gold, Arizona's former director of college scouting, faces a felony charge in Brooklyn federal court tied to illegal sports betting; ESPN sources describe it as one count of wire fraud conspiracy. The NFL suspended him indefinitely in July after finding he leaked the Cardinals' 2026 draft picks before they were announced and bet parlays on NFL and college games. He is scheduled to plead guilty Jan. 19.",
+          "source": "Covers",
+          "url": "https://www.covers.com/industry/suspended-arizona-cardinals-executive-charged-in-federal-betting-case-dec-16-2026"
+        },
+        {
+          "headline": "TNF: 12-1 49ers at 2-11 Chargers",
+          "summary": "San Francisco has already clinched the NFC West, and Next Gen Stats gives it an 89% chance at the No. 1 seed. Brock Purdy leads the league in passer rating (120.3) and TD-INT ratio (29:5). The Chargers fired Mike McDaniel and have Shane Day calling plays; Derwin James (hamstring) is questionable.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/49ers-vs-chargers-three-must-know-storylines-for-thursday-s-week-15-prime-time-game"
+        },
+        {
+          "headline": "Chiefs now carry two kickers",
+          "summary": "Kansas City signed Justin Tucker to the active roster and kept Harrison Butker, who is tied for the NFL lead with eight missed field goals. Tucker is 5-for-6 on field goals since becoming the starter in Week 13. The Chiefs play the Patriots on Monday night.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/article/chiefs-sign-justin-tucker-to-active-roster-giving-them-2-kickers-with-harrison-butker-230727150.html"
+        },
+        {
+          "headline": "Sauce Gardner's season ends with fractured neck vertebra",
+          "summary": "The Colts put Gardner on IR after he fractured a vertebra in Sunday's 27-0 win at Philadelphia. Coach Shane Steichen says he won't need surgery. The 4-9 Colts are likely to turn to Cam Taylor-Britt.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50801277/colts-sauce-gardner-neck-placed-ir-need-surgery"
+        },
+        {
+          "headline": "Lawrence sits Wednesday but attends meetings",
+          "summary": "Trevor Lawrence (concussion) did not practice. Liam Coen said he sat in on install meetings and is progressing through the protocol. If he doesn't clear by Sunday, Quinn Ewers likely starts at Houston.",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-16/trevor-lawrence-concussion-sidelined-wednesday"
+        }
+      ],
+      "standouts": [],
+      "moves": [
+        {
+          "text": "Chiefs signed K Justin Tucker to the active roster from the practice squad and placed DB Melvin Smith on IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-wednesday-12-16-2/"
+        },
+        {
+          "text": "Colts placed CB Sauce Gardner (neck) on IR and signed TE Harrison Bryant from the practice squad",
+          "url": "https://www.espn.com/nfl/story/_/id/50801277/colts-sauce-gardner-neck-placed-ir-need-surgery"
+        },
+        {
+          "text": "Packers placed TE Tucker Kraft (torn MCL) on IR and signed TE Tanner Arkin off the Patriots' practice squad",
+          "url": "https://nfltraderumors.co/nfl-transactions-wednesday-12-16-2/"
+        },
+        {
+          "text": "Designated to return from IR: Panthers CB Jaycee Horn, Falcons RB Brian Robinson, Titans G Peter Skoronski, Bears DB Coby Bryant, Bengals LB Oren Burks",
+          "url": "https://nfltraderumors.co/nfl-transactions-wednesday-12-16-2/"
+        },
+        {
+          "text": "Steelers placed RB Travis Homer on IR; Rams placed T Warren McClendon on IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-wednesday-12-16-2/"
+        },
+        {
+          "text": "Lions signed Ts Kelvin Beachum and Christopher Hubbard from the practice squad",
+          "url": "https://nfltraderumors.co/nfl-transactions-wednesday-12-16-2/"
+        },
+        {
+          "text": "Lions S Chuck Clark's one-game suspension upheld on appeal; he misses Sunday night's game with the Vikings",
+          "url": "https://www.thebiglead.com/nfl-upholds-suspension-lions-chuck-clark-nfl-week-15/"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Doncic's 31-point first quarter carries the Lakers at Minnesota; Haliburton, Irving and Barnes all leave hurt",
+      "stories": [
+        {
+          "headline": "Doncic scores 31 in first quarter, Lakers hold off Wolves",
+          "summary": "Luka Doncic had 42 points in his return from a bruised calf, and his 31-point first quarter is the most in Lakers history. The Lakers blew a 20-point lead and trailed with 1:43 left before closing it out at the line for a 121-118 win. Austin Reaves added 35 points and 10 rebounds.",
+          "source": "AP via ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/lakers-hold-off-timberwolves-121-118-luka-doncics-138997176"
+        },
+        {
+          "headline": "Haliburton exits again as Pacers rout Warriors",
+          "summary": "Tyrese Haliburton left in the third quarter with left leg soreness, after missing Sunday with right calf tightness. It's the second time he's been hurt since returning from a strained hamstring. Kelly Oubre Jr. scored 33 on 8-of-12 from 3 in the 129-106 win.",
+          "source": "AP via Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/kelly-oubre-jr-scores-33-023355653.html"
+        },
+        {
+          "headline": "Kyrie Irving leaves return with knee soreness",
+          "summary": "Irving came back from a left thumb fracture and played 20 minutes in Brooklyn before Dallas ruled him out with left knee soreness, the knee he tore his ACL in during March 2025. No timeline was given. Cooper Flagg had 35 points, 13 rebounds and 7 assists in the 124-118 win.",
+          "source": "ESPN",
+          "url": "https://www.espn.com.au/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness"
+        },
+        {
+          "headline": "Barnes hurts right leg as Spurs win sixth straight",
+          "summary": "Scottie Barnes couldn't put weight on his right leg after appearing to hurt his knee in the third quarter and was helped to the locker room; there was no update after the game. San Antonio won 106-93 in Toronto behind Victor Wembanyama's 26 points, 16 rebounds and 8 blocks.",
+          "source": "Toronto Sun via Yahoo News Canada",
+          "url": "https://ca.news.yahoo.com/raptors-lose-scottie-barnes-injury-033710254.html"
+        },
+        {
+          "headline": "Booker scores 40, Pistons drop third straight",
+          "summary": "Phoenix won 120-108 in Detroit as 5.5-point underdogs, its second straight win after losing seven of eight. Detroit has its first three-game losing streak of the season, and Cade Cunningham (knee) missed his 10th straight game.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910119"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Clippers",
+          "awayScore": 86,
+          "home": "Hornets",
+          "homeScore": 109,
+          "note": ""
+        },
+        {
+          "away": "Suns",
+          "awayScore": 120,
+          "home": "Pistons",
+          "homeScore": 108,
+          "note": "Upset"
+        },
+        {
+          "away": "Cavaliers",
+          "awayScore": 130,
+          "home": "Magic",
+          "homeScore": 112,
+          "note": "Upset"
+        },
+        {
+          "away": "Warriors",
+          "awayScore": 106,
+          "home": "Pacers",
+          "homeScore": 129,
+          "note": ""
+        },
+        {
+          "away": "Wizards",
+          "awayScore": 114,
+          "home": "Celtics",
+          "homeScore": 119,
+          "note": "Close"
+        },
+        {
+          "away": "Mavericks",
+          "awayScore": 124,
+          "home": "Nets",
+          "homeScore": 118,
+          "note": ""
+        },
+        {
+          "away": "Spurs",
+          "awayScore": 106,
+          "home": "Raptors",
+          "homeScore": 93,
+          "note": ""
+        },
+        {
+          "away": "Knicks",
+          "awayScore": 114,
+          "home": "Pelicans",
+          "homeScore": 113,
+          "note": "Close"
+        },
+        {
+          "away": "Heat",
+          "awayScore": 106,
+          "home": "Grizzlies",
+          "homeScore": 113,
+          "note": "Upset"
+        },
+        {
+          "away": "Kings",
+          "awayScore": 102,
+          "home": "Thunder",
+          "homeScore": 113,
+          "note": ""
+        },
+        {
+          "away": "Jazz",
+          "awayScore": 96,
+          "home": "Bulls",
+          "homeScore": 131,
+          "note": ""
+        },
+        {
+          "away": "Bucks",
+          "awayScore": 111,
+          "home": "Rockets",
+          "homeScore": 122,
+          "note": ""
+        },
+        {
+          "away": "Lakers",
+          "awayScore": 121,
+          "home": "Timberwolves",
+          "homeScore": 118,
+          "note": "Upset"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Luka Doncic",
+          "team": "Lakers",
+          "line": "42 PTS · 4 REB · 4 AST",
+          "note": "His 31-point first quarter set a Lakers record in his first game back from a bruised calf."
+        },
+        {
+          "name": "Cooper Flagg",
+          "team": "Mavericks",
+          "line": "35 PTS · 13 REB · 7 AST",
+          "note": "Went 18-of-20 at the line as Dallas won with Kyrie Irving out most of the night."
+        },
+        {
+          "name": "Brandon Miller",
+          "team": "Hornets",
+          "line": "23 PTS · 13 REB · 6 AST",
+          "note": "Led a 109-86 rout as Charlotte outrebounded the Clippers 58-40."
+        }
+      ],
+      "moves": [
+        {
+          "text": "NBA fined Bucks G Ryan Rollins and Mavericks F P.J. Washington $25,000 each for Monday's altercation",
+          "url": "https://www.hoopsrumors.com/2026/12/ryan-rollins-p-j-washington-fined-25k-apiece-for-altercation.html"
+        },
+        {
+          "text": "NBA fined Rockets coach Ime Udoka $50,000 for his language toward officials after his ejection against the Knicks",
+          "url": "https://www.hoopsrumors.com/2026/12/rockets-ime-udoka-fined-50k-by-nba.html"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Celebrini and Stenberg make history in a Sharks shootout win; Roy's hat trick ends Colorado's skid",
+      "stories": [
+        {
+          "headline": "Celebrini, Stenberg pass Gretzky and Kurri as Sharks win in shootout",
+          "summary": "San Jose won 4-3 in a shootout at Vegas, and Macklin Celebrini and Ivar Stenberg each stretched their point streaks to 11 games. NHL.com says no pair of teammates 20 or younger had done that at the same time, topping Gretzky and Kurri's 10-game overlap in 1981. The Sharks have won two straight for the first time this season; Vegas has lost three in a row.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-recap-december-16-2026"
+        },
+        {
+          "headline": "Roy's first NHL hat trick ends Avalanche skid",
+          "summary": "Nicolas Roy scored three times, two on the power play, as Colorado beat the Islanders 5-3. Cale Makar had three assists in his 500th game. The win ended a three-game losing streak that followed an eight-game winning streak.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/new-york-islanders-colorado-avalanche-game-recap-december-16-2026"
+        },
+        {
+          "headline": "Gauthier hits 29 as Ducks beat Canucks; Pettersson hurt",
+          "summary": "Cutter Gauthier broke a tie early in the third with his 29th goal, pulling level with Leon Draisaitl for the NHL lead, in Anaheim's 4-2 win. Vancouver has lost 11 of 12 and lost Elias Pettersson early after a collision with teammate Paul Cotter.",
+          "source": "TSN",
+          "url": "https://www.tsn.ca/nhl/article/gauthier-breaks-a-tie-with-his-29th-goal-leads-surging-ducks-past-canucks/"
+        },
+        {
+          "headline": "Rangers keep dealing; Oilers add Brazeau",
+          "summary": "The Rangers got defenseman Victor Mancini from Vancouver for defenseman Vincent Iorio and a conditional 2027 sixth-round pick, at least their fifth trade since Nov. 15. Edmonton got forward Justin Brazeau from Pittsburgh for forward Brady Stonehouse. The holiday roster freeze starts late Dec. 19.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nhl/articles/nhl-trade-tracker-analysis-deals-011419730.html"
+        },
+        {
+          "headline": "Flyers stop Rangers for third straight win",
+          "summary": "Philadelphia beat the Rangers 4-2 with goals from Matvei Michkov, Sean Couturier and Barkey, and Joseph Woll made 25 saves. Alexis Lafreniere scored twice on the power play in the third, but New York's three-game winning streak is over.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/new-york-rangers-philadelphia-flyers-game-recap-december-16-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Rangers",
+          "awayScore": 2,
+          "home": "Flyers",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Islanders",
+          "awayScore": 3,
+          "home": "Avalanche",
+          "homeScore": 5,
+          "note": ""
+        },
+        {
+          "away": "Canucks",
+          "awayScore": 2,
+          "home": "Ducks",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Sharks",
+          "awayScore": 4,
+          "home": "Golden Knights",
+          "homeScore": 3,
+          "note": "SO"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Nicolas Roy",
+          "team": "Avalanche",
+          "line": "3 G · 0 A",
+          "note": "His first NHL hat trick, two on the power play, ended Colorado's three-game slide."
+        },
+        {
+          "name": "Cale Makar",
+          "team": "Avalanche",
+          "line": "0 G · 3 A",
+          "note": "Three assists in his 500th NHL game."
+        },
+        {
+          "name": "Ivar Stenberg",
+          "team": "Sharks",
+          "line": "0 G · 2 A",
+          "note": "Also scored in the shootout and pushed his point streak to 11 games."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Rangers acquired D Victor Mancini from the Canucks for D Vincent Iorio and a conditional 2027 sixth-round pick",
+          "url": "https://sports.yahoo.com/nhl/articles/nhl-trade-tracker-analysis-deals-011419730.html"
+        },
+        {
+          "text": "Oilers acquired F Justin Brazeau from the Penguins for F Brady Stonehouse",
+          "url": "https://sports.yahoo.com/nhl/articles/nhl-trade-tracker-analysis-deals-011419730.html"
+        },
+        {
+          "text": "Oilers recalled Matt Savoie; Avalanche recalled Matthew DiMarsico; Lightning sent Abruzzese and Pelletier to AHL Syracuse",
+          "url": "https://www.tsn.ca/nhl/article/ice-chips-penguins-chinakhov-lower-body-out-week-to-week/"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Owners and union meet today, likely their last session before the holidays",
+      "stories": [
+        {
+          "headline": "MLB, union back at the table Thursday in New York",
+          "summary": "MLB and the Players Association meet Thursday in New York, their second session since the lockout began and expected to be the last of the year. The salary cap is still the main sticking point: Rob Manfred has cited a $451 million payroll gap between the top- and bottom-spending clubs, and the union has refused to engage on a cap.",
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25546167-mlb-mlbpa-set-meet-2nd-time-amid-lockout-latest-rumors-cba-negotiations"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Yankees re-signed RHP Eli Morgan to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/yankees-to-re-sign-eli-morgan-to-minor-league-deal.html"
+        },
+        {
+          "text": "Blue Jays signed INF Rodolfo Castro to a minor league deal with a spring training invite after a season with Nippon-Ham",
+          "url": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-rodolfo-castro-infielder.html"
+        },
+        {
+          "text": "Royals announced minor league deals with INF Cam Devanney, RHPs Justin Topa, Christian Roa and Joan Adon, and OF Austin Slater",
+          "url": "https://www.mlbtraderumors.com/2026/12/royals-announce-several-minor-league-deals.html"
+        },
+        {
+          "text": "Tigers signed LHP John Rooney to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/tigers-to-sign-john-rooney-to-minor-league-deal.html"
+        }
+      ]
+    }
+  ]
+}

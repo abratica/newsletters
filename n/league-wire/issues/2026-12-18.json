@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-18",
+  "headline": "Kawhi Leonard has knee surgery; no update until after All-Star break",
+  "ticker": [
+    "49ers 31, Chargers 21",
+    "Kawhi has knee surgery",
+    "Draisaitl first to 30",
+    "Gordon traded to Clippers",
+    "Mammoth 1, Hurricanes 0"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "Kawhi Leonard has knee surgery; no update until after All-Star break",
+      "summary": "Leonard had arthroscopic surgery on his left knee after conservative treatment failed to stop the swelling, which returned after six weeks of ramping up that included full-contact scrimmages. He has played two games since Toronto traded for him. The Raptors are 10-16 and 11th in the East, outside the Play-In.",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/nba/news/kawhi-leonard-injury-update-raptors-knee-surgery/"
+    },
+    {
+      "league": "nfl",
+      "headline": "49ers handle Chargers 31-21, move to 13-1",
+      "summary": "San Francisco led 31-7 in a SoFi crowd that was mostly its own fans before the Chargers scored two late touchdowns, one on a blocked field goal return. Brock Purdy threw for 327 yards and 3 TDs with an interception, and Christian McCaffrey caught 7 passes for 113 yards, including a 50-yard score. The Chargers fall to 2-12; the 49ers move closer to the NFC's No. 1 seed.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/live/49ers-chargers-score-live-updates-highlights-stats-thursday-night-football-week-15-235050589.html"
+    },
+    {
+      "league": "nhl",
+      "headline": "Draisaitl first to 30 as McDavid's streak hits 13",
+      "summary": "Leon Draisaitl had two goals and two assists and became the first player to reach 30 goals this season, his ninth straight 30-goal year. Connor McDavid added two goals and an assist to push his point streak to 13 games. Edmonton beat Dallas 5-1 and has won eight of nine.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "49ers beat the Chargers to go 13-1, but Mike Evans hurt his other Achilles",
+      "stories": [
+        {
+          "headline": "49ers handle Chargers 31-21, move to 13-1",
+          "summary": "San Francisco led 31-7 in a SoFi crowd that was mostly its own fans before the Chargers scored two late touchdowns, one on a blocked field goal return. Brock Purdy threw for 327 yards and 3 TDs with an interception, and Christian McCaffrey caught 7 passes for 113 yards, including a 50-yard score. The Chargers fall to 2-12; the 49ers move closer to the NFC's No. 1 seed.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/live/49ers-chargers-score-live-updates-highlights-stats-thursday-night-football-week-15-235050589.html"
+        },
+        {
+          "headline": "Mike Evans hurts his other Achilles",
+          "summary": "Evans left in the third quarter after 5 catches for 106 yards. Kyle Shanahan said it's his left Achilles, not the right one that already cost him three games this season, and the team will wait and see how bad it is. Deebo Samuel re-aggravated a shoulder issue. The 49ers next play Dec. 27 at Kansas City.",
+          "source": "ESPN",
+          "url": "https://www.espn.com.au/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers"
+        },
+        {
+          "headline": "Bucky Irving excused again amid retirement posts",
+          "summary": "The Buccaneers excused Irving from practice for a second straight day after social media posts hinting at retirement. On Instagram Live he said, \"I know who I am. I'm not a football player no more,\" and denied having CTE. Tampa, still in the playoff hunt, plays the Saints on Sunday.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"
+        },
+        {
+          "headline": "Giants lose C Bryan Hudson for the season",
+          "summary": "Hudson needs season-ending surgery to repair torn ankle ligaments after starting the past 10 games. It hits a Giants team holding a one-game lead over Washington in the NFC East.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "49ers",
+          "awayScore": 31,
+          "home": "Chargers",
+          "homeScore": 21,
+          "note": ""
+        }
+      ],
+      "standouts": [],
+      "moves": [
+        {
+          "text": "Giants placed C Bryan Hudson (ankle) on IR and signed OL Kendrick Green from the practice squad",
+          "url": "https://nfltraderumors.co/nfl-transactions-thursday-12-17-2/"
+        },
+        {
+          "text": "Chargers activated S Derwin James from IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-thursday-12-17-2/"
+        },
+        {
+          "text": "Steelers signed LB Jacoby Windmon from the practice squad; Buccaneers signed S J.J. Roberts from the practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-17-26"
+        },
+        {
+          "text": "Bills signed S Dell Pettus to the practice squad",
+          "url": "https://buffalobills.com/news/bills-sign-former-patriots-safety-dell-pettus-to-practice-squad"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Kawhi Leonard has knee surgery; Nuggets trade Aaron Gordon, then blow a 19-point lead to Atlanta",
+      "stories": [
+        {
+          "headline": "Kawhi Leonard has knee surgery; no update until after All-Star break",
+          "summary": "Leonard had arthroscopic surgery on his left knee after conservative treatment failed to stop the swelling, which returned after six weeks of ramping up that included full-contact scrimmages. He has played two games since Toronto traded for him. The Raptors are 10-16 and 11th in the East, outside the Play-In.",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/kawhi-leonard-injury-update-raptors-knee-surgery/"
+        },
+        {
+          "headline": "Nuggets trade Gordon, then blow a 19-point lead",
+          "summary": "Denver sent Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and a second-rounder to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn, none of whom were available Thursday. Atlanta came back from 19 down to win 122-115 despite 62 combined points from Nikola Jokic and Jamal Murray.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910132"
+        },
+        {
+          "headline": "Sixers spoil Flagg's first triple-double",
+          "summary": "Tyrese Maxey scored 31 and Joel Embiid 30 as Philadelphia beat Dallas 111-108 to end a four-game skid. Cooper Flagg had 19 points, 13 rebounds and 13 assists, the sixth teenager in NBA history with a triple-double, but also 10 turnovers.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910131"
+        },
+        {
+          "headline": "Las Vegas expansion vote expected next week",
+          "summary": "The NBA is expected to vote next week on adding Las Vegas, with Seattle to follow in 2027 and both targeted to start in 2029-30. Proposed expansion draft rules reported by ESPN would let existing teams protect their whole roster in exchange for three second-round picks.",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/nba-expansion-draft-roster-building-proposals-las-vegas-seattle/"
+        },
+        {
+          "headline": "Barnes may have dodged a serious knee injury",
+          "summary": "Scottie Barnes is listed with a right knee contusion, his MRI is described as precautionary, and he's out Friday against Golden State. Tyrese Haliburton missed Indiana's loss to Portland with a hamstring injury and is due for an MRI. Kyrie Irving sat the second night of a back-to-back with knee discomfort.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/raptors-notes-barnes-roster-battle-murray.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Mavericks",
+          "awayScore": 108,
+          "home": "76ers",
+          "homeScore": 111,
+          "note": "Close"
+        },
+        {
+          "away": "Trail Blazers",
+          "awayScore": 108,
+          "home": "Pacers",
+          "homeScore": 100,
+          "note": ""
+        },
+        {
+          "away": "Hawks",
+          "awayScore": 122,
+          "home": "Nuggets",
+          "homeScore": 115,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Cooper Flagg",
+          "team": "Mavericks",
+          "line": "19 PTS · 13 REB · 13 AST · 7-20 FG",
+          "note": "His first career triple-double came in a loss, with 10 turnovers."
+        },
+        {
+          "name": "Nickeil Alexander-Walker",
+          "team": "Hawks",
+          "line": "32 PTS · 4 REB · 4 AST · 10-23 FG",
+          "note": "His four-point play with 4:44 left stopped Denver's push as Atlanta rallied from 19 down."
+        },
+        {
+          "name": "Tyrese Maxey",
+          "team": "76ers",
+          "line": "31 PTS · 2 REB · 4 AST · 9-16 FG",
+          "note": "Went 5-of-8 from three, including a late 3 for a 108-104 lead."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Nuggets traded Aaron Gordon, Zeke Nnaji, a 2031 first (via CLE) and a second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn",
+          "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-trade-aaron-gordon-to-clippers-in-five-player-deal.html"
+        },
+        {
+          "text": "NBA fined Nikola Jokic and Ja Morant $25,000 each for their altercation Tuesday",
+          "url": "https://www.hoopsrumors.com/2026/12/nikola-jokic-ja-morant-fined-25k-by-nba.html"
+        },
+        {
+          "text": "Monte Morris and Haywood Highsmith signed G League contracts",
+          "url": "https://www.hoopsrumors.com/2026/12/monte-morris-signs-g-league-contract.html"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Draisaitl hits 30 and McDavid's streak reaches 13; Vejmelka shuts out Carolina",
+      "stories": [
+        {
+          "headline": "Draisaitl first to 30 as McDavid's streak hits 13",
+          "summary": "Leon Draisaitl had two goals and two assists and became the first player to reach 30 goals this season, his ninth straight 30-goal year. Connor McDavid added two goals and an assist to push his point streak to 13 games. Edmonton beat Dallas 5-1 and has won eight of nine.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/dallas-stars-edmonton-oilers-game-recap-december-17-2026"
+        },
+        {
+          "headline": "Vejmelka blanks Hurricanes, ends Carolina's run",
+          "summary": "Karel Vejmelka made 29 saves for his fourth shutout of the season, and Logan Cooley's power-play goal gave Utah a 1-0 win. It ended Carolina's five-game win streak, Brandon Bussi's seven-game win streak and Jackson Blake's 11-game point streak. The Hurricanes (26-5-3) had gone 14-1-1 in their previous 16.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/carolina-hurricanes-utah-mammoth-game-recap-december-17-2026"
+        },
+        {
+          "headline": "Ovechkin asks off the All-Star fan ballot",
+          "summary": "Alex Ovechkin, in what he has said is his final season, asked not to be included on the 2027 All-Star fan ballot, saying his numbers don't merit it. He has 11 points in 31 games and is two points from 1,700 for his career.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/washington-capitals-alex-ovechkin-asked-not-to-be-included-in-fan-ballot-for-2027-all-star-game"
+        },
+        {
+          "headline": "Postava 3-for-3 as Red Wings end Caps' streak",
+          "summary": "Michal Postava made 23 saves in Detroit's 4-1 win and has won each of his first three NHL starts. Washington's five-game win streak is over, and so is Cole Hutson's 10-game point streak.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/detroit-red-wings-washington-capitals-game-recap-december-17-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Kings",
+          "awayScore": 3,
+          "home": "Penguins",
+          "homeScore": 2,
+          "note": "OT"
+        },
+        {
+          "away": "Flames",
+          "awayScore": 3,
+          "home": "Lightning",
+          "homeScore": 4,
+          "note": "OT"
+        },
+        {
+          "away": "Kraken",
+          "awayScore": 3,
+          "home": "Blue Jackets",
+          "homeScore": 4,
+          "note": "OT"
+        },
+        {
+          "away": "Hurricanes",
+          "awayScore": 0,
+          "home": "Mammoth",
+          "homeScore": 1,
+          "note": "Close"
+        },
+        {
+          "away": "Red Wings",
+          "awayScore": 4,
+          "home": "Capitals",
+          "homeScore": 1,
+          "note": ""
+        },
+        {
+          "away": "Blues",
+          "awayScore": 5,
+          "home": "Bruins",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Maple Leafs",
+          "awayScore": 1,
+          "home": "Devils",
+          "homeScore": 2,
+          "note": "Close"
+        },
+        {
+          "away": "Stars",
+          "awayScore": 1,
+          "home": "Oilers",
+          "homeScore": 5,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Leon Draisaitl",
+          "team": "Oilers",
+          "line": "2 G · 2 A",
+          "note": "First player to 30 goals this season, his ninth straight 30-goal year."
+        },
+        {
+          "name": "Connor McDavid",
+          "team": "Oilers",
+          "line": "2 G · 1 A",
+          "note": "Extended his point streak to 13 games and his home streak to 17."
+        },
+        {
+          "name": "Karel Vejmelka",
+          "team": "Mammoth",
+          "line": "29 SV · 1.000 SV%",
+          "note": "His fourth shutout of the season ended Carolina's five-game win streak."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Islanders G Semyon Varlamov fined $5,000, the maximum allowed, for slashing Nazem Kadri on Dec. 16",
+          "url": "https://www.nhl.com/news/islanders-semyon-varlamov-fined-for-slashing-avalanche-kadri"
+        },
+        {
+          "text": "Lightning recalled G Mads Sogaard from Syracuse (AHL) with Andrei Vasilevskiy out with an undisclosed injury",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-17-2026"
+        },
+        {
+          "text": "Ducks placed F Jeff Malott (lower body) on IR and recalled F Nico Myatovic from San Diego (AHL)",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-17-2026"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Lockout talks break for the holidays with no deal",
+      "stories": [
+        {
+          "headline": "MLB, union end 2026 talks without a deal",
+          "summary": "MLB and the Players Association met Thursday in New York, their second session since the lockout began, and did not discuss the owners' salary cap proposal. They covered side issues like transactions and sports betting, where MLB rejected the union's push to loosen endorsement rules. Talks aren't expected to resume until January.",
+          "source": "Fox Sports",
+          "url": "https://www.foxsports.com/stories/mlb/mlb-mlbpa-meeting-news-details-salary-cap-proposal"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Phillies signed OF Johnathan Rodriguez to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/phillies-sign-johnathan-rodriguez-to-minor-league-deal.html"
+        },
+        {
+          "text": "Rangers agreed to a minor league deal with INF Michael Stefanic",
+          "url": "https://www.mlbtraderumors.com/2026/12/rangers-sign-michael-stefanic-infielder-minors.html"
+        },
+        {
+          "text": "OF Yanquiel Fernandez agreed to sign with NPB's Hiroshima Carp",
+          "url": "https://www.mlbtraderumors.com/2026/12/yanquiel-fernandez-to-sign-with-npbs-hiroshima-carp.html"
+        }
+      ]
+    }
+  ]
+}

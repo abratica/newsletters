@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-19",
+  "headline": "Haliburton hurts hamstring again, to be reevaluated in three weeks",
+  "ticker": [
+    "Bulls 111, Spurs 107",
+    "Haliburton out 3+ weeks",
+    "Blackhawks win in Germany",
+    "Suggs: career-high 45",
+    "Lawrence out; Ewers starts"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "Haliburton hurts hamstring again, to be reevaluated in three weeks",
+      "summary": "Tyrese Haliburton aggravated the left hamstring strain that kept him out from Oct. 26 to Dec. 1, four games after he returned. He has played eight games this season after missing all of 2025-26 with a torn Achilles. Indiana is 5-3 with him and 6-13 without him, and the injury could push the Pacers to sell before the Feb. 11 trade deadline.",
+      "source": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/tyrese-haliburton-hamstring-facing-another-extended-absence.html"
+    },
+    {
+      "league": "nba",
+      "headline": "Thunder's Ajay Mitchell carried off in loss to Hornets",
+      "summary": "Mitchell was carried off late in the second quarter with an apparent left leg injury after scoring 12 first-half points. The team gave no update after the game. Oklahoma City was already without Alex Caruso, Chet Holmgren, Jalen Williams, Cason Wallace and Thomas Sorber, and the 121-109 loss drops it to 14-13.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50822800/thunder-ajay-mitchell-carried-court-apparent-leg-injury"
+    },
+    {
+      "league": "nhl",
+      "headline": "Blackhawks beat Senators in Global Series Germany opener",
+      "summary": "Chicago won 5-1 before a sellout crowd of 12,098 in Düsseldorf. Trevor Moore scored twice and Drew Commesso made 22 saves in place of Spencer Knight. It ended a six-game skid in which Chicago was outscored 30-8; the teams play again Sunday.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-recap-december-18-2026"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Bears and Bills, both 11-2, meet tonight; Jaguars rule out Trevor Lawrence",
+      "stories": [
+        {
+          "headline": "Bears and Bills, both 11-2, meet tonight in Buffalo",
+          "summary": "Chicago visits Buffalo at 8:20 p.m. ET on CBS. The Bears ruled out TE Colston Loveland, OT Ozzy Trapilo, S Cam Lewis and CB Clark Phillips III, and listed DE Austin Booker as questionable. The Bills ruled out TE Keleki Latu (thumb) and listed OLB Greg Rousseau (knee) as questionable.",
+          "source": "Chicago Bears",
+          "url": "https://www.chicagobears.com/news/injury-update-4-players-out-for-saturday-night-s-game-in-buffalo"
+        },
+        {
+          "headline": "Eagles thin at cornerback for Saturday game vs. Seahawks",
+          "summary": "Philadelphia ruled out CBs Riq Woolen and Kelee Ringo, TE Dallas Goedert and WR Darius Cooper, and listed C Drew Kendall as questionable. Seattle ruled out DL DeMarcus Lawrence, S Ty Okada and CB Nahemiah Pritchett, with RB Zach Charbonnet and DL Jarran Reed questionable.",
+          "source": "PhillyVoice",
+          "url": "https://www.phillyvoice.com/eagles-seahawks-week-15-injury-report-analysis-2026/"
+        },
+        {
+          "headline": "Jaguars rule out Trevor Lawrence; Quinn Ewers to start vs. Texans",
+          "summary": "Liam Coen ruled out Lawrence (concussion) for Sunday's game against Houston. Ewers, who has three career starts, gets the nod. Coen said Lawrence is improving and might have had a chance if not for the short week.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-15-214130511.html"
+        },
+        {
+          "headline": "Shanahan: Evans' left Achilles is inflamed, not torn",
+          "summary": "Kyle Shanahan said Mike Evans' left Achilles is \"just inflamed\" and didn't seem as bad as his earlier right Achilles tendinitis. Evans will be evaluated through the week with no timeline. San Francisco is 13-1 and has clinched the NFC West.",
+          "source": "49ers.com",
+          "url": "https://www.49ers.com/news/after-further-review-shanahan-gives-evans-and-samuel-sr-injury-updates-talks-week-15-win"
+        },
+        {
+          "headline": "Bucs rule out Bucky Irving vs. Saints",
+          "summary": "Tampa Bay listed Irving out (ankle/personal) after he missed all three practices this week following his retirement posts. Todd Bowles said Irving's \"safety and well-being remain our top priority.\" There's still no official word on retirement, and S Antoine Winfield Jr. is also out.",
+          "source": "Buccaneers.com",
+          "url": "https://www.buccaneers.com/news/buccaneers-saints-injury-report-dec-18-week-15-2026"
+        }
+      ],
+      "standouts": [],
+      "moves": [
+        {
+          "text": "Ravens placed OLB Trey Hendrickson (elbow) on IR, ending his season",
+          "url": "https://www.profootballrumors.com/2026/12/ravens-place-olb-trey-hendrickson-on-ir"
+        },
+        {
+          "text": "Steelers signed K Michael Badgley to the practice squad with Chris Boswell dealing with a back injury",
+          "url": "https://nfltraderumors.co/steelers-signing-k-michael-badgley-to-ps/"
+        },
+        {
+          "text": "Falcons waived WR Beaux Collins",
+          "url": "https://nfltraderumors.co/falcons-cut-wr-beaux-collins/"
+        },
+        {
+          "text": "Eagles signed DT Gabe Hall from the practice squad; Seahawks elevated DBs Michael Dansby and Maxen Hook",
+          "url": "https://nfltraderumors.co/nfl-transactions-friday-12-18-2/"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Haliburton re-injures his hamstring; Thunder lose Ajay Mitchell and fall to 14-13",
+      "stories": [
+        {
+          "headline": "Haliburton hurts hamstring again, to be reevaluated in three weeks",
+          "summary": "Tyrese Haliburton aggravated the left hamstring strain that kept him out from Oct. 26 to Dec. 1, four games after he returned. He has played eight games this season after missing all of 2025-26 with a torn Achilles. Indiana is 5-3 with him and 6-13 without him, and the injury could push the Pacers to sell before the Feb. 11 trade deadline.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/tyrese-haliburton-hamstring-facing-another-extended-absence.html"
+        },
+        {
+          "headline": "Thunder's Ajay Mitchell carried off in loss to Hornets",
+          "summary": "Mitchell was carried off late in the second quarter with an apparent left leg injury after scoring 12 first-half points. The team gave no update after the game. Oklahoma City was already without Alex Caruso, Chet Holmgren, Jalen Williams, Cason Wallace and Thomas Sorber, and the 121-109 loss drops it to 14-13.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50822800/thunder-ajay-mitchell-carried-court-apparent-leg-injury"
+        },
+        {
+          "headline": "Bulls end Spurs' six-game win streak, 111-107",
+          "summary": "Norman Powell scored 24, including Chicago's last six points, as the Bulls held off Victor Wembanyama (28 points, 13 rebounds, 5 blocks) and Dylan Harper (25). It was San Antonio's first loss since Nov. 30. Chicago (12-15) has won eight of 11 after a 1-9 start.",
+          "source": "AP via Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/powells-24-points-helps-bulls-035843594.html"
+        },
+        {
+          "headline": "Suggs scores career-high 45 as short-handed Magic beat Nets",
+          "summary": "Jalen Suggs had 45 points on 17-of-28 shooting with 7 rebounds and 7 assists in a 101-97 win in Brooklyn. Orlando played without Paolo Banchero and Wendell Carter Jr. The Magic are 14-12.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/jalen-suggs-drops-career-high-035243270.html"
+        },
+        {
+          "headline": "Wizards beat Knicks; Clippers lose two starters in Miami",
+          "summary": "Washington beat the Knicks 108-105 without Anthony Davis; Kyshawn George hit the clinching free throws, then blocked Jalen Brunson's last shot. In Miami, the 5-21 Clippers lost Isaiah Jackson and Brandon Ingram to head contusions in the first quarter of a 117-106 loss.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910135"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Thunder",
+          "awayScore": 109,
+          "home": "Hornets",
+          "homeScore": 121,
+          "note": ""
+        },
+        {
+          "away": "Knicks",
+          "awayScore": 105,
+          "home": "Wizards",
+          "homeScore": 108,
+          "note": "Close"
+        },
+        {
+          "away": "Jazz",
+          "awayScore": 129,
+          "home": "Celtics",
+          "homeScore": 144,
+          "note": ""
+        },
+        {
+          "away": "Magic",
+          "awayScore": 101,
+          "home": "Nets",
+          "homeScore": 97,
+          "note": "Close"
+        },
+        {
+          "away": "Warriors",
+          "awayScore": 112,
+          "home": "Raptors",
+          "homeScore": 115,
+          "note": "Close"
+        },
+        {
+          "away": "Cavaliers",
+          "awayScore": 109,
+          "home": "Pistons",
+          "homeScore": 118,
+          "note": ""
+        },
+        {
+          "away": "Rockets",
+          "awayScore": 131,
+          "home": "Grizzlies",
+          "homeScore": 104,
+          "note": ""
+        },
+        {
+          "away": "Suns",
+          "awayScore": 119,
+          "home": "Bucks",
+          "homeScore": 113,
+          "note": ""
+        },
+        {
+          "away": "Lakers",
+          "awayScore": 131,
+          "home": "Timberwolves",
+          "homeScore": 116,
+          "note": ""
+        },
+        {
+          "away": "Kings",
+          "awayScore": 123,
+          "home": "Pelicans",
+          "homeScore": 112,
+          "note": ""
+        },
+        {
+          "away": "Bulls",
+          "awayScore": 111,
+          "home": "Spurs",
+          "homeScore": 107,
+          "note": "Close"
+        },
+        {
+          "away": "Clippers",
+          "awayScore": 106,
+          "home": "Heat",
+          "homeScore": 117,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Jalen Suggs",
+          "team": "Magic",
+          "line": "45 PTS · 7 REB · 7 AST · 17-28 FG",
+          "note": "Career high, with Banchero and Carter out, in a 101-97 win at Brooklyn."
+        },
+        {
+          "name": "Luka Doncic",
+          "team": "Lakers",
+          "line": "42 PTS · 11 AST · 14-27 FG",
+          "note": "He and Austin Reaves (35) combined for 77 in a 131-116 win at Minnesota; the Lakers are 21-6."
+        },
+        {
+          "name": "Giannis Antetokounmpo",
+          "team": "Heat",
+          "line": "30 PTS · 14 REB",
+          "note": "His 10th 30-point game of the season as Miami moved to 18-9."
+        }
+      ],
+      "moves": []
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Blackhawks win in Germany; half of Friday's eight games went to overtime",
+      "stories": [
+        {
+          "headline": "Blackhawks beat Senators in Global Series Germany opener",
+          "summary": "Chicago won 5-1 before a sellout crowd of 12,098 in Düsseldorf. Trevor Moore scored twice and Drew Commesso made 22 saves in place of Spencer Knight. It ended a six-game skid in which Chicago was outscored 30-8; the teams play again Sunday.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/chicago-blackhawks-ottawa-senators-nhl-global-series-game-recap-december-18-2026"
+        },
+        {
+          "headline": "Hurricanes beat Avalanche in OT after Makar ties it late",
+          "summary": "Shayne Gostisbehere scored at 4:47 of overtime for a 4-3 Carolina win in Denver, after Cale Makar tied it on a power play with 17 seconds left in regulation. Carolina (27-5-3) bounced back from Thursday's shutout loss. Colorado (21-9-5) has lost four of five.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/carolina-hurricanes-colorado-avalanche-game-recap-december-18-2026"
+        },
+        {
+          "headline": "Blackwood out at least two weeks after ankle surgery",
+          "summary": "Avalanche goalie Mackenzie Blackwood had surgery Friday for an ankle bursa issue and will miss at least two weeks after already sitting out seven games. Backup Scott Wedgewood is playing through a minor lower-body injury.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-18-2026"
+        },
+        {
+          "headline": "Sabres win fourth straight, all in overtime",
+          "summary": "Tage Thompson tied it with a minute left in regulation and Zach Benson won it 13 seconds into overtime, 4-3 over Montreal. Rasmus Dahlin had three assists. ESPN says Buffalo (17-13-5) is the first team to win four straight games all in extra time.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/montreal-canadiens-buffalo-sabres-game-recap-december-18-2026"
+        },
+        {
+          "headline": "Karlsson's OT winner lifts Penguins past Kraken",
+          "summary": "Erik Karlsson scored twice, including the winner at 1:52 of overtime, in a 5-4 win. Pittsburgh played without Evgeni Malkin (upper body) and put Rickard Rakell and Blake Lizotte on IR, both week to week.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/seattle-kraken-pittsburgh-penguins-game-recap-december-18-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Blackhawks",
+          "awayScore": 5,
+          "home": "Senators",
+          "homeScore": 1,
+          "note": ""
+        },
+        {
+          "away": "Kraken",
+          "awayScore": 4,
+          "home": "Penguins",
+          "homeScore": 5,
+          "note": "OT"
+        },
+        {
+          "away": "Canadiens",
+          "awayScore": 3,
+          "home": "Sabres",
+          "homeScore": 4,
+          "note": "OT"
+        },
+        {
+          "away": "Predators",
+          "awayScore": 5,
+          "home": "Rangers",
+          "homeScore": 1,
+          "note": ""
+        },
+        {
+          "away": "Red Wings",
+          "awayScore": 2,
+          "home": "Flyers",
+          "homeScore": 5,
+          "note": ""
+        },
+        {
+          "away": "Ducks",
+          "awayScore": 2,
+          "home": "Wild",
+          "homeScore": 3,
+          "note": "Close"
+        },
+        {
+          "away": "Hurricanes",
+          "awayScore": 4,
+          "home": "Avalanche",
+          "homeScore": 3,
+          "note": "OT"
+        },
+        {
+          "away": "Islanders",
+          "awayScore": 3,
+          "home": "Golden Knights",
+          "homeScore": 2,
+          "note": "OT"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Erik Karlsson",
+          "team": "Penguins",
+          "line": "2 G · 1 A",
+          "note": "Scored the OT winner and has six points in his past four games."
+        },
+        {
+          "name": "Denver Barkey",
+          "team": "Flyers",
+          "line": "2 G · 1 A",
+          "note": "A career-high three points as Philadelphia won its fourth straight."
+        },
+        {
+          "name": "Ilya Sorokin",
+          "team": "Islanders",
+          "line": "36 SV · .947 SV%",
+          "note": "Sent Vegas to a fourth straight loss with an overtime win."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Avalanche G Mackenzie Blackwood had ankle surgery and is out at least two weeks",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-18-2026"
+        },
+        {
+          "text": "Penguins placed F Rickard Rakell and F Blake Lizotte on IR, activated F Elmer Soderblom and recalled F Bill Zonnon",
+          "url": "https://www.prohockeyrumors.com/2026/12/penguins-announce-several-roster-moves.html"
+        },
+        {
+          "text": "Capitals F Boone Jenner had finger surgery and is out 3-4 weeks",
+          "url": "https://www.prohockeyrumors.com/2026/12/east-notes-jenner-sabourin-malkin.html"
+        },
+        {
+          "text": "Oilers placed F Trent Frederic on IR and recalled F Mattias Janmark",
+          "url": "https://www.prohockeyrumors.com/2026/12/oilers-place-trent-frederic-on-ir-recall-mattias-janmark.html"
+        },
+        {
+          "text": "Mammoth activated D Mikhail Sergachev off IR",
+          "url": "https://www.prohockeyrumors.com/2026/12/mammoth-activate-mikhail-sergachev-off-ir.html"
+        },
+        {
+          "text": "Oilers terminated F Eduards Tralmaks' contract after he cleared unconditional waivers",
+          "url": "https://www.prohockeyrumors.com/2026/12/oilers-place-eduards-tralmaks-on-unconditional-waivers-for-contract-termination.html"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Union rejected MLB's two-week free-agent signing window",
+      "stories": [
+        {
+          "headline": "MLBPA rejects proposed free-agent signing window",
+          "summary": "At Thursday's final 2026 session, the union turned down an MLB plan to let free agents re-sign only with their own clubs until the Winter Meetings, open the market for two weeks, then freeze moves through January. It also rejected weekly locked 26-man rosters. Talks aren't expected to resume until after New Year's.",
+          "source": "Yardbarker",
+          "url": "https://www.yardbarker.com/mlb/articles/mlb_lockout_update_talks_stall_until_january_union_rejects_window/s1_17353_44731983"
+        },
+        {
+          "headline": "Skenes says Pirates raised an extension only once",
+          "summary": "Paul Skenes said Pittsburgh approached him about an extension only once, after his 2024 Rookie of the Year season, and said, \"I want to go to free agency at this point.\" He later said \"nothing's off the table.\"",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/paul-skenes-rumors-pirates-extension-free-agency.html"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Tigers signed Dylan Moore and Joey Estes to minor league deals",
+          "url": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html"
+        },
+        {
+          "text": "Marlins signed LHP Tucker Davidson to a minor league deal",
+          "url": "https://sports.yahoo.com/mlb/articles/marlins-sign-former-braves-pitcher-214628567.html"
+        },
+        {
+          "text": "KBO's Samsung Lions signed RHP Bryan Mata to a one-year deal worth up to $900K",
+          "url": "https://www.koreajoongangdaily.com/sports/samsung-lions-sign-pitcher-bryan-mata-to-complete-foreign-quota/13030856"
+        },
+        {
+          "text": "KBO's KT Wiz re-signed Sam Hilliard and Davis Daniel",
+          "url": "https://www.mlbtraderumors.com/2026/12/kbo-leagues-kt-wiz-re-sign-sam-hilliard-davis-daniel.html"
+        }
+      ]
+    }
+  ]
+}

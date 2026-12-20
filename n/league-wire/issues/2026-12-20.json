@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-20",
+  "headline": "Bills rally past Bears, clinch AFC East",
+  "ticker": [
+    "Bills 34, Bears 28",
+    "Seahawks 25, Eagles 17",
+    "Bucks lose two 1st-rounders",
+    "Mitchell out for season",
+    "McDavid hits 1,300 points"
+  ],
+  "top": [
+    {
+      "league": "nfl",
+      "headline": "Bills rally past Bears, clinch AFC East",
+      "summary": "Buffalo trailed 14-0 early, then beat Chicago 34-28 behind four touchdown passes from Josh Allen. The Bills (12-2) clinched the AFC East and are the first AFC team to secure a playoff spot, extending their postseason run to eight straight seasons. Chicago falls to 11-3, and its eight-game winning streak is over.",
+      "source": "Buffalo Bills",
+      "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
+    },
+    {
+      "league": "nba",
+      "headline": "NBA strips Bucks of two first-round picks over Gary Trent Jr. contract",
+      "summary": "The league found Milwaukee guilty of salary cap circumvention over Trent's four-year, $64 million deal. The Bucks lose their 2031 and 2032 first-round picks, are fined $15 million, and GM Jon Horst is suspended. Trent's deal is cut to one year at $15.2 million, but the original contract stays on the 5-24 team's books through 2029-30.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq"
+    },
+    {
+      "league": "nba",
+      "headline": "Thunder's Ajay Mitchell out for season with torn ACL, MCL",
+      "summary": "Oklahoma City said Mitchell has ACL and MCL injuries in his left knee and will miss the rest of the season. He was hurt in Friday's loss at Charlotte; surgery hasn't been scheduled. The 14-13 Thunder have leaned on depth all season and now lose another rotation player.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/thunder-announce-ajay-mitchell-rest-214813147.html"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Bills beat Bears to clinch AFC East; Seahawks eliminate the Eagles",
+      "stories": [
+        {
+          "headline": "Bills rally past Bears, clinch AFC East",
+          "summary": "Buffalo trailed 14-0 early, then beat Chicago 34-28 behind four touchdown passes from Josh Allen. The Bills (12-2) clinched the AFC East and are the first AFC team to secure a playoff spot, extending their postseason run to eight straight seasons. Chicago falls to 11-3, and its eight-game winning streak is over.",
+          "source": "Buffalo Bills",
+          "url": "https://www.buffalobills.com/news/bills-34-bears-28-final-score-recap-highlights"
+        },
+        {
+          "headline": "Seahawks beat Eagles, Philadelphia eliminated",
+          "summary": "Seattle came back in the second half to win 25-17 in Philadelphia and holds the NFC's No. 7 seed at 9-5. Jaxon Smith-Njigba's 15th touchdown catch set a franchise record. The Eagles (4-10) are out of playoff contention, and Saquon Barkley (stinger) and QB Joe Milton (ankle) both left the game.",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-beat-eagles-25-17-maintain-position-as-nfcs-no-7-seed"
+        },
+        {
+          "headline": "Jaguars can clinch AFC South with Ewers at QB",
+          "summary": "With Trevor Lawrence out (concussion), Quinn Ewers makes his fourth career start as Jacksonville (9-4) visits Houston (5-8) today. A win clinches the division and back-to-back AFC South titles for the first time since 1998-99. Houston is a 3.5-point favorite.",
+          "source": "AP via TSN",
+          "url": "https://www.tsn.ca/nfl/article/jaguars-rule-out-qb-lawrence-with-concussion-turn-to-ewers-against-texans/"
+        },
+        {
+          "headline": "Shough, Irving, Pacheco out for Sunday",
+          "summary": "Saints QB Tyler Shough (right shoulder) and Bucs RB Bucky Irving (ankle/personal) are out for New Orleans at Tampa Bay. Lions RB Isiah Pacheco (ankle) misses Sunday night at Minnesota, and Baltimore is without Trey Hendrickson and CB Nate Wiggins at Pittsburgh.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Seahawks",
+          "awayScore": 25,
+          "home": "Eagles",
+          "homeScore": 17,
+          "note": "Close"
+        },
+        {
+          "away": "Bears",
+          "awayScore": 28,
+          "home": "Bills",
+          "homeScore": 34,
+          "note": "Close"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Josh Allen",
+          "team": "Bills",
+          "line": "17-28 · 296 YDS · 4 TD · 1 INT",
+          "note": "Also ran for 47 yards as Buffalo came back from 14-0 down to clinch the AFC East."
+        },
+        {
+          "name": "Caleb Williams",
+          "team": "Bears",
+          "line": "26-36 · 391 YDS · 1 TD · 0 INT",
+          "note": "Added 48 rushing yards and a rushing TD, but Chicago's 465 yards weren't enough."
+        },
+        {
+          "name": "DJ Moore",
+          "team": "Bills",
+          "line": "6-113-2",
+          "note": "Two touchdown catches against his former team."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Bears placed OL Ozzy Trapilo on IR, activated TE Hayden Large and signed DB Marlen Sewell to the active roster",
+          "url": "https://www.chicagobears.com/news/chicago-bears-announce-roster-moves-12-19-2026"
+        },
+        {
+          "text": "Colts released DE Carl Lawson, placed TE Will Mallory (hamstring) on IR and extended K Spencer Shrader",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-19"
+        },
+        {
+          "text": "Dolphins activated QB Malik Willis (groin) from IR ahead of Sunday at Green Bay",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-19"
+        },
+        {
+          "text": "Ravens activated K Tyler Loop from IR, waived K Riley Patterson and WR Gage Larvadain, and placed WR Devontez Walker on IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-19-2/"
+        },
+        {
+          "text": "Commanders placed WR Dyami Brown on IR; Packers placed DT Karl Brooks on IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-19-2/"
+        },
+        {
+          "text": "Falcons activated RB Brian Robinson from IR and elevated QB Daniel Jones; Titans activated G Peter Skoronski from IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-19-2/"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Bucks lose two first-round picks; Ajay Mitchell out for the season; Flagg scores 48",
+      "stories": [
+        {
+          "headline": "NBA strips Bucks of two first-round picks over Gary Trent Jr. contract",
+          "summary": "The league found Milwaukee guilty of salary cap circumvention over Trent's four-year, $64 million deal. The Bucks lose their 2031 and 2032 first-round picks, are fined $15 million, and GM Jon Horst is suspended. Trent's deal is cut to one year at $15.2 million, but the original contract stays on the 5-24 team's books through 2029-30.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq"
+        },
+        {
+          "headline": "Thunder's Ajay Mitchell out for season with torn ACL, MCL",
+          "summary": "Oklahoma City said Mitchell has ACL and MCL injuries in his left knee and will miss the rest of the season. He was hurt in Friday's loss at Charlotte; surgery hasn't been scheduled. The 14-13 Thunder have leaned on depth all season and now lose another rotation player.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/thunder-announce-ajay-mitchell-rest-214813147.html"
+        },
+        {
+          "headline": "Flagg scores 48 in last game as a teen, Mavericks beat Bulls",
+          "summary": "Cooper Flagg had a season-high 48 points on 18-of-24 shooting in a 128-107 win over Chicago; he turns 20 on Monday. It was his fourth 40-point game, the most by an NBA teenager, and his 20th 30-point game ties LeBron James for the teen record. Dallas played without Kyrie Irving and P.J. Washington Jr.",
+          "source": "ESPN (AP)",
+          "url": "https://www.espn.com/nba/recap?gameId=401910147"
+        },
+        {
+          "headline": "Lakers win fourth straight without Doncic",
+          "summary": "Austin Reaves scored 27 and Quentin Grimes 25 as the Lakers won 114-106 in Denver with Luka Doncic out (right calf contusion). Rui Hachimura, Derrick Jones Jr. and Kris Dunn debuted for the Nuggets after Wednesday's Aaron Gordon trade. The Lakers are 22-6; Denver has lost two straight and is 14-12.",
+          "source": "ESPN (AP)",
+          "url": "https://www.espn.com/nba/recap?gameId=401910148"
+        },
+        {
+          "headline": "Hawks' Aaron Wiggins out at least 10-14 days",
+          "summary": "Atlanta will reevaluate Wiggins in 10 to 14 days for left Achilles tendinitis. He had played all 26 games and was averaging a career-best 13.7 points. Jalen Johnson (ankle) and CJ McCollum (calf) are also hurt.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/aaron-wiggins-out-at-least-10-14-days-with-achilles-tendinitis.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Trail Blazers",
+          "awayScore": 119,
+          "home": "Hornets",
+          "homeScore": 108,
+          "note": "OT"
+        },
+        {
+          "away": "Magic",
+          "awayScore": 91,
+          "home": "Hawks",
+          "homeScore": 99,
+          "note": ""
+        },
+        {
+          "away": "Bulls",
+          "awayScore": 107,
+          "home": "Mavericks",
+          "homeScore": 128,
+          "note": ""
+        },
+        {
+          "away": "Lakers",
+          "awayScore": 114,
+          "home": "Nuggets",
+          "homeScore": 106,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Cooper Flagg",
+          "team": "Mavericks",
+          "line": "48 PTS · 7 REB · 8 AST · 18-24 FG",
+          "note": "A season high in his final game as a teenager, with 30 points in the paint."
+        },
+        {
+          "name": "Ja Morant",
+          "team": "Trail Blazers",
+          "line": "31 PTS · 3 REB · 7 AST · 11-19 FG",
+          "note": "A season high as Portland erased a 12-point second-half deficit and ended Charlotte's four-game win streak in OT."
+        },
+        {
+          "name": "Jamal Murray",
+          "team": "Nuggets",
+          "line": "29 PTS · 7 REB · 10 AST",
+          "note": "Scored 14 in the third quarter but had five turnovers in the loss to the Lakers."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Pacers signed G Blake Wesley to a non-guaranteed contract with Tyrese Haliburton out",
+          "url": "https://www.hoopsrumors.com/2026/12/pacers-sign-blake-wesley-to-non-guaranteed-contract.html"
+        },
+        {
+          "text": "Raptors signed G Tyreke Key to a two-way contract and waived Kevin McCullar Jr.",
+          "url": "https://www.hoopsrumors.com/2026/12/raptors-sign-key-to-two-way-deal-waive-mccullar.html"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "McDavid reaches 1,300 points with an OT winner; Stars lose Rantanen",
+      "stories": [
+        {
+          "headline": "McDavid's OT winner is his 1,300th point",
+          "summary": "Connor McDavid scored 47 seconds into overtime for his 1,300th NHL point as Edmonton beat Utah 3-2. He also had an assist and has a 14-game point streak (12 goals, 13 assists). The Oilers (26-8-4) have won nine of 10.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-recap-december-19-2026"
+        },
+        {
+          "headline": "Stars lose Rantanen, Seguin before Sunday rematch",
+          "summary": "Mikko Rantanen left Dallas' 4-2 loss at Winnipeg with an upper-body injury after taking a Wyatt Johnston shot while screening. Coach Glen Gulutzan called him doubtful for Sunday's rematch. Tyler Seguin went on IR earlier Saturday.",
+          "source": "Pro Hockey Rumors",
+          "url": "https://www.prohockeyrumors.com/2026/12/injury-notes-stars-devils-debrusk-skinner.html"
+        },
+        {
+          "headline": "MacKinnon could return Sunday vs. Kraken",
+          "summary": "Nathan MacKinnon practiced in a regular jersey Saturday and could play against Seattle. He has been out since Nov. 12 with a lower-body injury. Colorado went 9-1-0 in its first 10 games without him but is 1-2-2 since.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/colorado-avalanche-nathan-mackinnon-injury-status-update-december-19-2026"
+        },
+        {
+          "headline": "Celebrini, Stenberg stretch point streaks as Sharks win fourth straight",
+          "summary": "Macklin Celebrini and Ivar Stenberg each pushed their point streaks to 12 games in a 2-1 win at Vancouver. NHL.com says they are the first teammates age 20 or younger with simultaneous 12-game streaks. Yaroslav Askarov left with an apparent left-hand injury, and Alex Nedeljkovic got his 100th win in relief.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/san-jose-sharks-vancouver-canucks-game-recap-december-19-2026"
+        },
+        {
+          "headline": "Hedman scores twice at forward; Leafs keep sliding",
+          "summary": "Victor Hedman, usually a defenseman, scored his first two goals as a forward in Tampa Bay's 5-1 win in Toronto. The Lightning were without Andrei Vasilevskiy and Brandon Hagel. Toronto (12-19-6) is 1-5-2 in its last eight.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/tampa-bay-lightning-toronto-maple-leafs-game-recap-december-19-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Bruins",
+          "awayScore": 2,
+          "home": "Devils",
+          "homeScore": 5,
+          "note": ""
+        },
+        {
+          "away": "Flames",
+          "awayScore": 1,
+          "home": "Panthers",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Mammoth",
+          "awayScore": 2,
+          "home": "Oilers",
+          "homeScore": 3,
+          "note": "OT"
+        },
+        {
+          "away": "Lightning",
+          "awayScore": 5,
+          "home": "Maple Leafs",
+          "homeScore": 1,
+          "note": ""
+        },
+        {
+          "away": "Blues",
+          "awayScore": 5,
+          "home": "Capitals",
+          "homeScore": 2,
+          "note": ""
+        },
+        {
+          "away": "Kings",
+          "awayScore": 5,
+          "home": "Blue Jackets",
+          "homeScore": 6,
+          "note": "SO"
+        },
+        {
+          "away": "Canadiens",
+          "awayScore": 4,
+          "home": "Wild",
+          "homeScore": 3,
+          "note": "OT"
+        },
+        {
+          "away": "Stars",
+          "awayScore": 2,
+          "home": "Jets",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Sharks",
+          "awayScore": 2,
+          "home": "Canucks",
+          "homeScore": 1,
+          "note": "Close"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Jacob Fowler",
+          "team": "Canadiens",
+          "line": "42 SV · .933 SV%",
+          "note": "Montreal's 4-3 OT win was its first in Minnesota since March 20, 2011."
+        },
+        {
+          "name": "Connor McDavid",
+          "team": "Oilers",
+          "line": "1 G · 1 A",
+          "note": "His OT winner was his 1,300th point and extended his point streak to 14 games."
+        },
+        {
+          "name": "Valeri Nichushkin",
+          "team": "Blue Jackets",
+          "line": "0 G · 4 A",
+          "note": "Three assists came in the third as Columbus erased a two-goal deficit and won in a shootout."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Stars placed F Tyler Seguin (lower body) on IR, retroactive to Dec. 17",
+          "url": "https://www.prohockeyrumors.com/2026/12/stars-place-tyler-seguin-on-injured-reserve.html"
+        },
+        {
+          "text": "Wild activated F Kirill Kaprizov from IR; he scored twice on the power play in his return",
+          "url": "https://www.prohockeyrumors.com/2026/12/wild-activate-kirill-kaprizov-off-injured-reserve.html"
+        },
+        {
+          "text": "Islanders placed D Ryan Pulock on IR and recalled F Kyle MacLean",
+          "url": "https://www.prohockeyrumors.com/2026/12/islanders-place-ryan-pulock-on-injured-reserve-recall-kyle-maclean.html"
+        },
+        {
+          "text": "Rangers activated F Pavel Dorofeyev and F Gabriel Perreault from IR; F Glenn Gawdin cleared waivers",
+          "url": "https://www.prohockeyrumors.com/2026/12/rangers-activate-pavel-dorofeyev-from-injured-reserve.html"
+        },
+        {
+          "text": "Lightning recalled F Jakob Pelletier; F Yanni Gourde is out week to week",
+          "url": "https://www.prohockeyrumors.com/2026/12/lightning-recall-jakob-pelletier-yanni-gourde-out-week-to-week.html"
+        },
+        {
+          "text": "Devils loaned F Lenni Hameenaho to AHL Utica ahead of the holiday roster freeze",
+          "url": "https://www.prohockeyrumors.com/2026/12/devils-loan-lenni-hameenaho-to-ahl.html"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Correa says he's 100 percent; Rangers add NPB lefty Taguchi",
+      "stories": [
+        {
+          "headline": "Carlos Correa says he's fully recovered from ankle surgery",
+          "summary": "The Astros infielder says he feels \"100 percent\" more than seven months after surgery on a tendon in his left ankle. He played only 32 games in 2026 and is expected to be ready for spring training.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/carlos-correa-feeling-100-percent-in-recovery-from-ankle-surgery.html"
+        },
+        {
+          "headline": "Lockout leads Astros to postpone FanFest",
+          "summary": "Houston postponed its Jan. 23 FanFest until further notice, since the lockout keeps players from appearing. The lockout began Dec. 2, and bargaining is paused until January.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/the-opener-moore-reds-astros.html"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Rangers signed LHP Kazuto Taguchi (Yakult Swallows) to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/rangers-sign-kazuto-taguchi-to-minors-contract.html"
+        },
+        {
+          "text": "Cubs signed OF Cooper Hummel to a minor league deal with a spring training invite",
+          "url": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-cooper-hummel-to-minor-league-deal.html"
+        },
+        {
+          "text": "Orioles signed LHP Zach Penrod to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/orioles-sign-zach-penrod-to-minor-league-contract.html"
+        },
+        {
+          "text": "Reds signed RHP Bryse Wilson, OF Will Brennan and INF Alejo Lopez to minor league deals",
+          "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-three-players-to-minor-league-deals.html"
+        },
+        {
+          "text": "Mets re-signed OF Cristian Pache to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/mets-re-sign-cristian-pache-to-minor-league-deal.html"
+        },
+        {
+          "text": "Blue Jays signed C Alex Jackson to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/blue-jays-sign-alex-jackson-to-minor-league-deal.html"
+        },
+        {
+          "text": "Rockies signed RHP Jack Little to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/rockies-sign-jack-little-to-minor-league-deal.html"
+        },
+        {
+          "text": "KBO's Samsung Lions re-signed 1B Lewin Díaz and RHP Ariel Jurado for 2027",
+          "url": "https://www.mlbtraderumors.com/2026/12/lewin-diaz-ariel-jurado-re-sign-kbo-samsung-lions.html"
+        }
+      ]
+    }
+  ]
+}

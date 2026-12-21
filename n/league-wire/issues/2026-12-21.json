@@ -1,0 +1,555 @@
+{
+  "date": "2026-12-21",
+  "headline": "Lions edge Vikings 27-24, tie Bears atop NFC North",
+  "ticker": [
+    "Lions 27, Vikings 24",
+    "Panthers clinch NFC South",
+    "Jaguars clinch AFC South",
+    "MacKinnon back with 2 goals",
+    "Embiid out at least a week"
+  ],
+  "top": [
+    {
+      "league": "nfl",
+      "headline": "Lions edge Vikings 27-24, tie Bears atop NFC North",
+      "summary": "Andre Cisco intercepted Kirk Cousins late and Jahmyr Gibbs ran for 133 yards, including a 57-yard touchdown, as Detroit won on Sunday Night Football. The Lions (11-3) pull even with Chicago, which still leads the division on the head-to-head tiebreaker; Minnesota falls to 10-4. Amon-Ra St. Brown left in the second quarter with a rib injury.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/takeaways-lions-outlast-vikings-27-203508622.html"
+    },
+    {
+      "league": "nfl",
+      "headline": "Panthers rout Bengals 45-20, clinch NFC South",
+      "summary": "Bryce Young threw for 340 yards and four touchdowns, and Tetairoa McMillan had 171 receiving yards and two scores. Tampa Bay's loss to New Orleans gave the 8-6 Panthers a second straight NFC South title and a home playoff game. The 9-5 Bengals still lead the AFC North.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/recap?gameId=401873129"
+    },
+    {
+      "league": "nhl",
+      "headline": "MacKinnon scores twice in return, Avalanche beat Kraken in OT",
+      "summary": "Back from a 15-game absence, Nathan MacKinnon scored on a 5-on-3 in the first and tied it 4-4 with 23 seconds left in regulation. Nazem Kadri won it 5-4 at 2:03 of overtime, and Cale Makar had three assists. Colorado (22-9-4) had lost four of its previous five.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/seattle-kraken-colorado-avalanche-game-recap-december-20-2026"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Lions tie Bears atop NFC North; Panthers and Jaguars clinch divisions",
+      "stories": [
+        {
+          "headline": "Lions edge Vikings 27-24, tie Bears atop NFC North",
+          "summary": "Andre Cisco intercepted Kirk Cousins late and Jahmyr Gibbs ran for 133 yards, including a 57-yard touchdown, as Detroit won on Sunday Night Football. The Lions (11-3) pull even with Chicago, which still leads the division on the head-to-head tiebreaker; Minnesota falls to 10-4. Amon-Ra St. Brown left in the second quarter with a rib injury.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/takeaways-lions-outlast-vikings-27-203508622.html"
+        },
+        {
+          "headline": "Panthers rout Bengals 45-20, clinch NFC South",
+          "summary": "Bryce Young threw for 340 yards and four touchdowns, and Tetairoa McMillan had 171 receiving yards and two scores. Tampa Bay's loss to New Orleans gave the 8-6 Panthers a second straight NFC South title and a home playoff game. The 9-5 Bengals still lead the AFC North.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873129"
+        },
+        {
+          "headline": "Jaguars clinch AFC South with Ewers at QB",
+          "summary": "Jacksonville won 16-10 at Houston with Quinn Ewers starting for Trevor Lawrence, who is in the concussion protocol. The defense held the Texans to 29 rushing yards, and Travis Hunter intercepted C.J. Stroud on the final play. The Jaguars are 10-4 and division champions.",
+          "source": "The Independent Florida Alligator",
+          "url": "https://www.alligator.org/article/2026/12/jaguars-texans-week-15"
+        },
+        {
+          "headline": "Steelers and Ravens play to 13-13 tie",
+          "summary": "Neither team reached the other's territory in overtime. Baltimore went 0 for 13 on third down, and T.J. Watt had three sacks. Pittsburgh (8-5-1) sits a half-game behind Cincinnati in the AFC North with three weeks left.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873128"
+        },
+        {
+          "headline": "Broncos rally past Raiders 31-30",
+          "summary": "Bo Nix led an 86-yard drive in the final two minutes and threw the go-ahead touchdown to Troy Franklin, and the defense intercepted a pass to end it. Denver is 11-3 and plays Buffalo on Christmas Day.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/broncos-magic-once-more-insane-002808698.html"
+        }
+      ],
+      "scoresLabel": "Week 15",
+      "scores": [
+        {
+          "away": "49ers",
+          "awayScore": 31,
+          "home": "Chargers",
+          "homeScore": 21,
+          "note": ""
+        },
+        {
+          "away": "Seahawks",
+          "awayScore": 25,
+          "home": "Eagles",
+          "homeScore": 17,
+          "note": "Close"
+        },
+        {
+          "away": "Bears",
+          "awayScore": 28,
+          "home": "Bills",
+          "homeScore": 34,
+          "note": "Close"
+        },
+        {
+          "away": "Falcons",
+          "awayScore": 22,
+          "home": "Commanders",
+          "homeScore": 21,
+          "note": "Upset"
+        },
+        {
+          "away": "Ravens",
+          "awayScore": 13,
+          "home": "Steelers",
+          "homeScore": 13,
+          "note": "OT"
+        },
+        {
+          "away": "Bengals",
+          "awayScore": 20,
+          "home": "Panthers",
+          "homeScore": 45,
+          "note": "Upset"
+        },
+        {
+          "away": "Browns",
+          "awayScore": 13,
+          "home": "Giants",
+          "homeScore": 21,
+          "note": "Close"
+        },
+        {
+          "away": "Colts",
+          "awayScore": 14,
+          "home": "Titans",
+          "homeScore": 20,
+          "note": "Close"
+        },
+        {
+          "away": "Jaguars",
+          "awayScore": 16,
+          "home": "Texans",
+          "homeScore": 10,
+          "note": "Upset"
+        },
+        {
+          "away": "Saints",
+          "awayScore": 32,
+          "home": "Buccaneers",
+          "homeScore": 20,
+          "note": "Upset"
+        },
+        {
+          "away": "Dolphins",
+          "awayScore": 7,
+          "home": "Packers",
+          "homeScore": 28,
+          "note": ""
+        },
+        {
+          "away": "Jets",
+          "awayScore": 35,
+          "home": "Cardinals",
+          "homeScore": 14,
+          "note": ""
+        },
+        {
+          "away": "Cowboys",
+          "awayScore": 23,
+          "home": "Rams",
+          "homeScore": 30,
+          "note": "Close"
+        },
+        {
+          "away": "Broncos",
+          "awayScore": 31,
+          "home": "Raiders",
+          "homeScore": 30,
+          "note": "Close"
+        },
+        {
+          "away": "Lions",
+          "awayScore": 27,
+          "home": "Vikings",
+          "homeScore": 24,
+          "note": "Upset"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Bryce Young",
+          "team": "Panthers",
+          "line": "23-31 · 340 YDS · 4 TD · 0 INT",
+          "note": "Led the 45-20 rout of Cincinnati that sealed Carolina's second straight NFC South title."
+        },
+        {
+          "name": "Tetairoa McMillan",
+          "team": "Panthers",
+          "line": "5-171-2",
+          "note": "All of it came in the first half against the Bengals."
+        },
+        {
+          "name": "Jahmyr Gibbs",
+          "team": "Lions",
+          "line": "26-133-1",
+          "note": "Scored on a 57-yard run in his first game back from an ankle injury."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Bears are signing S C.J. Gardner-Johnson for a second stint in Chicago",
+          "url": "https://nfltraderumors.co/bears-signing-s-c-j-gardner-johnson-2/"
+        },
+        {
+          "text": "Packers placed DT Karl Brooks on IR",
+          "url": "https://nfltraderumors.co/packers-make-three-moves-place-dt-karl-brooks-on-ir/"
+        },
+        {
+          "text": "Colts placed TE Will Mallory on IR and waived DE Carl Lawson",
+          "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-19-2/"
+        },
+        {
+          "text": "Ravens activated K Tyler Loop from IR and placed WR Devontez Walker on IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-19-2/"
+        },
+        {
+          "text": "Dolphins activated QB Malik Willis from IR; Commanders placed WR Dyami Brown on IR",
+          "url": "https://nfltraderumors.co/nfl-transactions-saturday-12-19-2/"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Embiid out at least a week; Raptors erase 16 down to upset Rockets",
+      "stories": [
+        {
+          "headline": "Embiid out at least a week with ankle sprain, bone bruise",
+          "summary": "Joel Embiid will be reevaluated in a week after imaging Sunday showed a bone bruise along with a left ankle sprain, ESPN reported. He was hurt Thursday against Dallas. That puts him in doubt for the 19-9 Sixers' Christmas Day game against the Lakers.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/joel-embiid-to-be-reevaluated-in-one-week-with-ankle-sprain-bone-bruise.html"
+        },
+        {
+          "headline": "Raptors erase 16-point deficit to upset Rockets",
+          "summary": "Collin Murray-Boyles scored the go-ahead basket with 28 seconds left as Toronto won 108-106 after trailing 72-56 in the third quarter. Houston (21-8) was an 8.5-point favorite and lost Jabari Smith Jr. to a sprained right ankle. Toronto expects Scottie Barnes (sore right knee) to miss at least another week.",
+          "source": "ESPN (AP)",
+          "url": "https://www.espn.com/nba/recap?gameId=401910150"
+        },
+        {
+          "headline": "Giannis, Adebayo push Heat's home streak to 12",
+          "summary": "Giannis Antetokounmpo had 33 points, 10 rebounds, six assists and six blocks, and Bam Adebayo added 30 and 15 in a 119-107 win over Sacramento. It is Miami's longest home winning streak since 2012-13. The Kings fell to 4-23, worst in the league.",
+          "source": "ESPN (AP)",
+          "url": "https://www.espn.com/nba/recap?gameId=401910153"
+        },
+        {
+          "headline": "Brunson to miss first game of season with wrist pain",
+          "summary": "Jalen Brunson will sit Monday against Cleveland with lingering effects of summer wrist surgery. He is shooting a career-low 42.8% from the field. The 15-13 Knicks are also without Landry Shamet, Miles McBride, Mohamed Diawara and Jordan Clarkson.",
+          "source": "Hoops Rumors (via New York Post)",
+          "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-brunson-celtics-trade-outlook-brown-key.html"
+        },
+        {
+          "headline": "Bucks weigh Horst's future; losing streak hits seven",
+          "summary": "ESPN reported the Bucks are evaluating their basketball leadership, including GM Jon Horst's job, and plan to name an interim GM after his league suspension. In their first game since the penalty, they lost 116-101 to Golden State and fell to 5-25.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/bucks-evaluating-future-of-general-manager-jon-horst.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Wizards",
+          "awayScore": 102,
+          "home": "Nets",
+          "homeScore": 105,
+          "note": "Close"
+        },
+        {
+          "away": "Rockets",
+          "awayScore": 106,
+          "home": "Raptors",
+          "homeScore": 108,
+          "note": "Upset"
+        },
+        {
+          "away": "Suns",
+          "awayScore": 105,
+          "home": "Grizzlies",
+          "homeScore": 96,
+          "note": ""
+        },
+        {
+          "away": "Jazz",
+          "awayScore": 115,
+          "home": "Cavaliers",
+          "homeScore": 119,
+          "note": "Close"
+        },
+        {
+          "away": "Kings",
+          "awayScore": 107,
+          "home": "Heat",
+          "homeScore": 119,
+          "note": ""
+        },
+        {
+          "away": "Thunder",
+          "awayScore": 120,
+          "home": "Hawks",
+          "homeScore": 110,
+          "note": "Upset"
+        },
+        {
+          "away": "Spurs",
+          "awayScore": 109,
+          "home": "Pelicans",
+          "homeScore": 96,
+          "note": ""
+        },
+        {
+          "away": "Pistons",
+          "awayScore": 115,
+          "home": "Celtics",
+          "homeScore": 118,
+          "note": "Close"
+        },
+        {
+          "away": "Warriors",
+          "awayScore": 116,
+          "home": "Bucks",
+          "homeScore": 101,
+          "note": ""
+        },
+        {
+          "away": "Pacers",
+          "awayScore": 132,
+          "home": "Clippers",
+          "homeScore": 124,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Giannis Antetokounmpo",
+          "team": "Heat",
+          "line": "33 PTS · 10 REB · 6 AST · 6 BLK",
+          "note": "No one in Heat history had matched that line, and he did it in just under 33 minutes."
+        },
+        {
+          "name": "Devin Booker",
+          "team": "Suns",
+          "line": "35 PTS · 9 REB",
+          "note": "His fourth straight 30-point game, and Phoenix won its fourth in a row."
+        },
+        {
+          "name": "Stephen Curry",
+          "team": "Warriors",
+          "line": "31 PTS · 6 AST · 9-16 FG",
+          "note": "Played through an inflamed right elbow and made 6 of 11 threes at Milwaukee."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Pacers formally signed G Blake Wesley to a non-guaranteed minimum deal",
+          "url": "https://www.hoopsrumors.com/2026/12/pacers-sign-blake-wesley-to-non-guaranteed-contract.html"
+        },
+        {
+          "text": "Raptors signed G Tyreke Key to a two-way contract and waived Kevin McCullar Jr.",
+          "url": "https://www.hoopsrumors.com/2026/12/raptors-sign-key-to-two-way-deal-waive-mccullar.html"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "MacKinnon scores twice in return; Horvat out 4-6 weeks; McDavid streak hits 15",
+      "stories": [
+        {
+          "headline": "MacKinnon scores twice in return, Avalanche beat Kraken in OT",
+          "summary": "Back from a 15-game absence, Nathan MacKinnon scored on a 5-on-3 in the first and tied it 4-4 with 23 seconds left in regulation. Nazem Kadri won it 5-4 at 2:03 of overtime, and Cale Makar had three assists. Colorado (22-9-4) had lost four of its previous five.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/seattle-kraken-colorado-avalanche-game-recap-december-20-2026"
+        },
+        {
+          "headline": "Islanders lose Horvat for 4-6 weeks; Sorokin leaves OT win",
+          "summary": "The Islanders said captain Bo Horvat will miss 4-6 weeks with a lower-body injury. Ilya Sorokin then left with 12:30 left in the third with an undisclosed injury. Matthew Schaefer scored twice, including the winner at 1:47 of overtime, in a 4-3 win over the Rangers.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/new-york-islanders-ilya-sorokin-injury-update-december-20-2026"
+        },
+        {
+          "headline": "McDavid extends point streak to 15 as Oilers beat Ducks",
+          "summary": "Connor McDavid had a goal and an assist in a 3-2 win over Anaheim. It is the eighth 15-game point streak of his career, passing Mario Lemieux for second-most in NHL history behind Wayne Gretzky. Edmonton (27-8-4) has won 10 of 11.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/anaheim-ducks-edmonton-oilers-game-recap-december-20-2026"
+        },
+        {
+          "headline": "Stars put Rantanen on IR, then beat Jets",
+          "summary": "Dallas placed Mikko Rantanen on IR after a shot hit him in the hand Saturday; coach Glen Gulutzan said it's going to be pretty serious. Jamie Benn had two goals and an assist in a 5-3 win at Winnipeg that snapped a three-game skid.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-20-2026"
+        },
+        {
+          "headline": "Sabres and Flyers each win fifth straight",
+          "summary": "Zach Benson had two goals and an assist as Buffalo beat Los Angeles 5-2; Kings goalie Carter George made 26 saves in his NHL debut. Philadelphia won 4-1 at Boston behind two goals from Noah Cates.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/los-angeles-kings-buffalo-sabres-game-recap-december-20-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Senators",
+          "awayScore": 5,
+          "home": "Blackhawks",
+          "homeScore": 2,
+          "note": ""
+        },
+        {
+          "away": "Flyers",
+          "awayScore": 4,
+          "home": "Bruins",
+          "homeScore": 1,
+          "note": ""
+        },
+        {
+          "away": "Lightning",
+          "awayScore": 1,
+          "home": "Red Wings",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Stars",
+          "awayScore": 5,
+          "home": "Jets",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Kings",
+          "awayScore": 2,
+          "home": "Sabres",
+          "homeScore": 5,
+          "note": ""
+        },
+        {
+          "away": "Predators",
+          "awayScore": 3,
+          "home": "Devils",
+          "homeScore": 2,
+          "note": "Close"
+        },
+        {
+          "away": "Rangers",
+          "awayScore": 3,
+          "home": "Islanders",
+          "homeScore": 4,
+          "note": "OT"
+        },
+        {
+          "away": "Ducks",
+          "awayScore": 2,
+          "home": "Oilers",
+          "homeScore": 3,
+          "note": "Close"
+        },
+        {
+          "away": "Kraken",
+          "awayScore": 4,
+          "home": "Avalanche",
+          "homeScore": 5,
+          "note": "OT"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Nathan MacKinnon",
+          "team": "Avalanche",
+          "line": "2 G · 0 A",
+          "note": "Scored twice in his first game since Nov. 12, including the tying goal with 23 seconds left."
+        },
+        {
+          "name": "Jamie Benn",
+          "team": "Stars",
+          "line": "2 G · 1 A",
+          "note": "His 68th career three-point game ties Dino Ciccarelli for third in Stars franchise history."
+        },
+        {
+          "name": "Matthew Schaefer",
+          "team": "Islanders",
+          "line": "2 G · 0 A",
+          "note": "His OT winner made him the first teenager in NHL history with four career overtime goals."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Stars placed F Mikko Rantanen (hand) on IR and recalled F Matthew Seminoff and F Dylan Hryckowian",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-20-2026"
+        },
+        {
+          "text": "Avalanche activated F Nathan MacKinnon from IR",
+          "url": "https://www.prohockeyrumors.com/2026/12/avalanche-activate-nathan-mackinnon.html"
+        },
+        {
+          "text": "Penguins claimed D Nick Blankenburg off waivers from the Maple Leafs",
+          "url": "https://www.prohockeyrumors.com/2026/12/penguins-claim-nick-blankenburg-off-waivers-from-maple-leafs-place-ilya-solovyov-on-waivers.html"
+        },
+        {
+          "text": "Islanders: F Bo Horvat out 4-6 weeks, F Mitchell Chaffee out 1-2 weeks (lower body)",
+          "url": "https://www.prohockeyrumors.com/2026/12/islanders-bo-horvat-mitchell-chaffee-sustain-injuries.html"
+        },
+        {
+          "text": "Sabres placed F Jason Zucker (upper body) on IR and recalled F Jason Polin",
+          "url": "https://www.prohockeyrumors.com/2026/12/sabres-recall-jason-polin-place-jason-zucker-on-ir.html"
+        },
+        {
+          "text": "Devils activated F Cody Glass from IR",
+          "url": "https://www.prohockeyrumors.com/2026/12/devils-activate-cody-glass-from-injured-reserve.html"
+        },
+        {
+          "text": "Oilers made an emergency recall of G Matt Tomkins with Tristan Jarry away for personal reasons",
+          "url": "https://www.prohockeyrumors.com/2026/12/oilers-recall-matt-tomkins.html"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Angels' GM search down to three assistant GMs",
+      "stories": [
+        {
+          "headline": "Angels' front office search narrows to three AGMs",
+          "summary": "The Angels' search for a new baseball operations leader appears down to the Dodgers' Billy Gasparino, the Diamondbacks' Mike Fitzgerald and the Red Sox' Mike Groopman, per the Orange County Register and ESPN. The club wants a decision by year's end; the hire would become official after Stan Kroenke's purchase of the team closes, expected in early January.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/angels-interested-in-dodgers-agm-billy-gasparino-for-front-office-vacancy.html"
+        },
+        {
+          "headline": "Mets hire Andreina Salas for front office",
+          "summary": "The Mets are hiring Andreina Salas as assistant director of baseball operations, working under assistant GM Eduardo Brizuela. She previously worked in the Twins' scouting department and ran operations for Venezuela's 2026 World Baseball Classic champions.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/mets-to-hire-andreina-salas-for-front-office-role.html"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Tigers signed UTIL Pablo Reyes to a minor league deal with a spring training invite",
+          "url": "https://www.mlbtraderumors.com/2026/12/tigers-pablo-reyes-agree-to-minor-league-deal.html"
+        },
+        {
+          "text": "Astros signed LHP CD Pelham to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/astros-sign-cd-pelham-to-minor-league-deal.html"
+        },
+        {
+          "text": "Braves re-signed RHP Elieser Hernandez to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/braves-re-sign-elieser-hernandez.html"
+        },
+        {
+          "text": "Marlins signed LHP Tucker Davidson and C Logan Driscoll to minor league deals",
+          "url": "https://www.mlbtraderumors.com/2026/12/marlins-sign-tucker-davidson-logan-driscoll-to-minor-league-contracts.html"
+        }
+      ]
+    }
+  ]
+}

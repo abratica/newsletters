@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-23",
+  "headline": "NBA owners approve Las Vegas expansion team",
+  "ticker": [
+    "NBA approves Las Vegas team",
+    "Bucks fire GM Jon Horst",
+    "Kings 9, Wild 3",
+    "Pistons 127, Thunder 117",
+    "Falcons to start D. Jones"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "NBA owners approve Las Vegas expansion team",
+      "summary": "The board of governors voted unanimously to award a Las Vegas team to Nancy Walton Laurie and Bill Laurie, at a reported $10.5 billion plus $2.5 billion promised for a new arena. Seattle is expected to follow with a vote targeted for early 2027. Both teams are slated to start in 2029-30, taking the league to 32.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team"
+    },
+    {
+      "league": "nba",
+      "headline": "Bucks fire GM Jon Horst",
+      "summary": "Milwaukee fired Horst days after the NBA suspended him for 8½ months, fined the team $15 million and stripped its 2031 and 2032 first-round picks over a Gary Trent Jr. deal built to get around the cap. He built the 2021 title team, but the Bucks are 5-26, last in the East, and have lost eight straight. Coach Taylor Jenkins has the team's 'full support,' it says.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal"
+    },
+    {
+      "league": "nfl",
+      "headline": "Ravens' Bateman placed on commissioner exempt list",
+      "summary": "The NFL put Rashod Bateman on the commissioner exempt list Tuesday, four days after a Georgia grand jury indicted him on charges stemming from a June arrest. He can't practice or attend games while on the list, and his arraignment is Jan. 25. A family-violence violation under the conduct policy can bring an unpaid suspension of at least six games.",
+      "source": "Field Level Media",
+      "url": "https://www.theolympian.com/sports/nfl/article318687236.html"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Bateman goes on the exempt list; Bills and 49ers can clinch No. 1 seeds in a Week 16 that runs five straight days.",
+      "stories": [
+        {
+          "headline": "Ravens' Bateman placed on commissioner exempt list",
+          "summary": "The NFL put Rashod Bateman on the commissioner exempt list Tuesday, four days after a Georgia grand jury indicted him on charges stemming from a June arrest. He can't practice or attend games while on the list, and his arraignment is Jan. 25. A family-violence violation under the conduct policy can bring an unpaid suspension of at least six games.",
+          "source": "Field Level Media",
+          "url": "https://www.theolympian.com/sports/nfl/article318687236.html"
+        },
+        {
+          "headline": "Bills, 49ers can clinch No. 1 seeds in Week 16",
+          "summary": "Buffalo gets the AFC's only bye with a win plus a Jacksonville loss or tie. San Francisco takes the NFC's top seed with a win plus losses or ties by both Chicago and Detroit. Denver can clinch the AFC West, and the Bears lock up a playoff berth with a win or tie against Green Bay on Christmas.",
+          "source": "ProFootballTalk",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-bills-49ers-can-clinch-no-1-seeds-in-week-16"
+        },
+        {
+          "headline": "Falcons bench Dalton for Daniel Jones",
+          "summary": "Atlanta plans to promote Daniel Jones from the practice squad to start Sunday against Tampa Bay, a week after Andy Dalton led the winning drive against Washington. The Falcons want a look at Jones before 2027. He completed 58.4% of his passes with 7 TDs and 13 INTs in 11 starts for Indianapolis before the Colts cut him.",
+          "source": "RotoWire",
+          "url": "https://www.rotowire.com/football/headlines/daniel-jones-news-taking-over-as-atlantas-starter-654672"
+        },
+        {
+          "headline": "Eagles turn to Tanner McKee for Christmas Eve",
+          "summary": "Nick Sirianni said McKee will start Thursday against Houston, the game that opens Week 16. Joe Milton III suffered a high ankle sprain against Seattle that could end his season, per reports. The 4-10 Eagles are on another quarterback in a lost year.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-22"
+        },
+        {
+          "headline": "Rams designate Davante Adams to return",
+          "summary": "Adams hasn't played since tearing a hamstring in Week 6. The Rams hope to have him, possibly in a limited role, on Christmas at Seattle. Their receiver room has been thin since Puka Nacua was lost for the season.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/12/rams-wr-davante-adams-to-return-to-practice-this-week"
+        }
+      ],
+      "moves": [
+        {
+          "text": "NFL placed Ravens WR Rashod Bateman on the commissioner exempt list",
+          "url": "https://www.theolympian.com/sports/nfl/article318687236.html"
+        },
+        {
+          "text": "Vikings agreed to terms with WR Darius Slayton",
+          "url": "https://www.profootballrumors.com/2026/12/vikings-to-sign-wr-darius-slayton"
+        },
+        {
+          "text": "Colts signed K Spencer Shrader to a three-year, $15.6M extension",
+          "url": "https://www.profootballrumors.com/2026/12/colts-sign-k-spencer-shrader-to-extension"
+        },
+        {
+          "text": "Colts placed DT Grover Stewart (calf) and LB CJ Allen (hamstring) on IR, ending their seasons",
+          "url": "https://www.profootballrumors.com/2026/12/colts-place-grover-stewart-cj-allen-on-ir"
+        },
+        {
+          "text": "Texans gave DE Dylan Horton (Achilles, out for season) a one-year, $1.62M extension",
+          "url": "https://www.profootballrumors.com/2026/12/texans-extend-de-dylan-horton"
+        },
+        {
+          "text": "Jaguars promoted T Geron Christian to the active roster",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-22-26"
+        },
+        {
+          "text": "Buccaneers signed OLB Jack Pyburn off the Chiefs' practice squad; Cowboys signed DT Zacch Pickens off the Falcons' practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-22-26"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Owners approve a Las Vegas team and the Bucks fire Jon Horst; Detroit wins at OKC and Flagg's 29 sink a Curry-less Golden State.",
+      "stories": [
+        {
+          "headline": "NBA owners approve Las Vegas expansion team",
+          "summary": "The board of governors voted unanimously to award a Las Vegas team to Nancy Walton Laurie and Bill Laurie, at a reported $10.5 billion plus $2.5 billion promised for a new arena. Seattle is expected to follow with a vote targeted for early 2027. Both teams are slated to start in 2029-30, taking the league to 32.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team"
+        },
+        {
+          "headline": "Bucks fire GM Jon Horst",
+          "summary": "Milwaukee fired Horst days after the NBA suspended him for 8½ months, fined the team $15 million and stripped its 2031 and 2032 first-round picks over a Gary Trent Jr. deal built to get around the cap. He built the 2021 title team, but the Bucks are 5-26, last in the East, and have lost eight straight. Coach Taylor Jenkins has the team's 'full support,' it says.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal"
+        },
+        {
+          "headline": "Warriors rest Curry, Green, Horford and lose to Dallas",
+          "summary": "Golden State sat all three on the first night of a back-to-back and lost 128-118 to the Mavericks. They should be back Wednesday against the Clippers. The Warriors are 15-14 and 11-5 when Curry plays.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50861397/warriors-sit-curry-green-horford-tuesday-vs-mavericks"
+        },
+        {
+          "headline": "Sixers rule LeBron out against Houston",
+          "summary": "Philadelphia will hold LeBron James out Wednesday to manage his lower back. Joel Embiid is already out with a left ankle sprain and won't be reevaluated until Dec. 27. The Sixers are trying to avoid losing six of seven.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Raptors",
+          "awayScore": 102,
+          "home": "Wizards",
+          "homeScore": 109,
+          "note": ""
+        },
+        {
+          "away": "Pistons",
+          "awayScore": 127,
+          "home": "Thunder",
+          "homeScore": 117,
+          "note": ""
+        },
+        {
+          "away": "Mavericks",
+          "awayScore": 128,
+          "home": "Warriors",
+          "homeScore": 118,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Immanuel Quickley",
+          "team": "Raptors",
+          "line": "40 PTS · 3 REB · 6 AST · 10-26 FG",
+          "note": "Scored 40, but Toronto still lost 109-102 in Washington."
+        },
+        {
+          "name": "Cooper Flagg",
+          "team": "Mavericks",
+          "line": "29 PTS · 8 REB · 7 AST · 9-17 FG",
+          "note": "Led Dallas past the short-handed Warriors a day after turning 20."
+        },
+        {
+          "name": "Brandin Podziemski",
+          "team": "Warriors",
+          "line": "29 PTS · 4 REB · 11 AST · 7-9 3PT",
+          "note": "Carried a lineup without Curry, Green and Horford in a 10-point loss."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Bucks fired GM Jon Horst; Milt Newton, Dave Dean and Samer Jassar will run basketball operations during the search",
+          "url": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Kempe's five points power a 9-3 Kings rout in Minnesota; the Leafs lose a sixth straight and the Stars lose Robertson too.",
+      "stories": [
+        {
+          "headline": "Kings put nine on the Wild",
+          "summary": "Adrian Kempe had a hat trick and a career-high five points as Los Angeles won 9-3 in St. Paul, its highest goal total of the season. Fourteen Kings got a point and Minnesota changed goalies twice. LA is still under .500 at 15-17-3, but it ran a 24-8-7 team out of its own building.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/los-angeles-kings-minnesota-wild-game-recap-december-22-2026"
+        },
+        {
+          "headline": "Maple Leafs' skid hits six",
+          "summary": "Detroit beat Toronto 6-3, so the Leafs have lost six straight and nine of their past 10. Sergei Bobrovsky is 0-11-1 in his past 12 games. At 12-21-6, Toronto heads into the break with problems everywhere.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/toronto-maple-leafs-detroit-red-wings-game-recap-december-22-2026"
+        },
+        {
+          "headline": "Stars' injury list grows",
+          "summary": "GM Jim Nill said Mikko Rantanen is out probably at least four weeks with a hand injury and Tyler Seguin roughly two to four weeks. Then Jason Robertson scored against Calgary and left in the first period with a lower-body injury. Dallas will be thin up front coming out of the break.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-22-2026"
+        },
+        {
+          "headline": "Scheifele wins his 1,000th game in a shootout",
+          "summary": "Mark Scheifele scored the only goal of the shootout as the Jets won 3-2 in Nashville. Stuart Skinner stopped all three Predators attempts after Juuse Saros made 37 saves. Winnipeg has won three of four.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/winnipeg-jets-nashville-predators-game-recap-december-22-2026"
+        },
+        {
+          "headline": "Celebrini's streak hits 13 as Sharks win five straight",
+          "summary": "Macklin Celebrini had a goal and an assist in a 5-2 win at Seattle, matching his career-best point streak at 13 games. San Jose has won five in a row and is back to .500 at 19-18-3.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/san-jose-sharks-seattle-kraken-game-recap-december-22-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Blues",
+          "awayScore": 2,
+          "home": "Lightning",
+          "homeScore": 1,
+          "note": "SO"
+        },
+        {
+          "away": "Bruins",
+          "awayScore": 2,
+          "home": "Islanders",
+          "homeScore": 5,
+          "note": ""
+        },
+        {
+          "away": "Devils",
+          "awayScore": 2,
+          "home": "Rangers",
+          "homeScore": 3,
+          "note": "Close"
+        },
+        {
+          "away": "Sabres",
+          "awayScore": 4,
+          "home": "Penguins",
+          "homeScore": 3,
+          "note": "Close"
+        },
+        {
+          "away": "Canadiens",
+          "awayScore": 3,
+          "home": "Blue Jackets",
+          "homeScore": 4,
+          "note": "OT"
+        },
+        {
+          "away": "Maple Leafs",
+          "awayScore": 3,
+          "home": "Red Wings",
+          "homeScore": 6,
+          "note": ""
+        },
+        {
+          "away": "Jets",
+          "awayScore": 3,
+          "home": "Predators",
+          "homeScore": 2,
+          "note": "SO"
+        },
+        {
+          "away": "Flames",
+          "awayScore": 2,
+          "home": "Stars",
+          "homeScore": 5,
+          "note": ""
+        },
+        {
+          "away": "Kings",
+          "awayScore": 9,
+          "home": "Wild",
+          "homeScore": 3,
+          "note": "Upset"
+        },
+        {
+          "away": "Golden Knights",
+          "awayScore": 1,
+          "home": "Ducks",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Sharks",
+          "awayScore": 5,
+          "home": "Kraken",
+          "homeScore": 2,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Adrian Kempe",
+          "team": "Kings",
+          "line": "3 G · 2 A",
+          "note": "Career-high five points and his sixth career hat trick in the 9-3 win at Minnesota."
+        },
+        {
+          "name": "Cutter Gauthier",
+          "team": "Ducks",
+          "line": "2 G · 1 A",
+          "note": "Goals 30 and 31 beat Vegas and put him one behind Leon Draisaitl for the league lead."
+        },
+        {
+          "name": "Juuse Saros",
+          "team": "Predators",
+          "line": "37 SV · .949 SV%",
+          "note": "Kept Nashville in it before the Jets won in a shootout."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Rangers signed F Tye Kartye to a four-year, $18 million extension",
+          "url": "https://www.nbcsports.com/nhl/news/rangers-agree-to-terms-with-forward-tye-kartye-on-a-4-year-18-million-contract-extension"
+        },
+        {
+          "text": "Flyers placed F Owen Tippett (lower body) on IR",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-22-2026"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Lockout talks pause for the holidays; Lorenzen heads to the KBO",
+      "stories": [
+        {
+          "headline": "Bassitt wants daily talks as lockout pauses for holidays",
+          "summary": "Chris Bassitt, one of eight players on the MLBPA's executive subcommittee, said he's frustrated with the pace of negotiations after the sides met twice before a holiday break. He thinks a deal could come before spring training is at risk if they talked every day. He also questioned whether a salary cap is really about competitive balance.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-negotiations-player-chat-ozuna.html"
+        }
+      ],
+      "moves": [
+        {
+          "text": "RHP Michael Lorenzen signed a one-year deal with the KBO's KT Wiz ($1MM guaranteed)",
+          "url": "https://www.mlbtraderumors.com/2026/12/michael-lorenzen-signs-kbo-korea-kt-wiz.html"
+        },
+        {
+          "text": "OF Matt Wallner signed with NPB's Hanshin Tigers",
+          "url": "https://www.mlbtraderumors.com/2026/12/matt-wallner-twins-signs-npb-japan-hanshin-tigers.html"
+        },
+        {
+          "text": "RHP Bryan Mata signed with the KBO's Samsung Lions",
+          "url": "https://www.mlbtraderumors.com/2026/12/bryan-mata-signs-with-kbos-samsung-lions.html"
+        },
+        {
+          "text": "LHP Austin Cox re-signed with NPB's Yokohama DeNA BayStars on a developmental deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/austin-cox-signs-with-npbs-yokohama-dena-baystars.html"
+        },
+        {
+          "text": "Cubs signed RHP Cody Bolton to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/cubs-sign-cody-bolton-to-minor-league-deal.html"
+        },
+        {
+          "text": "White Sox expected to hire Nick Otte as director of pitching",
+          "url": "https://www.mlbtraderumors.com/2026/12/white-sox-to-add-nick-otte-to-coaching-staff.html"
+        },
+        {
+          "text": "Phillies hired Joey Wendle as director of defense in player development",
+          "url": "https://www.mlbtraderumors.com/2026/12/phillies-hire-joey-wendle-for-player-development-role.html"
+        }
+      ]
+    }
+  ]
+}

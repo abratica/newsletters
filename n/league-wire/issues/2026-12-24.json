@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-24",
+  "headline": "Dončić leaves with quad contusion as Nuggets rout Lakers",
+  "ticker": [
+    "Nuggets 132, Lakers 110",
+    "Dončić hurt (quad)",
+    "Bulls 143, Heat 110",
+    "Jazz 127, Knicks 114",
+    "Raiders extend O'Connell"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "Dončić leaves with quad contusion as Nuggets rout Lakers",
+      "summary": "Luka Dončić banged knees with Rui Hachimura on a third-quarter drive and didn't return, with 24 points and 8 assists in 24 minutes. Denver led 105-80 at the time and won 132-110. The league's leading scorer is now a question mark for the Lakers' Christmas Day game against the 76ers.",
+      "source": "NBA.com",
+      "url": "https://www.nba.com/news/luka-doncic-quad-contusion-nuggets"
+    },
+    {
+      "league": "mlb",
+      "headline": "Manfred tells Congress MLB has lost money seven straight years",
+      "summary": "Rob Manfred met Congress's Dec. 23 deadline with a 25-page reply on the lockout that says the league has lost money for seven years, without documentation, and repeats the push for a cap and floor. The MLBPA called it 'filled with its usual distortions.' Manfred also said the losses aren't the basis for his bargaining proposals, a distinction that matters if the league wants to keep its books closed.",
+      "source": "MLB Trade Rumors",
+      "url": "https://www.mlbtraderumors.com/2026/12/manfred-to-congress-mlb-has-been-operating-at-a-loss-for-seven-years.html"
+    },
+    {
+      "league": "nfl",
+      "headline": "Bills–Broncos on Christmas could decide the AFC's only bye",
+      "summary": "Buffalo (12-2) has clinched the AFC East and holds the No. 1 seed. Denver (11-3) is a game back, and a Christmas win would pull it even in the race for the conference's only first-round bye. It's a rematch of last season's divisional-round game, which Denver won 33-30 in overtime.",
+      "source": "FOX Sports",
+      "url": "https://www.foxsports.com/stories/nfl/2026-nfl-christmas-odds-lines-spreads-what-know-all-4-games"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Week 16 opens with Texans at Eagles; Bills–Broncos tops the Christmas slate, Steelers turn to Will Howard, Cowboys lose Ferguson.",
+      "stories": [
+        {
+          "headline": "Bills–Broncos on Christmas could decide the AFC's only bye",
+          "summary": "Buffalo (12-2) has clinched the AFC East and holds the No. 1 seed. Denver (11-3) is a game back, and a Christmas win would pull it even in the race for the conference's only first-round bye. It's a rematch of last season's divisional-round game, which Denver won 33-30 in overtime.",
+          "source": "FOX Sports",
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-christmas-odds-lines-spreads-what-know-all-4-games"
+        },
+        {
+          "headline": "Rams rule out Davante Adams for Christmas in Seattle",
+          "summary": "Los Angeles ruled Adams (hamstring) out for Friday's game a day after designating him to return from IR. Matthew Stafford (right elbow) practiced fully. The 8-6 Rams and 9-5 Seahawks are both chasing wild-card spots.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23"
+        },
+        {
+          "headline": "Steelers turn to Will Howard as heat rises on McCarthy",
+          "summary": "Mason Rudolph is out for the rest of the regular season, so Howard, who has never taken an NFL snap, starts against Carolina. Pittsburgh is 8-5-1 after a loss and a tie with Baltimore. Locker-room complaints have made first-year coach Mike McCarthy's future a live question.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/12/latest-on-steelers-mike-mccarthy"
+        },
+        {
+          "headline": "Cowboys TE Jake Ferguson out for the season",
+          "summary": "Ferguson had surgery on his left knee Wednesday and has been placed on injured reserve. The 5-9 Cowboys lose their top tight end for the final stretch.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23"
+        },
+        {
+          "headline": "Lawrence practices fully, still in concussion protocol",
+          "summary": "The Jaguars quarterback was a full participant Wednesday but remains in the protocol. Backup Quinn Ewers (hip) was limited. At 10-4, Jacksonville needs to know who's under center.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Raiders gave QB Aidan O'Connell a three-year, $20M extension with $12M guaranteed",
+          "url": "https://www.profootballrumors.com/2026/12/raiders-sign-qb-aidan-oconnell-to-3-year-contract-extension"
+        },
+        {
+          "text": "Cowboys placed TE Jake Ferguson (knee) on IR",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23"
+        },
+        {
+          "text": "Buccaneers placed OT Tristan Wirfs (knee), DT Vita Vea (knee) and WR Kameron Johnson on IR",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23"
+        },
+        {
+          "text": "Steelers placed DL Keeanu Benton (leg) on IR, signed DL Dean Lowry off the Giants' practice squad and added QB Cooper Rush to the practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/steelers-place-dl-keeanu-benton-on-ir"
+        },
+        {
+          "text": "Eagles placed DL Byron Young (pectoral) on IR and promoted RB A.J. Dillon from the practice squad",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23"
+        },
+        {
+          "text": "Cardinals placed C Hjalte Froholdt, T Jayden Williams and DT L.J. Collier on IR",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-23-26"
+        },
+        {
+          "text": "49ers designated RB Isaac Guerendo to return from reserve/PUP; Vikings opened TE Josh Oliver's practice window",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-23-26"
+        },
+        {
+          "text": "Giants activated CB Korie Black from IR",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-23-26"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Dončić leaves hurt in a 22-point loss to Denver; Chicago routs Miami, Utah wins at MSG and Flagg drops 39 and 15.",
+      "stories": [
+        {
+          "headline": "Dončić leaves with quad contusion as Nuggets rout Lakers",
+          "summary": "Luka Dončić banged knees with Rui Hachimura on a third-quarter drive and didn't return, with 24 points and 8 assists in 24 minutes. Denver led 105-80 at the time and won 132-110. The league's leading scorer is now a question mark for the Lakers' Christmas Day game against the 76ers.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/luka-doncic-quad-contusion-nuggets"
+        },
+        {
+          "headline": "Bulls run Heat out of their own building",
+          "summary": "Chicago scored 44 in the fourth quarter and won 143-110, led by Buddy Hield's 25. Miami came in 20-9. Giannis Antetokounmpo had 28 and 9 for the Heat, who play Boston on Christmas.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/game/chi-vs-mia-0022600428"
+        },
+        {
+          "headline": "Jazz win 127-114 at Madison Square Garden",
+          "summary": "Lauri Markkanen scored 30 on 7-of-12 from three and Keyonte George had 17 assists. Utah was a +260 underdog. The Knicks fell to 15-15 despite 29 from Jalen Brunson.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/game/uta-vs-nyk-0022600429"
+        },
+        {
+          "headline": "Harden passes Isiah Thomas for 10th on all-time assists list",
+          "summary": "James Harden's fifth assist against Washington moved him past Thomas (9,061). NBA.com says he's the second player, after LeBron James, in the all-time top 10 for both points and assists. He had 26 and 11 in Cleveland's 125-112 win.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/james-harden-no-10-all-time-assists"
+        },
+        {
+          "headline": "Spurs score 9 in the first quarter and still win",
+          "summary": "San Antonio scored nine points in the opening quarter in Brooklyn and won anyway, 94-90. Victor Wembanyama had 25 points and 16 rebounds. The Spurs are 26-6 going into Christmas.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/game/sas-vs-bkn-0022600427"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Pistons",
+          "awayScore": 102,
+          "home": "Hawks",
+          "homeScore": 129,
+          "note": ""
+        },
+        {
+          "away": "Hornets",
+          "awayScore": 129,
+          "home": "Magic",
+          "homeScore": 114,
+          "note": "Upset"
+        },
+        {
+          "away": "Cavaliers",
+          "awayScore": 125,
+          "home": "Wizards",
+          "homeScore": 112,
+          "note": ""
+        },
+        {
+          "away": "Trail Blazers",
+          "awayScore": 104,
+          "home": "Celtics",
+          "homeScore": 107,
+          "note": "OT"
+        },
+        {
+          "away": "Spurs",
+          "awayScore": 94,
+          "home": "Nets",
+          "homeScore": 90,
+          "note": "Close"
+        },
+        {
+          "away": "Bulls",
+          "awayScore": 143,
+          "home": "Heat",
+          "homeScore": 110,
+          "note": ""
+        },
+        {
+          "away": "Jazz",
+          "awayScore": 127,
+          "home": "Knicks",
+          "homeScore": 114,
+          "note": "Upset"
+        },
+        {
+          "away": "Rockets",
+          "awayScore": 124,
+          "home": "76ers",
+          "homeScore": 97,
+          "note": ""
+        },
+        {
+          "away": "Raptors",
+          "awayScore": 104,
+          "home": "Grizzlies",
+          "homeScore": 141,
+          "note": ""
+        },
+        {
+          "away": "Timberwolves",
+          "awayScore": 104,
+          "home": "Bucks",
+          "homeScore": 96,
+          "note": ""
+        },
+        {
+          "away": "Thunder",
+          "awayScore": 108,
+          "home": "Pelicans",
+          "homeScore": 98,
+          "note": ""
+        },
+        {
+          "away": "Pacers",
+          "awayScore": 111,
+          "home": "Suns",
+          "homeScore": 82,
+          "note": "Upset"
+        },
+        {
+          "away": "Nuggets",
+          "awayScore": 132,
+          "home": "Lakers",
+          "homeScore": 110,
+          "note": "Upset"
+        },
+        {
+          "away": "Mavericks",
+          "awayScore": 117,
+          "home": "Kings",
+          "homeScore": 111,
+          "note": ""
+        },
+        {
+          "away": "Warriors",
+          "awayScore": 109,
+          "home": "Clippers",
+          "homeScore": 114,
+          "note": "Upset"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Cooper Flagg",
+          "team": "Mavericks",
+          "line": "39 PTS · 7 REB · 15 AST · 9-18 FG",
+          "note": "Scored and ran the offense in a 117-111 win at Sacramento."
+        },
+        {
+          "name": "Jamal Murray",
+          "team": "Nuggets",
+          "line": "39 PTS · 7 REB · 7 AST · 8-12 3PT",
+          "note": "Shot 12 of 16 overall as Denver beat the favored Lakers by 22."
+        },
+        {
+          "name": "Keyonte George",
+          "team": "Jazz",
+          "line": "17 PTS · 6 REB · 17 AST",
+          "note": "Set up Markkanen's seven threes in a 127-114 win at MSG."
+        }
+      ],
+      "moves": []
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Holiday break, no games until Saturday: McDavid is going to be a dad, the new CBA text is out, and Sharks rookie Stenberg is hurt.",
+      "stories": [
+        {
+          "headline": "McDavid is going to be a dad",
+          "summary": "Connor McDavid and his wife, Lauren Kyle McDavid, announced Tuesday they're expecting their first child. No due date was given. McDavid leads the NHL with 82 points, 14 more than Leon Draisaitl.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50866845/connor-mcdavid-lauren-kyle-baby"
+        },
+        {
+          "headline": "New CBA published, the first since 2013",
+          "summary": "The NHLPA published the 578-page agreement Wednesday. Most big changes are already in effect, including the 84-game schedule, a playoff salary cap and shorter maximum contracts. New details include looser AHL loan rules; the deal runs through Sept. 15, 2030.",
+          "source": "Daily Faceoff",
+          "url": "https://www.dailyfaceoff.com/news/nhlpa-nhl-publish-first-new-cba-collective-bargaining-agreement-2013"
+        },
+        {
+          "headline": "Sharks' Stenberg hurt heading into the break",
+          "summary": "Rookie Ivar Stenberg has a lower-body injury and will be evaluated after the break, as will Michael Misa. Stenberg is tied for the rookie lead with 15 goals. Islanders goalie Ilya Sorokin and Sabres goalie Ukko-Pekka Luukkonen are day to day.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-23-2026"
+        },
+        {
+          "headline": "Super 16: Hurricanes stay on top, Oilers climb to 2",
+          "summary": "NHL.com's holiday rankings keep defending champion Carolina (27-6-3) at No. 1, with Edmonton (27-8-4) up to second and New Jersey down to third. The Blues and Sabres enter after winning streaks.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/topic/super-16/super-16-nhl-power-rankings-december-24-2026"
+        },
+        {
+          "headline": "U.S. and Canada to wear generic jerseys at World Juniors",
+          "summary": "A commercial-rights fight with the IIHF, which signed an exclusive uniform deal with True Hockey, keeps both teams out of their national jerseys. The case is in a Swiss court. Hockey Canada said it was 'tremendously disappointed.'",
+          "source": "ESPN (AP)",
+          "url": "https://www.espn.com/olympics/story/_/id/50861583/us-canada-wear-generic-jerseys-world-juniors"
+        }
+      ],
+      "moves": []
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Manfred tells Congress MLB has lost money for seven years",
+      "stories": [
+        {
+          "headline": "Manfred tells Congress MLB has lost money seven straight years",
+          "summary": "Rob Manfred met Congress's Dec. 23 deadline with a 25-page reply on the lockout that says the league has lost money for seven years, without documentation, and repeats the push for a cap and floor. The MLBPA called it 'filled with its usual distortions.' Manfred also said the losses aren't the basis for his bargaining proposals, a distinction that matters if the league wants to keep its books closed.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/manfred-to-congress-mlb-has-been-operating-at-a-loss-for-seven-years.html"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Dodgers signed OF Heston Kjerstad to a minor league deal with a spring training invite",
+          "url": "https://www.mlbtraderumors.com/2026/12/dodgers-to-sign-heston-kjerstad-to-minor-league-deal.html"
+        },
+        {
+          "text": "Orioles hired Devin Rose as director of pitching initiatives and Steven Pollakov as assistant director of hitting, and promoted Adam Schuck to director of pitching",
+          "url": "https://www.mlbtraderumors.com/2026/12/orioles-hire-devin-rose-red-sox-steven-pollakov-cubs.html"
+        }
+      ]
+    }
+  ]
+}

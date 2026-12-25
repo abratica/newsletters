@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-25",
+  "headline": "Dončić out for Christmas as LeBron and the 76ers visit",
+  "ticker": [
+    "Texans 17, Eagles 13",
+    "Dončić out for Christmas",
+    "Lawrence cleared to start",
+    "Eagles shut down Barkley"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "Dončić out for Christmas as LeBron and the 76ers visit",
+      "summary": "The Lakers listed Luka Dončić out for Friday's game against Philadelphia with a right quadriceps contusion, the injury he took banging knees with Rui Hachimura in Wednesday's loss to Denver. No timetable has been reported. It costs the 5 p.m. ET game its marquee matchup: LeBron James's first game back at Crypto.com Arena as a 76er.",
+      "source": "NBA.com",
+      "url": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers"
+    },
+    {
+      "league": "nfl",
+      "headline": "Stroud finds Harrison late as Texans win Christmas Eve slog in Philly",
+      "summary": "C.J. Stroud hit Marvin Harrison Jr. for a 29-yard touchdown with under a minute left, and Houston won 17-13 in the rain. Stroud threw for 114 yards, a season low, and the teams combined for 17 punts. Both teams were already out of the playoff race; the Eagles fall to 4-11 and could finish with 13 losses for the first time since 1998.",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/texans-eagles-on-thursday-night-football-what-we-learned-from-houston-s-17-13-win"
+    },
+    {
+      "league": "nfl",
+      "headline": "Trevor Lawrence clears concussion protocol, will start Sunday",
+      "summary": "Jacksonville announced Thursday that Lawrence is out of the protocol after two straight days of full practice and will start Sunday night at Dallas. He was hurt on a QB draw in the Dec. 14 win over Pittsburgh. The 10-4 Jaguars finish with Dallas, Washington and Indianapolis.",
+      "source": "AP via News4JAX",
+      "url": "https://www.news4jax.com/sports/2026/12/24/jaguars-qb-trevor-lawrence-clears-nfl-concussion-protocol-and-will-start-at-the-cowboys/"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Texans edge Eagles 17-13 in the rain; Lawrence cleared, Barkley done, and three games on Christmas.",
+      "stories": [
+        {
+          "headline": "Stroud finds Harrison late as Texans win Christmas Eve slog in Philly",
+          "summary": "C.J. Stroud hit Marvin Harrison Jr. for a 29-yard touchdown with under a minute left, and Houston won 17-13 in the rain. Stroud threw for 114 yards, a season low, and the teams combined for 17 punts. Both teams were already out of the playoff race; the Eagles fall to 4-11 and could finish with 13 losses for the first time since 1998.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/texans-eagles-on-thursday-night-football-what-we-learned-from-houston-s-17-13-win"
+        },
+        {
+          "headline": "Christmas slate: Packers–Bears, Bills–Broncos, Rams–Seahawks",
+          "summary": "Chicago (11-3) is a 3.5-point favorite over Green Bay and is tied with Detroit atop the NFC North. Buffalo (12-2) visits Denver (11-3) with the AFC's only bye on the line, and Seattle (9-5) hosts the Rams (8-6), who sit a game back in the wild-card race. Lines are DraftKings' as of Dec. 23.",
+          "source": "FOX Sports",
+          "url": "https://www.foxsports.com/stories/nfl/2026-nfl-christmas-odds-lines-spreads-what-know-all-4-games"
+        },
+        {
+          "headline": "Trevor Lawrence clears concussion protocol, will start Sunday",
+          "summary": "Jacksonville announced Thursday that Lawrence is out of the protocol after two straight days of full practice and will start Sunday night at Dallas. He was hurt on a QB draw in the Dec. 14 win over Pittsburgh. The 10-4 Jaguars finish with Dallas, Washington and Indianapolis.",
+          "source": "AP via News4JAX",
+          "url": "https://www.news4jax.com/sports/2026/12/24/jaguars-qb-trevor-lawrence-clears-nfl-concussion-protocol-and-will-start-at-the-cowboys/"
+        },
+        {
+          "headline": "Eagles shut down Barkley; McKee and Payton are what's left",
+          "summary": "Philadelphia put Saquon Barkley on season-ending IR Wednesday after a run of neck stingers, along with QB Joe Milton (high ankle sprain). Barkley finished with 558 yards, his lowest total in three Eagles seasons. Third-stringer Tanner McKee went 14-of-26 for 119 yards Thursday, and ESPN suggests rookie Cole Payton get a look in the last two games.",
+          "source": "ESPN",
+          "url": "https://www.espn.co.uk/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Texans",
+          "awayScore": 17,
+          "home": "Eagles",
+          "homeScore": 13,
+          "note": "Close"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "C.J. Stroud",
+          "team": "Texans",
+          "line": "16-28 · 114 YDS · 2 TD · 0 INT",
+          "note": "A season-low yardage night, but both touchdowns came under pressure, including the winner with under a minute left."
+        },
+        {
+          "name": "Marvin Harrison Jr.",
+          "team": "Texans",
+          "line": "6-66-1",
+          "note": "Led both teams in receiving and caught the 29-yard go-ahead score."
+        },
+        {
+          "name": "Will Anderson Jr.",
+          "team": "Texans",
+          "line": "1 SACK · 7 PRESSURES",
+          "note": "The sack was his 12.5th, a career high."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Eagles placed RB Saquon Barkley (neck) and QB Joe Milton III (ankle) on IR",
+          "url": "https://www.espn.co.uk/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir"
+        },
+        {
+          "text": "Bills placed DL Greg Gaines on IR and elevated CB Tre'Davious White",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-24-26"
+        },
+        {
+          "text": "Bears placed DB Elijah Hicks on IR and elevated DB C.J. Gardner-Johnson",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-24-26"
+        },
+        {
+          "text": "Packers signed DT Mazi Smith off the practice squad, activated DT Warren Brinson from IR and waived DT Jonathan Ford",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-24-26"
+        },
+        {
+          "text": "Colts waived DT Jerry Tillery",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-24-26"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "No games last night; Dončić is out for Christmas against LeBron and the 76ers as the five-game slate tips at noon.",
+      "stories": [
+        {
+          "headline": "Dončić out for Christmas as LeBron and the 76ers visit",
+          "summary": "The Lakers listed Luka Dončić out for Friday's game against Philadelphia with a right quadriceps contusion, the injury he took banging knees with Rui Hachimura in Wednesday's loss to Denver. No timetable has been reported. It costs the 5 p.m. ET game its marquee matchup: LeBron James's first game back at Crypto.com Arena as a 76er.",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/luka-doncic-out-for-christmas-day-game-against-sixers"
+        },
+        {
+          "headline": "Five games, noon to midnight, starting with a Finals rematch",
+          "summary": "Spurs–Knicks tips at noon ET at Madison Square Garden in a rematch of the 2026 Finals. Heat–Celtics, 76ers–Lakers, Thunder–Timberwolves and Nuggets–Warriors follow, all on ABC/ESPN. It's Minnesota's first Christmas Day game.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50869310/nba-christmas-day-2026-schedule-where-watch"
+        }
+      ],
+      "moves": []
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Holiday break: no games until Saturday, when 11 are on the board.",
+      "stories": [
+        {
+          "headline": "NHL dark until Saturday's 11-game return",
+          "summary": "There are no games on Christmas Day, as has been the case since 1971-72; play resumes Dec. 26 with 11 games. Lightning–Panthers, two points apart in the Atlantic, and defending champion Carolina against Pittsburgh lead the slate.",
+          "source": "Yahoo Sports (Heavy)",
+          "url": "https://sports.yahoo.com/nhl/articles/nhl-games-during-christmas-090730103.html"
+        }
+      ],
+      "moves": []
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Lawmakers say Manfred's letter dodges their questions",
+      "stories": [
+        {
+          "headline": "Lawmakers say Manfred's letter dodges their questions",
+          "summary": "Twelve House members asked MLB for answers to nine questions and a decade of team-by-team financials; Rob Manfred sent a 25-page letter instead. Rep. Dave Min said it \"fails to answer the key questions.\" NBC Sports notes the players' share of revenue fell from 57.6% in 2003-06 to 47.4% in 2022-26, which is the gap the union is fighting over.",
+          "source": "NBC Sports",
+          "url": "https://nbcsports.com/mlb/news/mlbs-letter-to-congress-what-it-says-and-what-it-means-for-mlbs-lockout"
+        }
+      ],
+      "moves": []
+    }
+  ]
+}

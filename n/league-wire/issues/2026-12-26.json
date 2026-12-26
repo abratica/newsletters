@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-26",
+  "headline": "Allen's late 46-yard TD ends Broncos' one-score streak, 24-20",
+  "ticker": [
+    "Bills 24, Broncos 20",
+    "Bears 21, Packers 19",
+    "Spurs 93, Knicks 91",
+    "76ers 126, Lakers 104",
+    "Seahawks 20, Rams 13"
+  ],
+  "top": [
+    {
+      "league": "nfl",
+      "headline": "Allen's late 46-yard TD ends Broncos' one-score streak, 24-20",
+      "summary": "Josh Allen hit DJ Moore for a 46-yard touchdown with 1:10 left, and a Pat Bryant fumble ended Denver's last drive. The loss snapped the Broncos' NFL-record run of 18 straight wins in one-score games. Buffalo (13-2) now has the inside track to the AFC's No. 1 seed and the only bye; Denver falls to 11-4.",
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup"
+    },
+    {
+      "league": "nba",
+      "headline": "Wembanyama scores 41 as Spurs edge Knicks in Finals rematch",
+      "summary": "Victor Wembanyama had 41 points and 13 rebounds, going 19 of 22 at the line, and San Antonio won 93-91 at Madison Square Garden. His and-one three, which also fouled out Karl-Anthony Towns, made it 85-80 with 1:03 left. The champion Knicks have lost four straight and are 15-16.",
+      "source": "The Guardian (AP)",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup"
+    },
+    {
+      "league": "nfl",
+      "headline": "Bears hold off Packers 21-19, clinching for themselves and the Lions",
+      "summary": "D'Andre Swift ran for two second-half touchdowns, and Chicago stopped a late two-point try, then recovered the onside kick. The 12-3 Bears are in the playoffs in back-to-back seasons for the first time since 2005-06, and the result also clinched a berth for Detroit. Green Bay (8-7) has lost four of six; NFL.com puts its playoff odds at 6%.",
+      "source": "NFL.com",
+      "url": "https://www.nfl.com/news/bears-lions-clinch-playoff-berths-packers-loss"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Allen's late TD sinks Denver, the Bears clinch (and so do the Lions), and the Rams are nearly done.",
+      "stories": [
+        {
+          "headline": "Allen's late 46-yard TD ends Broncos' one-score streak, 24-20",
+          "summary": "Josh Allen hit DJ Moore for a 46-yard touchdown with 1:10 left, and a Pat Bryant fumble ended Denver's last drive. The loss snapped the Broncos' NFL-record run of 18 straight wins in one-score games. Buffalo (13-2) now has the inside track to the AFC's No. 1 seed and the only bye; Denver falls to 11-4.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup"
+        },
+        {
+          "headline": "Bears hold off Packers 21-19, clinching for themselves and the Lions",
+          "summary": "D'Andre Swift ran for two second-half touchdowns, and Chicago stopped a late two-point try, then recovered the onside kick. The 12-3 Bears are in the playoffs in back-to-back seasons for the first time since 2005-06, and the result also clinched a berth for Detroit. Green Bay (8-7) has lost four of six; NFL.com puts its playoff odds at 6%.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/bears-lions-clinch-playoff-berths-packers-loss"
+        },
+        {
+          "headline": "Seahawks beat Rams 20-13; McVay takes the blame as L.A. nears elimination",
+          "summary": "Seattle stuffed Matthew Stafford on a fourth-and-1 sneak at the Rams' 29, and Sam Darnold hit Jaxon Smith-Njigba for a 29-yard touchdown on the next play. Sean McVay called his decision \"terrible\" and said the loss was on him. The Rams (8-7) are down to about a 1% playoff chance per Next Gen Stats; Seattle (10-5) gets in with one more win.",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/sean-mcvay-shoulders-blame-fourth-down-stuff-loss-seahawks-rams-near-elimination"
+        },
+        {
+          "headline": "Questions about McVay's future grow louder",
+          "summary": "The preseason Super Bowl favorites are 8-7, and talk about whether Sean McVay stays is back, along with whether this is Matthew Stafford's final season. Reports say McVay would have broadcasting options, and name offensive coordinator Nate Scheelhaase as a realistic internal successor.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/12/more-on-rams-hc-sean-mcvays-future"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Packers",
+          "awayScore": 19,
+          "home": "Bears",
+          "homeScore": 21,
+          "note": "Close"
+        },
+        {
+          "away": "Bills",
+          "awayScore": 24,
+          "home": "Broncos",
+          "homeScore": 20,
+          "note": "Close"
+        },
+        {
+          "away": "Rams",
+          "awayScore": 13,
+          "home": "Seahawks",
+          "homeScore": 20,
+          "note": "Close"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Josh Allen",
+          "team": "Bills",
+          "line": "26-39 · 291 YDS · 3 TD · 0 INT",
+          "note": "Threw the go-ahead 46-yarder to DJ Moore with 1:10 left."
+        },
+        {
+          "name": "Jaxon Smith-Njigba",
+          "team": "Seahawks",
+          "line": "9-121-1",
+          "note": "First player in NFL history with 10 games of 100-plus receiving yards and a touchdown in one season."
+        },
+        {
+          "name": "D'Andre Swift",
+          "team": "Bears",
+          "line": "19-63-2",
+          "note": "His 14 rushing TDs tie Walter Payton and Gale Sayers for the Bears' single-season record."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Bengals placed S Kyle Dugger on IR, activated LB Oren Burks and waived CB Jalen Davis",
+          "url": "https://www.profootballrumors.com/2026/12/bengals-place-s-kyle-dugger-on-ir-activate-lb-oren-burks"
+        },
+        {
+          "text": "Cardinals activated RB Jeremiyah Love from IR",
+          "url": "https://www.profootballrumors.com/2026/12/cardinals-activate-jeremiyah-love-from-ir"
+        },
+        {
+          "text": "Colts activated LB Akeem Davis-Gaither from IR",
+          "url": "https://www.profootballrumors.com/2026/12/colts-activate-lb-akeem-davis-gaither-off-ir"
+        },
+        {
+          "text": "Seahawks elevated RB Joe Mixon and CB Michael Dansby; Rams elevated LB Jon Rhattigan",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-25-26"
+        },
+        {
+          "text": "Seahawks signed RB Sincere McCormick to the practice squad and released S Mark Perry",
+          "url": "https://www.profootballrumors.com/2026/12/nfl-practice-squad-updates-12-25-26"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Wemby's 41 sinks the Knicks, LeBron wins his LA return, and the Thunder upset the Wolves.",
+      "stories": [
+        {
+          "headline": "Wembanyama scores 41 as Spurs edge Knicks in Finals rematch",
+          "summary": "Victor Wembanyama had 41 points and 13 rebounds, going 19 of 22 at the line, and San Antonio won 93-91 at Madison Square Garden. His and-one three, which also fouled out Karl-Anthony Towns, made it 85-80 with 1:03 left. The champion Knicks have lost four straight and are 15-16.",
+          "source": "The Guardian (AP)",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup"
+        },
+        {
+          "headline": "LeBron leads 76ers past Lakers in his LA return",
+          "summary": "LeBron James had 24 points and 12 rebounds in his first game back in Los Angeles, his record 21st Christmas game, as Philadelphia won 126-104. Tyrese Maxey scored 29 and VJ Edgecombe 21. Luka Dončić missed it with a bruised quad and an illness; Joel Embiid sat a third straight game with a left leg injury.",
+          "source": "ESPN (AP)",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401909099"
+        },
+        {
+          "headline": "Gilgeous-Alexander and McCain carry short-handed Thunder past Wolves",
+          "summary": "Shai Gilgeous-Alexander scored 38 and Jared McCain added a season-high 31 as Oklahoma City won 114-107 in Minnesota as an underdog. The Thunder were without Jalen Williams, Chet Holmgren, Ajay Mitchell and Cason Wallace. Donte DiVincenzo returned for Minnesota eight months after tearing his Achilles; Anthony Edwards is still out.",
+          "source": "The Guardian (AP)",
+          "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup"
+        },
+        {
+          "headline": "Jokić triple-double wins it for Denver as DeRozan exit looms",
+          "summary": "Nikola Jokić had 22 points, 14 rebounds and 14 assists, his 205th career triple-double, and Jamal Murray scored 27 in a 116-108 win at Golden State. DeMar DeRozan did not travel; the Denver Gazette reports he and the Nuggets are working toward a trade or buyout.",
+          "source": "Denver Gazette",
+          "url": "https://www.denvergazette.com/2026/12/24/demar-derozan-away-from-nuggets-as-sides-work-to-part-ways/"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Spurs",
+          "awayScore": 93,
+          "home": "Knicks",
+          "homeScore": 91,
+          "note": "Close"
+        },
+        {
+          "away": "Heat",
+          "awayScore": 85,
+          "home": "Celtics",
+          "homeScore": 131,
+          "note": ""
+        },
+        {
+          "away": "76ers",
+          "awayScore": 126,
+          "home": "Lakers",
+          "homeScore": 104,
+          "note": ""
+        },
+        {
+          "away": "Thunder",
+          "awayScore": 114,
+          "home": "Timberwolves",
+          "homeScore": 107,
+          "note": "Upset"
+        },
+        {
+          "away": "Nuggets",
+          "awayScore": 116,
+          "home": "Warriors",
+          "homeScore": 108,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Victor Wembanyama",
+          "team": "Spurs",
+          "line": "41 PTS · 13 REB · 0 AST · 10-24 FG",
+          "note": "Went 19 of 22 at the line and hit the late and-one three that decided it."
+        },
+        {
+          "name": "Shai Gilgeous-Alexander",
+          "team": "Thunder",
+          "line": "38 PTS · 4 REB · 7 AST · 15-23 FG",
+          "note": "Carried a Thunder team missing four rotation players."
+        },
+        {
+          "name": "Nikola Jokić",
+          "team": "Nuggets",
+          "line": "22 PTS · 14 REB · 14 AST · 8-13 FG",
+          "note": "His 205th career regular-season triple-double."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Knicks agreed to a four-year, $220 million extension with Karl-Anthony Towns",
+          "url": "https://www.theguardian.com/sport/2026/dec/24/karl-anthony-towns-new-york-knicks-contract-extension-nba"
+        },
+        {
+          "text": "DeMar DeRozan away from the Nuggets as the sides work toward a trade or buyout (reported)",
+          "url": "https://www.denvergazette.com/2026/12/24/demar-derozan-away-from-nuggets-as-sides-work-to-part-ways/"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "No games Christmas; 11 tonight as the NHL plays on Boxing Day for the first time since 2015.",
+      "stories": [
+        {
+          "headline": "NHL returns with 11 games, its first Boxing Day slate since 2015",
+          "summary": "Leafs–Canadiens, Devils–Sabres and Jets–Wild lead the night. Buffalo goes for a season-high seventh straight win, and San Jose's Macklin Celebrini can tie Erik Karlsson's franchise record with a 14-game point streak. Montreal's Lane Hutson is four points from Guy Lapointe's calendar-year mark for a Canadiens defenseman.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-26-2026"
+        }
+      ],
+      "moves": []
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Lockout talks paused until the new year",
+      "moves": []
+    }
+  ]
+}

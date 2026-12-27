@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-27",
+  "headline": "Commanders rally, deny Vikings a playoff clinch",
+  "ticker": [
+    "Commanders 17, Vikings 10",
+    "Bengals 41, Colts 23",
+    "Mavericks 117, Suns 109",
+    "Sabres win 7 straight",
+    "Celebrini streak hits 14"
+  ],
+  "top": [
+    {
+      "league": "nfl",
+      "headline": "Commanders rally, deny Vikings a playoff clinch",
+      "summary": "Washington scored 17 unanswered points after falling behind 10-0. Jayden Daniels hit Antonio Williams for the go-ahead 22-yard TD with 6:25 left, and K'Lavon Chaisson ended it by intercepting a tipped Kirk Cousins pass inside the 10. Minnesota (10-5) has now failed to clinch two weeks running, and Washington (7-7-1) is still alive in the NFC East.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/kirk-cousins-throws-back-breaking-042148310.html"
+    },
+    {
+      "league": "nba",
+      "headline": "Flagg's 41 and 15 rally Mavericks past Suns",
+      "summary": "Cooper Flagg had 41 points and 15 assists as Dallas closed on an 11-0 run to beat Phoenix 117-109. Yahoo says he is the youngest player in NBA history with a 40-point, 15-assist game, and he has averaged 39.2 points over his last four. Dallas is 19-11; the Suns (15-16) went scoreless over the final two minutes.",
+      "source": "Yahoo Sports",
+      "url": "https://ca.sports.yahoo.com/news/cooper-flagg-becomes-youngest-player-in-nba-history-with-at-least-40-points-15-assists-in-a-game-to-lead-mavericks-past-suns-041344266.html"
+    },
+    {
+      "league": "nhl",
+      "headline": "Celebrini ties Karlsson's Sharks record with 14-game point streak",
+      "summary": "Macklin Celebrini had an assist and scored the only shootout goal as San Jose beat Vegas 4-3. His point streak is now 14 games, tying the franchise record. The Sharks have won six straight, and rookie Ivar Stenberg's 13-game point streak is the longest by a rookie in team history.",
+      "source": "CBS San Francisco (AP)",
+      "url": "https://www.cbsnews.com/sanfrancisco/news/celebrini-scores-lone-shootout-goal-sharks-beat-golden-knights-4-3-for-6th-straight-win/"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Washington stuns Minnesota to block a Vikings clinch; Burrow's four TDs bury the Colts.",
+      "stories": [
+        {
+          "headline": "Commanders rally, deny Vikings a playoff clinch",
+          "summary": "Washington scored 17 unanswered points after falling behind 10-0. Jayden Daniels hit Antonio Williams for the go-ahead 22-yard TD with 6:25 left, and K'Lavon Chaisson ended it by intercepting a tipped Kirk Cousins pass inside the 10. Minnesota (10-5) has now failed to clinch two weeks running, and Washington (7-7-1) is still alive in the NFC East.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/kirk-cousins-throws-back-breaking-042148310.html"
+        },
+        {
+          "headline": "Burrow throws four TDs, Richardson four picks in Bengals' rout",
+          "summary": "Joe Burrow threw four short TD passes and Samaje Perine ran for 137 yards in a 41-23 win at Indianapolis. Anthony Richardson threw four interceptions, two to Jordan Battle, and lost a fumble. Cincinnati (10-5) keeps the AFC North lead a week after losing at Carolina, but Shemar Stewart (knee) and Dax Hill (concussion protocol) both left the game.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873145"
+        },
+        {
+          "headline": "Bills can lock up the AFC's No. 1 seed Sunday",
+          "summary": "Buffalo clinches the top seed if Jacksonville loses or ties on Sunday, per Yahoo's Week 16 scenarios. The Bills got there by beating Denver on Christmas, which also kept the Broncos from clinching the AFC West.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/week-16-nfl-playoff-scenarios-bills-inch-closer-to-securing-1-seed-bears-clinch-postseason-berth-005326408.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Commanders",
+          "awayScore": 17,
+          "home": "Vikings",
+          "homeScore": 10,
+          "note": "Upset"
+        },
+        {
+          "away": "Bengals",
+          "awayScore": 41,
+          "home": "Colts",
+          "homeScore": 23,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Joe Burrow",
+          "team": "Bengals",
+          "line": "17-23 · 117 YDS · 4 TD · 0 INT",
+          "note": "Four touchdown passes on just 117 yards."
+        },
+        {
+          "name": "Samaje Perine",
+          "team": "Bengals",
+          "line": "20-137-1",
+          "note": "Career-high 137 rushing yards, plus a receiving TD."
+        },
+        {
+          "name": "Jacory Croskey-Merritt",
+          "team": "Commanders",
+          "line": "23-128-1",
+          "note": "His 1-yard TD tied it in the third quarter of the comeback."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Steelers signed QB Cooper Rush off the practice squad and placed CB Sean Murphy-Bunting on IR; Saints placed CB Martin Emerson Jr. on IR; Cowboys placed WR Camden Brown on IR",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-26-26"
+        },
+        {
+          "text": "Bengals placed S Kyle Dugger on IR, activated LB Oren Burks and promoted S Russ Yeast",
+          "url": "https://www.profootballrumors.com/2026/12/bengals-place-s-kyle-dugger-on-ir-activate-lb-oren-burks"
+        },
+        {
+          "text": "Cardinals activated RB Jeremiyah Love from IR",
+          "url": "https://www.profootballrumors.com/2026/12/cardinals-activate-jeremiyah-love-from-ir"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "Flagg's 41 and 15 rally Dallas past Phoenix, and Memphis keeps rolling on the road.",
+      "stories": [
+        {
+          "headline": "Flagg's 41 and 15 rally Mavericks past Suns",
+          "summary": "Cooper Flagg had 41 points and 15 assists as Dallas closed on an 11-0 run to beat Phoenix 117-109. Yahoo says he is the youngest player in NBA history with a 40-point, 15-assist game, and he has averaged 39.2 points over his last four. Dallas is 19-11; the Suns (15-16) went scoreless over the final two minutes.",
+          "source": "Yahoo Sports",
+          "url": "https://ca.sports.yahoo.com/news/cooper-flagg-becomes-youngest-player-in-nba-history-with-at-least-40-points-15-assists-in-a-game-to-lead-mavericks-past-suns-041344266.html"
+        },
+        {
+          "headline": "Grizzlies rout Clippers 122-100, now 13-3 on the road",
+          "summary": "Memphis led 68-47 at halftime and won its third straight. Taylor Hendricks scored a career-high 23 off the bench and Cam Spencer added 20 points and 11 assists. The Clippers, without Darius Garland, shot 7 of 30 from three a game after ending an eight-game losing streak.",
+          "source": "Yahoo Sports (AP)",
+          "url": "https://sports.yahoo.com/nba/articles/grizzlies-remain-comfortable-road-cruise-061251469.html"
+        },
+        {
+          "headline": "Pacers blow a 20-point lead in Utah, then hold on",
+          "summary": "Indiana won 118-114 after Utah cut a 20-point second-half lead to 113-112. Late free throws from Pascal Siakam and Kelly Oubre Jr. sealed it. Indiana is 14-17 without Tyrese Haliburton (hamstring); Utah fell to 8-24 despite 15 points from Jaren Jackson Jr. in his return from an MCL tear.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910189"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Hornets",
+          "awayScore": 111,
+          "home": "Hawks",
+          "homeScore": 107,
+          "note": "Close"
+        },
+        {
+          "away": "Pistons",
+          "awayScore": 115,
+          "home": "Bulls",
+          "homeScore": 106,
+          "note": ""
+        },
+        {
+          "away": "Pacers",
+          "awayScore": 118,
+          "home": "Jazz",
+          "homeScore": 114,
+          "note": "Close"
+        },
+        {
+          "away": "Grizzlies",
+          "awayScore": 122,
+          "home": "Clippers",
+          "homeScore": 100,
+          "note": ""
+        },
+        {
+          "away": "Pelicans",
+          "awayScore": 110,
+          "home": "Nets",
+          "homeScore": 113,
+          "note": "Close"
+        },
+        {
+          "away": "Suns",
+          "awayScore": 109,
+          "home": "Mavericks",
+          "homeScore": 117,
+          "note": ""
+        },
+        {
+          "away": "Trail Blazers",
+          "awayScore": 113,
+          "home": "Wizards",
+          "homeScore": 123,
+          "note": ""
+        },
+        {
+          "away": "Raptors",
+          "awayScore": 84,
+          "home": "Magic",
+          "homeScore": 94,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Cooper Flagg",
+          "team": "Mavericks",
+          "line": "41 PTS · 7 REB · 15 AST · 13-23 FG",
+          "note": "Went 15 of 16 at the line and set up the tying 3 and go-ahead dunk in the 11-0 closing run."
+        },
+        {
+          "name": "Ja Morant",
+          "team": "Trail Blazers",
+          "line": "35 PTS · 8 REB · 9 AST · 12-26 FG",
+          "note": "Game-high 35 in a 123-113 loss at Washington."
+        },
+        {
+          "name": "Naz Reid",
+          "team": "Hornets",
+          "line": "31 PTS · 10 REB · 3 AST",
+          "note": "Double-double in Charlotte's 111-107 win at Atlanta."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Bucks released Gary Trent Jr.; he is signing with the Trail Blazers",
+          "url": "https://www.hoopsrumors.com/2026/12/gary-trent-jr-to-sign-with-blazers-after-being-cut-by-bucks.html"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Boxing Day: Sabres win seven straight, Celebrini's streak hits 14, and the Leafs' skid reaches seven.",
+      "stories": [
+        {
+          "headline": "Celebrini ties Karlsson's Sharks record with 14-game point streak",
+          "summary": "Macklin Celebrini had an assist and scored the only shootout goal as San Jose beat Vegas 4-3. His point streak is now 14 games, tying the franchise record. The Sharks have won six straight, and rookie Ivar Stenberg's 13-game point streak is the longest by a rookie in team history.",
+          "source": "CBS San Francisco (AP)",
+          "url": "https://www.cbsnews.com/sanfrancisco/news/celebrini-scores-lone-shootout-goal-sharks-beat-golden-knights-4-3-for-6th-straight-win/"
+        },
+        {
+          "headline": "Sabres make it seven straight, scoring twice in 11 seconds against Devils",
+          "summary": "Tage Thompson and Josh Doan each scored twice as Buffalo beat New Jersey 5-1 for its seventh straight win. Thompson scored in the first period and set up Doan 11 seconds later. Colten Ellis made 25 saves for his fourth straight win.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/sabres/news/buffalo-sabres-new-jersey-devils-recap-higlights"
+        },
+        {
+          "headline": "Bolduc wins it in OT as the Maple Leafs' skid reaches seven",
+          "summary": "Zachary Bolduc scored 2:44 into overtime and Montreal beat Toronto 3-2 after Auston Matthews tied it late in the third. Toronto (12-21-7) has lost seven straight, sits last in the East, and heard Bell Centre fans chant \"Fire Hiller.\" Montreal lost Juraj Slafkovsky and Dylan Larkin to injuries during the game.",
+          "source": "TSN",
+          "url": "https://www.tsn.ca/nhl/article/bolduc-scores-in-overtime-as-canadiens-extend-leafs-winless-streak-to-seven/"
+        },
+        {
+          "headline": "Barron's short-handed goal sinks the Wild",
+          "summary": "Morgan Barron scored short-handed with 4:19 left in regulation, and Winnipeg won 3-2 in Minnesota. Noah Gregor scored in his Jets debut after being recalled from the AHL on Friday. The Wild have lost three straight (0-2-1), and defenseman Zach Bogosian left with a lower-body injury.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/wild/news/winnipeg-jets-minnesota-wild-game-recap-december-26-2026-x0875"
+        },
+        {
+          "headline": "Stars lose Rantanen and Robertson for 'a few weeks'",
+          "summary": "Mikko Rantanen had surgery to repair a broken finger, and Jason Robertson has a lower-body injury. Coach Glen Gulutzan said both will be out a few weeks, with the All-Star break as the worst case. Tyler Seguin is ahead of schedule and could return in 7-10 days.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/dallas-stars-jason-robertson-mikko-rantanen-injury-status-update-december-26-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Lightning",
+          "awayScore": 1,
+          "home": "Panthers",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Islanders",
+          "awayScore": 2,
+          "home": "Bruins",
+          "homeScore": 5,
+          "note": ""
+        },
+        {
+          "away": "Devils",
+          "awayScore": 1,
+          "home": "Sabres",
+          "homeScore": 5,
+          "note": "Upset"
+        },
+        {
+          "away": "Maple Leafs",
+          "awayScore": 2,
+          "home": "Canadiens",
+          "homeScore": 3,
+          "note": "OT"
+        },
+        {
+          "away": "Penguins",
+          "awayScore": 2,
+          "home": "Hurricanes",
+          "homeScore": 8,
+          "note": ""
+        },
+        {
+          "away": "Red Wings",
+          "awayScore": 1,
+          "home": "Predators",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Jets",
+          "awayScore": 3,
+          "home": "Wild",
+          "homeScore": 2,
+          "note": "Upset"
+        },
+        {
+          "away": "Blue Jackets",
+          "awayScore": 4,
+          "home": "Capitals",
+          "homeScore": 6,
+          "note": ""
+        },
+        {
+          "away": "Canucks",
+          "awayScore": 1,
+          "home": "Flames",
+          "homeScore": 2,
+          "note": "Close"
+        },
+        {
+          "away": "Mammoth",
+          "awayScore": 0,
+          "home": "Kings",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Golden Knights",
+          "awayScore": 3,
+          "home": "Sharks",
+          "homeScore": 4,
+          "note": "SO"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Tage Thompson",
+          "team": "Sabres",
+          "line": "2 G · 2 A",
+          "note": "Set up both of Josh Doan's goals in Buffalo's seventh straight win."
+        },
+        {
+          "name": "Alex Tuch",
+          "team": "Capitals",
+          "line": "3 G · 0 A",
+          "note": "First hat trick as a Capital as Washington came back from 3-1 down."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Penguins placed D Samuel Girard on IR and recalled F David Gustafsson",
+          "url": "https://www.espn.com/nhl/transactions"
+        },
+        {
+          "text": "Jets placed F Gabriel Vilardi on IR",
+          "url": "https://www.espn.com/nhl/transactions"
+        },
+        {
+          "text": "Maple Leafs activated D Chris Tanev from IR; Lightning activated F Brandon Hagel",
+          "url": "https://www.espn.com/nhl/transactions"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Lockout on, CBA talks paused until the new year",
+      "stories": [
+        {
+          "headline": "Lourdes Gurriel Jr. ends winter-ball stint with oblique injury",
+          "summary": "Free-agent outfielder Lourdes Gurriel Jr. said his time with Licey in the Dominican Winter League is over because of an oblique injury. He had a 1.162 OPS in 33 plate appearances, a stint meant to show he's healthy more than a year after ACL surgery.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/the-opener-gurriel-red-sox-ruth.html"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Dodgers signed INF Abraham Toro to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/dodgers-sign-abraham-toro-to-minors-contract.html"
+        },
+        {
+          "text": "Athletics signed RHP John Brebbia to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/athletics-to-sign-john-brebbia-to-minors-deal.html"
+        },
+        {
+          "text": "Angels signed LHP Kenny Rosenberg to a minor league deal after two KBO seasons",
+          "url": "https://www.mlbtraderumors.com/2026/12/angels-to-sign-kenny-rosenberg-to-minor-league-deal.html"
+        },
+        {
+          "text": "NPB's Hanshin Tigers signed INF Patrick Wisdom",
+          "url": "https://www.mlbtraderumors.com/2026/12/npbs-hanshin-tigers-sign-patrick-wisdom.html"
+        }
+      ]
+    }
+  ]
+}

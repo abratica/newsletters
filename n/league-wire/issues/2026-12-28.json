@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-28",
+  "headline": "Maple Leafs fire Hiller, name Gerard Gallant interim coach",
+  "ticker": [
+    "Leafs fire Hiller",
+    "Chiefs 20, 49ers 9",
+    "Thunder 119, Rockets 102",
+    "McDavid streak hits 16",
+    "Hornets 129, Heat 123"
+  ],
+  "top": [
+    {
+      "league": "nhl",
+      "headline": "Maple Leafs fire Hiller, name Gerard Gallant interim coach",
+      "summary": "Toronto fired Jim Hiller 40 games into his first season and named Gerard Gallant interim head coach. The Leafs are 12-21-7, last in the East, and have lost seven straight (0-5-2). Gallant starts Tuesday against Anaheim.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant"
+    },
+    {
+      "league": "nfl",
+      "headline": "Chiefs hold the 49ers to three field goals in 20-9 upset",
+      "summary": "Kansas City, a 2.5-point underdog, beat San Francisco 20-9, and Patrick Mahomes threw two touchdown passes. The 49ers (13-2) now lead the Bears (12-3) by one game for the NFC's top spot. The Chiefs are 10-5.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/recap?gameId=401873153"
+    },
+    {
+      "league": "nba",
+      "headline": "Thunder beat Rockets by 17 with nine players out",
+      "summary": "Oklahoma City played without Shai Gilgeous-Alexander (right ankle sprain), Jalen Williams, Chet Holmgren and others and still won 119-102 in Houston. Jared McCain scored 29 and Nikola Topic a career-high 20 off the bench. Houston shot 5 of 26 from three and lost by 17 to a lineup built from rookies and two-way players.",
+      "source": "AP via ESPN",
+      "url": "https://www.espn.com/nba/recap?gameId=401910195"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Chiefs upset the 49ers, the Jaguars hold on in Dallas, and the Steelers turn to Drew Allar.",
+      "stories": [
+        {
+          "headline": "Chiefs hold the 49ers to three field goals in 20-9 upset",
+          "summary": "Kansas City, a 2.5-point underdog, beat San Francisco 20-9, and Patrick Mahomes threw two touchdown passes. The 49ers (13-2) now lead the Bears (12-3) by one game for the NFC's top spot. The Chiefs are 10-5.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873153"
+        },
+        {
+          "headline": "Lawrence returns, Jaguars stop Dak late to win in Dallas",
+          "summary": "Trevor Lawrence came back from the concussion protocol and threw two touchdowns. Jacksonville stopped Dak Prescott on a late fourth down to win 30-24. The Jaguars are 11-4; the Cowboys have lost four straight.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873154"
+        },
+        {
+          "headline": "Panthers pick off Steelers five times; Pittsburgh turns to Drew Allar",
+          "summary": "Carolina beat Pittsburgh 16-6 with five interceptions, four of them thrown by Will Howard in his first start. The Steelers (8-6-1) are still in the wild-card race but are switching quarterbacks again: rookie Drew Allar starts in Week 17.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873144"
+        },
+        {
+          "headline": "Ravens end nine-game winless run on overtime field goal",
+          "summary": "Baltimore blew a 14-point lead, then beat Cleveland 23-20 on Tyler Loop's 44-yard field goal at the end of overtime. It was the Ravens' first win since Oct. 11. The Browns fall to 8-7 in a crowded AFC wild-card race.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873149"
+        }
+      ],
+      "scoresLabel": "Week 16",
+      "scores": [
+        {
+          "away": "Texans",
+          "awayScore": 17,
+          "home": "Eagles",
+          "homeScore": 13,
+          "note": "Close"
+        },
+        {
+          "away": "Packers",
+          "awayScore": 19,
+          "home": "Bears",
+          "homeScore": 21,
+          "note": "Close"
+        },
+        {
+          "away": "Bills",
+          "awayScore": 24,
+          "home": "Broncos",
+          "homeScore": 20,
+          "note": "Close"
+        },
+        {
+          "away": "Rams",
+          "awayScore": 13,
+          "home": "Seahawks",
+          "homeScore": 20,
+          "note": "Close"
+        },
+        {
+          "away": "Commanders",
+          "awayScore": 17,
+          "home": "Vikings",
+          "homeScore": 10,
+          "note": "Upset"
+        },
+        {
+          "away": "Bengals",
+          "awayScore": 41,
+          "home": "Colts",
+          "homeScore": 23,
+          "note": ""
+        },
+        {
+          "away": "Buccaneers",
+          "awayScore": 26,
+          "home": "Falcons",
+          "homeScore": 9,
+          "note": ""
+        },
+        {
+          "away": "Chargers",
+          "awayScore": 22,
+          "home": "Dolphins",
+          "homeScore": 20,
+          "note": "Close"
+        },
+        {
+          "away": "Cardinals",
+          "awayScore": 16,
+          "home": "Saints",
+          "homeScore": 41,
+          "note": ""
+        },
+        {
+          "away": "Patriots",
+          "awayScore": 0,
+          "home": "Jets",
+          "homeScore": 34,
+          "note": ""
+        },
+        {
+          "away": "Panthers",
+          "awayScore": 16,
+          "home": "Steelers",
+          "homeScore": 6,
+          "note": ""
+        },
+        {
+          "away": "Browns",
+          "awayScore": 20,
+          "home": "Ravens",
+          "homeScore": 23,
+          "note": "OT"
+        },
+        {
+          "away": "Titans",
+          "awayScore": 10,
+          "home": "Raiders",
+          "homeScore": 16,
+          "note": "Close"
+        },
+        {
+          "away": "49ers",
+          "awayScore": 9,
+          "home": "Chiefs",
+          "homeScore": 20,
+          "note": "Upset"
+        },
+        {
+          "away": "Jaguars",
+          "awayScore": 30,
+          "home": "Cowboys",
+          "homeScore": 24,
+          "note": "Close"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Spencer Rattler",
+          "team": "Saints",
+          "line": "18-27 · 293 YDS · 3 TD · 0 INT",
+          "note": "10.9 yards per attempt and no turnovers in a 41-16 rout of Arizona."
+        },
+        {
+          "name": "Caleb Douglas",
+          "team": "Dolphins",
+          "line": "8-180-0",
+          "note": "180 receiving yards, including a 71-yard catch, in a 22-20 loss to the Chargers."
+        },
+        {
+          "name": "Samaje Perine",
+          "team": "Bengals",
+          "line": "20-137-1",
+          "note": "Ran for 137 yards and caught a TD in Saturday's 41-23 win at Indianapolis."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Steelers benched QB Will Howard after one start; rookie Drew Allar will start in Week 17",
+          "url": "https://www.profootballrumors.com/2026/12/steelers-to-start-rookie-qb-drew-allar-in-week-17"
+        },
+        {
+          "text": "Bengals signed EDGE Bud Dupree with DE Shemar Stewart (knee) week-to-week",
+          "url": "https://www.profootballrumors.com/2026/12/bengals-sign-edge-bud-dupree"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "A short-handed Thunder team routs Houston, Reaves scores 40, and the Hornets erase 22 in Miami.",
+      "stories": [
+        {
+          "headline": "Thunder beat Rockets by 17 with nine players out",
+          "summary": "Oklahoma City played without Shai Gilgeous-Alexander (right ankle sprain), Jalen Williams, Chet Holmgren and others and still won 119-102 in Houston. Jared McCain scored 29 and Nikola Topic a career-high 20 off the bench. Houston shot 5 of 26 from three and lost by 17 to a lineup built from rookies and two-way players.",
+          "source": "AP via ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910195"
+        },
+        {
+          "headline": "Reaves plays through illness, scores 40 as Doncic sits again",
+          "summary": "Austin Reaves had 40 points and nine assists after nearly sitting out sick, and the Lakers beat Memphis 110-98. Luka Doncic missed his second straight game with a bruised quad and illness, his seventh absence in 32 games. The win ended a two-game Lakers skid.",
+          "source": "AP via ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910206"
+        },
+        {
+          "headline": "Hornets erase 22-point deficit as Heat skid hits three",
+          "summary": "Charlotte trailed 62-40 in the second quarter and won 129-123 behind Brandon Miller's 33 and Grayson Allen's 24. The Hornets are 8-1 in their last nine. Miami has lost three straight, this time after giving up a 70-29 run over 19 minutes.",
+          "source": "AP via ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910197"
+        },
+        {
+          "headline": "Maxey's 39 carries 76ers past Clippers without LeBron",
+          "summary": "With LeBron James out with lower back sciatica, Tyrese Maxey scored a season-high 39 with seven 3-pointers in a 119-117 win over the Clippers. His back-to-back threes late in the fourth decided it. Philadelphia had lost six of eight before this trip.",
+          "source": "AP via ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910205"
+        },
+        {
+          "headline": "Wembanyama out with ankle sprain; Spurs win by 36 anyway",
+          "summary": "Victor Wembanyama sat Sunday with a left ankle sprain from Friday's game in New York. San Antonio beat Atlanta 132-96 without him to move to 28-6, with Dylan Harper scoring 26 with 8 assists. No return timeline has been given.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-thunder-wemby-hornets-wizards.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Thunder",
+          "awayScore": 119,
+          "home": "Rockets",
+          "homeScore": 102,
+          "note": "Upset"
+        },
+        {
+          "away": "Wizards",
+          "awayScore": 104,
+          "home": "Cavaliers",
+          "homeScore": 123,
+          "note": ""
+        },
+        {
+          "away": "Hornets",
+          "awayScore": 129,
+          "home": "Heat",
+          "homeScore": 123,
+          "note": "Upset"
+        },
+        {
+          "away": "Nets",
+          "awayScore": 106,
+          "home": "Knicks",
+          "homeScore": 115,
+          "note": ""
+        },
+        {
+          "away": "Bucks",
+          "awayScore": 92,
+          "home": "Magic",
+          "homeScore": 113,
+          "note": ""
+        },
+        {
+          "away": "Jazz",
+          "awayScore": 122,
+          "home": "Kings",
+          "homeScore": 117,
+          "note": "Close"
+        },
+        {
+          "away": "Trail Blazers",
+          "awayScore": 97,
+          "home": "Pistons",
+          "homeScore": 104,
+          "note": ""
+        },
+        {
+          "away": "Hawks",
+          "awayScore": 96,
+          "home": "Spurs",
+          "homeScore": 132,
+          "note": ""
+        },
+        {
+          "away": "Pacers",
+          "awayScore": 102,
+          "home": "Nuggets",
+          "homeScore": 125,
+          "note": ""
+        },
+        {
+          "away": "Timberwolves",
+          "awayScore": 104,
+          "home": "Warriors",
+          "homeScore": 105,
+          "note": "Close"
+        },
+        {
+          "away": "76ers",
+          "awayScore": 119,
+          "home": "Clippers",
+          "homeScore": 117,
+          "note": "Close"
+        },
+        {
+          "away": "Grizzlies",
+          "awayScore": 98,
+          "home": "Lakers",
+          "homeScore": 110,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Austin Reaves",
+          "team": "Lakers",
+          "line": "40 PTS · 3 REB · 9 AST · 14-22 FG",
+          "note": "Nearly sat out sick, then carried the Lakers past Memphis with Doncic out."
+        },
+        {
+          "name": "Tyrese Maxey",
+          "team": "76ers",
+          "line": "39 PTS · 5 REB · 8 AST · 15-24 FG",
+          "note": "Season highs in points and threes, including back-to-back threes to decide it."
+        },
+        {
+          "name": "Alperen Sengun",
+          "team": "Rockets",
+          "line": "36 PTS · 18 REB · 4 AST · 13-27 FG",
+          "note": "Big line in a 17-point loss to a Thunder team missing nine players."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Jazz waived G Kobe Bufkin from his two-way contract",
+          "url": "https://www.hoopsrumors.com/2026/12/jazz-to-waive-kobe-bufkin.html"
+        },
+        {
+          "text": "Jazz signed PG Chucky Hepburn to a two-way contract",
+          "url": "https://www.hoopsrumors.com/2026/12/jazz-to-sign-chucky-hepburn-to-two-way-contract.html"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Toronto fires Hiller, McDavid's streak hits 16, and underdogs win six of seven Sunday.",
+      "stories": [
+        {
+          "headline": "Maple Leafs fire Hiller, name Gerard Gallant interim coach",
+          "summary": "Toronto fired Jim Hiller 40 games into his first season and named Gerard Gallant interim head coach. The Leafs are 12-21-7, last in the East, and have lost seven straight (0-5-2). Gallant starts Tuesday against Anaheim.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant"
+        },
+        {
+          "headline": "McDavid's OT winner pushes point streak to 16",
+          "summary": "Connor McDavid scored on the power play 1:21 into overtime and set up both Vasily Podkolzin goals in a 4-3 win at Columbus. His point streak is 16 games, and his 85 points lead the NHL. Edmonton (28-8-4) has won 11 of 12.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/edmonton-oilers-columbus-blue-jackets-game-recap-december-27-2026"
+        },
+        {
+          "headline": "Bolduc does it again as Canadiens' point streak hits eight",
+          "summary": "Zachary Bolduc scored with nine seconds left in overtime to beat Dallas 3-2, a day after his OT winner against Toronto. Montreal is 5-0-3 in the streak and has gone to overtime five straight games, this time without the injured Dylan Larkin and Juraj Slafkovsky.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/dallas-stars-montreal-canadiens-game-recap-december-27-2026"
+        },
+        {
+          "headline": "Avalanche lose again despite MacKinnon's two goals",
+          "summary": "Leo Carlsson had a goal and two assists as Anaheim beat Colorado 4-3, and Cutter Gauthier's 32nd goal tied Leon Draisaitl for the NHL lead. Nathan MacKinnon has four goals in two games since returning from injury, but Colorado has lost five of seven. Ducks goalie Ville Husso left with a lower-body injury.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/colorado-avalanche-anaheim-ducks-game-recap-december-27-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Flyers",
+          "awayScore": 1,
+          "home": "Blackhawks",
+          "homeScore": 3,
+          "note": "Upset"
+        },
+        {
+          "away": "Rangers",
+          "awayScore": 4,
+          "home": "Blues",
+          "homeScore": 2,
+          "note": "Upset"
+        },
+        {
+          "away": "Oilers",
+          "awayScore": 4,
+          "home": "Blue Jackets",
+          "homeScore": 3,
+          "note": "OT"
+        },
+        {
+          "away": "Stars",
+          "awayScore": 2,
+          "home": "Canadiens",
+          "homeScore": 3,
+          "note": "OT"
+        },
+        {
+          "away": "Bruins",
+          "awayScore": 4,
+          "home": "Devils",
+          "homeScore": 1,
+          "note": "Upset"
+        },
+        {
+          "away": "Senators",
+          "awayScore": 1,
+          "home": "Islanders",
+          "homeScore": 2,
+          "note": "Upset"
+        },
+        {
+          "away": "Avalanche",
+          "awayScore": 3,
+          "home": "Ducks",
+          "homeScore": 4,
+          "note": "Upset"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Connor McDavid",
+          "team": "Oilers",
+          "line": "1 G · 2 A",
+          "note": "Power-play OT winner, his 19th career OT goal, extended his point streak to 16."
+        },
+        {
+          "name": "Leo Carlsson",
+          "team": "Ducks",
+          "line": "1 G · 2 A",
+          "note": "Had a hand in three of Anaheim's four goals in the upset of Colorado."
+        },
+        {
+          "name": "Michael DiPietro",
+          "team": "Bruins",
+          "line": "33 SV · .971",
+          "note": "Filled in for an ill Jeremy Swayman as the Devils outshot Boston 34-16."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Maple Leafs fired coach Jim Hiller; Gerard Gallant named interim head coach",
+          "url": "https://www.nhl.com/news/jim-hiller-fired-as-toronto-maple-leafs-coach-replaced-by-gerard-gallant"
+        },
+        {
+          "text": "Canucks placed Elias Pettersson on IR (retroactive to Dec. 16) and recalled Trey Fix-Wolansky",
+          "url": "https://heavy.com/sports/nhl/canucks-ep40-on-ir/"
+        },
+        {
+          "text": "Flyers activated G Dan Vladar off IR and recalled Alex Bump",
+          "url": "https://www.nhl.com/news/philadelphia-flyers-chicago-blackhawks-game-recap-december-27-2026"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Lockout on, quiet weekend of minor league deals",
+      "moves": [
+        {
+          "text": "Reds signed LHPs Andrew Chafin and Kolby Allard to minor league deals with spring training invites",
+          "url": "https://www.mlbtraderumors.com/2026/12/reds-sign-andrew-chafin-kolby-allard-to-minor-league-deals.html"
+        },
+        {
+          "text": "Padres signed LHP Cole Irvin to a minor league deal with a spring training invite",
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-27/padres-add-left-hander-cole-irvin-on-minors-deal"
+        },
+        {
+          "text": "Cubs re-signed RHP Eduarniel Nunez to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/cubs-re-sign-eduarniel-nunez-to-minor-league-deal.html"
+        }
+      ]
+    }
+  ]
+}

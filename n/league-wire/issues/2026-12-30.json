@@ -1,0 +1,444 @@
+{
+  "date": "2026-12-30",
+  "headline": "Warriors land Anthony Davis, ship Draymond Green to Wizards",
+  "ticker": [
+    "Warriors trade for A. Davis",
+    "McCarthy: fractured thumb",
+    "Maple Leafs 5, Ducks 2",
+    "Lakers 131, Rockets 113",
+    "Flames 5, Sharks 1"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "Warriors land Anthony Davis, ship Draymond Green to Wizards",
+      "summary": "Golden State is acquiring Davis from Washington for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, per ESPN sources. Davis is averaging 24.2 points and 11.3 rebounds, and the 16-17 Warriors needed a jolt. Green leaves after 15 seasons and four titles, and the deal could still grow to three or four teams.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green"
+    },
+    {
+      "league": "nfl",
+      "headline": "J.J. McCarthy fractures throwing thumb; Winston starts at Dallas",
+      "summary": "X-rays showed McCarthy broke the thumb on his right hand when it hit D.J. Wonnum's helmet late in Monday's loss in Detroit, and surgery could be needed. John Harbaugh said he'll miss \"a few\" weeks. Jameis Winston starts Sunday at Dallas, where a Giants win plus a Commanders loss clinches the NFC East.",
+      "source": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nfl/articles/x-rays-reveal-j-j-170700013.html"
+    },
+    {
+      "league": "nhl",
+      "headline": "Maple Leafs win Gallant's debut, end seven-game skid",
+      "summary": "Toronto won 5-2 at Anaheim in Gerard Gallant's first game since replacing Jim Hiller. Easton Cowan scored twice, William Nylander had three assists and Anthony Stolarz made 31 saves. It ends an 0-5-2 slide, but the Leafs are still 13-21-7.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/toronto-maple-leafs-anaheim-ducks-game-recap-december-29-2026"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "McCarthy's thumb is broken, Winston starts in Dallas, and all seven open playoff spots could be settled in Week 17.",
+      "stories": [
+        {
+          "headline": "J.J. McCarthy fractures throwing thumb; Winston starts at Dallas",
+          "summary": "X-rays showed McCarthy broke the thumb on his right hand when it hit D.J. Wonnum's helmet late in Monday's loss in Detroit, and surgery could be needed. John Harbaugh said he'll miss \"a few\" weeks. Jameis Winston starts Sunday at Dallas, where a Giants win plus a Commanders loss clinches the NFC East.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/x-rays-reveal-j-j-170700013.html"
+        },
+        {
+          "headline": "Seven playoff spots left, and all of them could be decided in Week 17",
+          "summary": "Seven of 14 spots are filled: Bears, Broncos, Lions, 49ers, Bills, Jaguars and Panthers. ESPN says the other seven could all be clinched by Monday night. Lions-Bears, both 12-3, decides the NFC North Sunday, and the Bengals take the AFC North by beating the Ravens Thursday.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17"
+        },
+        {
+          "headline": "Lions lose OT Chris Hubbard for the season; Branch in concussion protocol",
+          "summary": "Dan Campbell said Hubbard hurt his knee Monday night and is done. Safety Brian Branch's hospital tests were negative, but he's in concussion protocol for the second time this season. Detroit plays for the division in Chicago Sunday.",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-ot-chris-hubbard-out-for-season-with-knee-injury"
+        },
+        {
+          "headline": "Jerry Jones: 'There will be some changes made'",
+          "summary": "After a fourth straight loss dropped Dallas to 5-10, Jones said changes are coming this offseason but wouldn't say what. Brian Schottenheimer is 12-19-1 and called the speculation about his job \"real.\" The Cowboys host the Giants Sunday with the NFC East on the line for New York.",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/cowboys-jerry-jones-says-there-will-be-some-changes-brian-schottenheimer/"
+        },
+        {
+          "headline": "Raiders put Michael Mayer on season-ending IR",
+          "summary": "The tight end hurt his knee after a career-best 52 catches for 526 yards, three months into a three-year, $45 million extension. Center Tyler Linderbaum (biceps) also went to IR.",
+          "source": "AP",
+          "url": "https://lethbridgeherald.com/sports/national-sports/2026/12/29/raiders-place-michael-mayer-on-season-ending-injured-reserve-with-knee-injury/"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Raiders placed TE Michael Mayer (knee) and C Tyler Linderbaum (biceps) on IR; signed C Will Putnam and DT Brandon Cleveland from the practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-29-26"
+        },
+        {
+          "text": "Ravens placed S Jaylinn Hawkins on IR; signed DT Rayshaun Benny from the practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-29-26"
+        },
+        {
+          "text": "Eagles placed LB Jeremiah Trotter Jr. on IR; signed LB Junior Colson off the Chargers' practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-29-26"
+        },
+        {
+          "text": "Browns placed DT Maliek Collins on IR; signed LB Krys Barnes from the practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-29-26"
+        },
+        {
+          "text": "Commanders placed DE Deatrich Wise on IR; signed DT Daniel Ekuale from the practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-29-26"
+        },
+        {
+          "text": "Chargers placed DT Teair Tart on IR; signed LB Lander Barton from the practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-29-26"
+        },
+        {
+          "text": "Dolphins placed CB Jaylin Simpson on IR; signed CB Jayden Price off the Saints' practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-29-26"
+        },
+        {
+          "text": "Bears signing LB Matt Milano to the practice squad (per Adam Schefter); released DT Earnest Brown IV",
+          "url": "https://www.nfl.com/news/nfl-injury-updates-latest-league-news-from-tuesday-dec-29"
+        },
+        {
+          "text": "Titans placed TE David Martin-Robinson and CB Alontae Taylor on IR",
+          "url": "https://www.nfl.com/news/nfl-injury-updates-latest-league-news-from-tuesday-dec-29"
+        },
+        {
+          "text": "Jaguars placed LB Dennis Gardeck on IR; signed OL Mike Jordan",
+          "url": "https://www.nfl.com/news/nfl-injury-updates-latest-league-news-from-tuesday-dec-29"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "The Warriors trade Draymond Green for Anthony Davis; Flagg drops a 39-point triple-double and Doncic returns with 40.",
+      "stories": [
+        {
+          "headline": "Warriors land Anthony Davis, ship Draymond Green to Wizards",
+          "summary": "Golden State is acquiring Davis from Washington for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, per ESPN sources. Davis is averaging 24.2 points and 11.3 rebounds, and the 16-17 Warriors needed a jolt. Green leaves after 15 seasons and four titles, and the deal could still grow to three or four teams.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green"
+        },
+        {
+          "headline": "Cooper Flagg posts 39-point triple-double, then hurts his right arm",
+          "summary": "Flagg had 39 points, 11 rebounds and 10 assists with no turnovers in Dallas' 115-99 win over Miami. He hurt his arm diving for a loose ball late; X-rays were negative and he called it possibly a contusion. The Mavs have won five straight without Kyrie Irving.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win"
+        },
+        {
+          "headline": "Luka Doncic returns with 40 as Lakers beat Rockets",
+          "summary": "Back from two games out with a bruised quad and the flu, Doncic scored 40 with 10 assists in a 131-113 win. It's his league-best 11th 40-point game, and the Lakers are 25-8, second in the West.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets"
+        },
+        {
+          "headline": "Pacers erase 23-point deficit, beat Clippers on Oubre corner 3",
+          "summary": "Indiana closed on a 23-6 run and Kelly Oubre Jr. won it with a corner 3 with 7.7 seconds left. The Clippers are 6-26 and have won once since Dec. 1.",
+          "source": "theScore",
+          "url": "https://www.thescore.com/nba/news/3695872/kelly-oubre-jr-hits-game-winning-3-as-pacers-rally-past-clippers-120-118"
+        },
+        {
+          "headline": "Damian Lillard scores 24 in return as Blazers top Nets",
+          "summary": "Lillard had missed 14 games for what Portland called calf injury management and played 26 minutes on a limit in a 132-118 win. The league's fitness-to-play panel reviewed his health earlier this month.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50917713/blazers-damian-lillard-scores-24-points-missing-due-calf-blood-clot-concern"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Bulls",
+          "awayScore": 111,
+          "home": "Hawks",
+          "homeScore": 112,
+          "note": "Close"
+        },
+        {
+          "away": "Clippers",
+          "awayScore": 118,
+          "home": "Pacers",
+          "homeScore": 120,
+          "note": "Close"
+        },
+        {
+          "away": "Magic",
+          "awayScore": 79,
+          "home": "Hornets",
+          "homeScore": 102,
+          "note": ""
+        },
+        {
+          "away": "Bucks",
+          "awayScore": 104,
+          "home": "Thunder",
+          "homeScore": 116,
+          "note": ""
+        },
+        {
+          "away": "Spurs",
+          "awayScore": 123,
+          "home": "Grizzlies",
+          "homeScore": 104,
+          "note": ""
+        },
+        {
+          "away": "Heat",
+          "awayScore": 99,
+          "home": "Mavericks",
+          "homeScore": 115,
+          "note": ""
+        },
+        {
+          "away": "Nets",
+          "awayScore": 118,
+          "home": "Trail Blazers",
+          "homeScore": 132,
+          "note": ""
+        },
+        {
+          "away": "76ers",
+          "awayScore": 128,
+          "home": "Kings",
+          "homeScore": 85,
+          "note": ""
+        },
+        {
+          "away": "Rockets",
+          "awayScore": 113,
+          "home": "Lakers",
+          "homeScore": 131,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Cooper Flagg",
+          "team": "Mavericks",
+          "line": "39 PTS · 11 REB · 10 AST · 13-29 FG",
+          "note": "Added three steals and three blocks with no turnovers before hurting his arm."
+        },
+        {
+          "name": "Luka Doncic",
+          "team": "Lakers",
+          "line": "40 PTS · 10 AST · 6 3PM",
+          "note": "Scored 18 in the first quarter of his return for an NBA-high 11th 40-point game."
+        },
+        {
+          "name": "LeBron James",
+          "team": "76ers",
+          "line": "16 PTS · 10 REB · 11 AST",
+          "note": "The night before turning 42, broke his own record as the oldest player with a triple-double."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Warriors acquire Anthony Davis from the Wizards for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first (per ESPN's Shams Charania; not yet official)",
+          "url": "https://www.espn.com/nba/story/_/id/50911368/sources-anthony-davis-warriors-wiz-get-draymond-green"
+        },
+        {
+          "text": "Nuggets waived DeMar DeRozan (Dec. 28)",
+          "url": "https://www.hoopsrumors.com/2026/12/nuggets-to-waive-demar-derozan.html"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Gallant wins his Leafs debut, the Flames set an NHL scoring-streak record, and Carolina hits 30 wins in 39 games.",
+      "stories": [
+        {
+          "headline": "Maple Leafs win Gallant's debut, end seven-game skid",
+          "summary": "Toronto won 5-2 at Anaheim in Gerard Gallant's first game since replacing Jim Hiller. Easton Cowan scored twice, William Nylander had three assists and Anthony Stolarz made 31 saves. It ends an 0-5-2 slide, but the Leafs are still 13-21-7.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/toronto-maple-leafs-anaheim-ducks-game-recap-december-29-2026"
+        },
+        {
+          "headline": "Flames set NHL record, end Sharks' seven-game win streak",
+          "summary": "Calgary beat San Jose 5-1 for its 66th straight win when scoring four or more goals, passing the Rangers' 65-game run from 2011-14. Matt Coronato scored twice. Macklin Celebrini's assist stretched his point streak to 16 games.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/sharks/news/san-jose-sharks-calgary-flames-game-recap-december-29-2026-x4078"
+        },
+        {
+          "headline": "Forsberg's 800th point forces OT, Predators win in shootout",
+          "summary": "Nashville trailed Tampa Bay 4-1, and Filip Forsberg tied it with two seconds left for his 800th career point. He then scored the shootout winner. The Predators are 4-0-2 in their last six; the Lightning are 0-3-2 in their last five.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/nashville-predators-tampa-bay-lightning-game-recap-december-29-2026"
+        },
+        {
+          "headline": "Hurricanes hit 30 wins in 39 games",
+          "summary": "Carolina won 7-4 at Pittsburgh behind two Seth Jarvis goals. At 30-6-3, the Hurricanes are the seventh team in NHL history to reach 30 wins in fewer than 40 games. Sidney Crosby scored twice for Pittsburgh, which has lost three straight in regulation.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/carolina-hurricanes-pittsburgh-penguins-game-recap-december-29-2026"
+        },
+        {
+          "headline": "Canadiens' Demidov has ankle surgery, out at least four weeks",
+          "summary": "Ivan Demidov had a bone fragment removed from his ankle after earlier treatment failed. Last season's rookie points leader (62) has played only five games this year.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/ivan-demidov-injury-status-update-december-29-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Blue Jackets",
+          "awayScore": 4,
+          "home": "Canadiens",
+          "homeScore": 3,
+          "note": "Upset"
+        },
+        {
+          "away": "Stars",
+          "awayScore": 2,
+          "home": "Senators",
+          "homeScore": 5,
+          "note": ""
+        },
+        {
+          "away": "Predators",
+          "awayScore": 5,
+          "home": "Lightning",
+          "homeScore": 4,
+          "note": "SO"
+        },
+        {
+          "away": "Red Wings",
+          "awayScore": 4,
+          "home": "Rangers",
+          "homeScore": 5,
+          "note": "Close"
+        },
+        {
+          "away": "Hurricanes",
+          "awayScore": 7,
+          "home": "Penguins",
+          "homeScore": 4,
+          "note": ""
+        },
+        {
+          "away": "Golden Knights",
+          "awayScore": 5,
+          "home": "Blackhawks",
+          "homeScore": 2,
+          "note": ""
+        },
+        {
+          "away": "Sharks",
+          "awayScore": 1,
+          "home": "Flames",
+          "homeScore": 5,
+          "note": ""
+        },
+        {
+          "away": "Blues",
+          "awayScore": 3,
+          "home": "Avalanche",
+          "homeScore": 5,
+          "note": ""
+        },
+        {
+          "away": "Devils",
+          "awayScore": 2,
+          "home": "Mammoth",
+          "homeScore": 5,
+          "note": ""
+        },
+        {
+          "away": "Flyers",
+          "awayScore": 1,
+          "home": "Kraken",
+          "homeScore": 3,
+          "note": "Upset"
+        },
+        {
+          "away": "Maple Leafs",
+          "awayScore": 5,
+          "home": "Ducks",
+          "homeScore": 2,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Vladimir Tarasenko",
+          "team": "Rangers",
+          "line": "2 G · 1 A",
+          "note": "Scored twice as New York held off Detroit 5-4 for its third straight win."
+        },
+        {
+          "name": "Easton Cowan",
+          "team": "Maple Leafs",
+          "line": "2 G",
+          "note": "Scored twice in Gallant's first game behind the Toronto bench."
+        },
+        {
+          "name": "Jet Greaves",
+          "team": "Blue Jackets",
+          "line": "35 SV · .921 SV%",
+          "note": "Made 35 saves in Montreal as Columbus won 4-3 as an underdog."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Canadiens F Ivan Demidov had ankle surgery (Dec. 28); out at least four weeks",
+          "url": "https://www.nhl.com/news/ivan-demidov-injury-status-update-december-29-2026"
+        },
+        {
+          "text": "Maple Leafs fired assistant coach Brad Werenka (Dec. 28)",
+          "url": "https://www.spectorshockey.net/2026/12/nhl-morning-coffee-headlines-december-29-2026/"
+        },
+        {
+          "text": "Predators placed F Mavrik Bourque on IR, recalled F Cole O'Hara from Milwaukee",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-29-2026"
+        },
+        {
+          "text": "Ducks placed F Troy Terry on IR; Sharks placed F Zack Ostapchuk on IR; Wild placed D Zach Bogosian on IR",
+          "url": "https://www.spectorshockey.net/2026/12/nhl-morning-coffee-headlines-december-29-2026/"
+        },
+        {
+          "text": "Islanders activated D Ryan Pulock (shoulder) off IR",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-29-2026"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Lockout on, minor league deals only",
+      "moves": [
+        {
+          "text": "Cubs signed RHP Reiss Knehr to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/cubs-sign-reiss-knehr-to-minors-deal.html"
+        },
+        {
+          "text": "Mets agreed to a minor league deal with RHP McKinley Moore",
+          "url": "https://www.mlbtraderumors.com/2026/12/mets-to-sign-mckinley-moore-to-minor-league-deal.html"
+        },
+        {
+          "text": "Red Sox signed RHP Alexis Díaz to a minor league deal with a spring training invite",
+          "url": "https://www.fantasypros.com/mlb/news/630152/alexis-diaz-signs-minor-league-deal-with-red-sox.php"
+        },
+        {
+          "text": "Rays signed LHP Ryan Borucki to a minor league deal with a spring training invite",
+          "url": "https://www.fantasypros.com/mlb/news/630149/ryan-borucki-signs-minor-league-deal-with-rays.php"
+        },
+        {
+          "text": "Blue Jays signed C Alex Jackson to a minor league deal with a spring training invite",
+          "url": "https://www.fantasypros.com/mlb/news/630171/alex-jackson-signs-minor-league-deal-with-blue-jays.php"
+        },
+        {
+          "text": "Brewers signed RHP Cody Laweryson and C René Pinto to minor league deals with spring training invites",
+          "url": "https://www.fantasypros.com/mlb/news/630159/cody-laweryson-signs-minor-league-deal-with-brewers.php"
+        },
+        {
+          "text": "Yankees signed RHP Taylor Rashi and C Ronald Rosario to minor league deals",
+          "url": "https://www.fantasypros.com/mlb/news/630172/taylor-rashi-signs-minor-league-deal-with-yankees.php"
+        }
+      ]
+    }
+  ]
+}

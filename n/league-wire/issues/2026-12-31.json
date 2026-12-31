@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-31",
+  "headline": "Lightning suspend Kucherov, will trade him",
+  "ticker": [
+    "Kucherov suspended by Bolts",
+    "Cards fire GM Ossenfort",
+    "Warriors 106, Rockets 105",
+    "Panarin: 1,000 points",
+    "Kings 3, Maple Leafs 2"
+  ],
+  "top": [
+    {
+      "league": "nhl",
+      "headline": "Lightning suspend Kucherov, will trade him",
+      "summary": "Tampa Bay suspended Nikita Kucherov without pay Wednesday and told him to stay away until \"a suitable trade can be arranged.\" GM Julien BriseBois said his \"recent behavior has fallen short\" of team standards, a day after an awkward bench moment with Jon Cooper. Kucherov, 33, has 42 points in 33 games and is in the final year of his deal; his agent says he has permission to talk to other teams.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/nikita-kucherov-suspended-by-tampa-bay-lightning"
+    },
+    {
+      "league": "nfl",
+      "headline": "Cardinals fire GM Monti Ossenfort after 19-47 run",
+      "summary": "Arizona fired Ossenfort late Tuesday with the team at 4-11. Owner Michael Bidwill said the Cardinals have \"not achieved the results or level of performance that we expect.\" No interim GM was named, and first-year coach Mike LaFleur heads into the offseason without the GM who hired him.",
+      "source": "AP",
+      "url": "https://abcnews.com/Sports/wireStory/cardinals-fire-gm-monti-ossenfort-after-dismal-4-139241924"
+    },
+    {
+      "league": "nhl",
+      "headline": "Panarin hits 1,000 points as Kings hand Gallant his first Leafs loss",
+      "summary": "Artemi Panarin set up Alex Laferriere's goal for his 1,000th NHL point, the 105th player to get there. Joel Armia won it 3-2 in the third, the Kings' fourth straight win. Toronto was on the second night of a back-to-back, and Sergei Bobrovsky is 0-12-1 in his past 13.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/toronto-maple-leafs-los-angeles-kings-game-recap-december-30-2026"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "Arizona fires its GM, the Saints shut down Shough, and the Bengals can clinch the AFC North tonight against Baltimore.",
+      "stories": [
+        {
+          "headline": "Cardinals fire GM Monti Ossenfort after 19-47 run",
+          "summary": "Arizona fired Ossenfort late Tuesday with the team at 4-11. Owner Michael Bidwill said the Cardinals have \"not achieved the results or level of performance that we expect.\" No interim GM was named, and first-year coach Mike LaFleur heads into the offseason without the GM who hired him.",
+          "source": "AP",
+          "url": "https://abcnews.com/Sports/wireStory/cardinals-fire-gm-monti-ossenfort-after-dismal-4-139241924"
+        },
+        {
+          "headline": "Bengals one win from AFC North crown on New Year's Eve",
+          "summary": "Cincinnati (10-5) hosts Baltimore (5-9-1) tonight, and a win clinches its first division title since 2022. The Ravens are expected to be without safeties Kyle Hamilton and Jaylinn Hawkins. The Bengals won the first meeting 35-13.",
+          "source": "AP",
+          "url": "https://wjla.com/sports/baltimore-ravens/a-new-years-eve-afc-north-clincher-on-the-line-as-the-bengals-host-the-ravens-12-30-2026"
+        },
+        {
+          "headline": "Saints shut down Tyler Shough, hand the job to Spencer Rattler",
+          "summary": "New Orleans put Shough on IR Wednesday with an AC joint injury in his throwing shoulder. Rattler starts the last two games, at Atlanta and vs. Tampa Bay. Kellen Moore says Shough is still the starter when healthy, though Moore's own future gets decided after the season.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/12/saints-place-qb-tyler-shough-on-ir"
+        },
+        {
+          "headline": "Giants QB room thins: Dart 'not close' to returning",
+          "summary": "John Harbaugh said Jaxson Dart, who had knee surgery in September, is \"not close.\" With McCarthy's thumb broken, Jameis Winston and Jake Haener are the only healthy QBs. Harbaugh expects to add a passer but said he hasn't talked to Aaron Rodgers.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/12/giants-qb-jaxson-dart-not-close-to-returning"
+        },
+        {
+          "headline": "Rams backup QB Stetson Bennett suspended two games",
+          "summary": "The NFL suspended Bennett under its performance-enhancing substances policy, ending his regular season. Sean McVay called it \"an honest mistake\" from a medicine mix-up. Rookie Ty Simpson moves up to back up Matthew Stafford.",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-suspends-rams-backup-qb-stetson-bennett-two-games"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Cardinals fired GM Monti Ossenfort; no interim named",
+          "url": "https://abcnews.com/Sports/wireStory/cardinals-fire-gm-monti-ossenfort-after-dismal-4-139241924"
+        },
+        {
+          "text": "Saints placed QB Tyler Shough (shoulder) on IR",
+          "url": "https://www.profootballrumors.com/2026/12/saints-place-qb-tyler-shough-on-ir"
+        },
+        {
+          "text": "NFL suspended Rams QB Stetson Bennett two games (PED policy)",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-suspends-rams-backup-qb-stetson-bennett-two-games"
+        },
+        {
+          "text": "Falcons signed QB Daniel Jones to the active roster",
+          "url": "https://www.profootballrumors.com/2026/12/giants-qb-jaxson-dart-not-close-to-returning"
+        },
+        {
+          "text": "Giants designated CB Greg Newsome to return from IR",
+          "url": "https://www.profootballrumors.com/2026/12/giants-designate-greg-newsome-to-return-from-ir"
+        },
+        {
+          "text": "Packers activated OLB Collin Oliver from IR, placed G Aaron Banks on IR, signed LB Curtis Jacobs from the practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-30-26"
+        },
+        {
+          "text": "49ers placed DE Romello Height on IR; signed DT Ogbonnia Okoronkwo from the practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-30-26"
+        },
+        {
+          "text": "Cardinals placed C Jon Gaines II on IR; signed DT Damonic Williams from the practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-30-26"
+        },
+        {
+          "text": "Bengals signed CB Jalen Davis from the practice squad, waived WR Mitchell Tinsley",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-30-26"
+        },
+        {
+          "text": "Dolphins signed CB Tyrique Stevenson from the practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-30-26"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "The Warriors win a one-pointer over Houston with Anthony Davis watching from a suite; his debut is eyed for Saturday.",
+      "stories": [
+        {
+          "headline": "Warriors edge Rockets 106-105 with Davis in the building",
+          "summary": "Brandin Podziemski scored 26 with six 3s before leaving with a left hip issue, and Brandon Williams' three-point play with 5:57 left put Golden State ahead for good. Curry missed a second straight game with a right knee bone bruise. Davis watched from a suite while his trade waits to go through.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910225"
+        },
+        {
+          "headline": "Davis trade still not official; Warriors eye Saturday debut",
+          "summary": "The deal may not close until Thursday night because Washington has to cut its roster to 15. If it does, Davis practices Friday and debuts Saturday against Brooklyn. Steve Kerr said there's a \"possibility\" Curry returns then too.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50927071/warriors-expect-anthony-davis-make-debut-saturday-vs-nets"
+        },
+        {
+          "headline": "Booker, Bridges sink LeBron-less 76ers",
+          "summary": "Devin Booker scored 36 and Miles Bridges had a season-high 33 as Phoenix won 123-117. LeBron James sat on his 42nd birthday to rest his back, and Joel Embiid (ankle) was out. The Suns have won seven of nine.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910223"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Pelicans",
+          "awayScore": 97,
+          "home": "Pistons",
+          "homeScore": 115,
+          "note": ""
+        },
+        {
+          "away": "Wizards",
+          "awayScore": 100,
+          "home": "Raptors",
+          "homeScore": 113,
+          "note": ""
+        },
+        {
+          "away": "Celtics",
+          "awayScore": 115,
+          "home": "Bulls",
+          "homeScore": 100,
+          "note": ""
+        },
+        {
+          "away": "76ers",
+          "awayScore": 117,
+          "home": "Suns",
+          "homeScore": 123,
+          "note": ""
+        },
+        {
+          "away": "Knicks",
+          "awayScore": 115,
+          "home": "Jazz",
+          "homeScore": 111,
+          "note": "Close"
+        },
+        {
+          "away": "Rockets",
+          "awayScore": 105,
+          "home": "Warriors",
+          "homeScore": 106,
+          "note": "Upset"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Devin Booker",
+          "team": "Suns",
+          "line": "36 PTS · 1 REB · 6 AST · 11-20 FG",
+          "note": "Scored 20 in the first quarter and hit the clinching 3 with 18 seconds left."
+        },
+        {
+          "name": "Miles Bridges",
+          "team": "Suns",
+          "line": "33 PTS · 6 REB · 6 AST · 11-14 FG",
+          "note": "A season high, with six 3s on eight tries."
+        },
+        {
+          "name": "RJ Barrett",
+          "team": "Raptors",
+          "line": "35 PTS · 5 REB · 6 AST · 12-20 FG",
+          "note": "Led Toronto past Washington 113-100."
+        }
+      ],
+      "moves": []
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Tampa Bay suspends Kucherov until it can trade him, Panarin reaches 1,000 points, and the Winter Classic is tonight.",
+      "stories": [
+        {
+          "headline": "Lightning suspend Kucherov, will trade him",
+          "summary": "Tampa Bay suspended Nikita Kucherov without pay Wednesday and told him to stay away until \"a suitable trade can be arranged.\" GM Julien BriseBois said his \"recent behavior has fallen short\" of team standards, a day after an awkward bench moment with Jon Cooper. Kucherov, 33, has 42 points in 33 games and is in the final year of his deal; his agent says he has permission to talk to other teams.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/nikita-kucherov-suspended-by-tampa-bay-lightning"
+        },
+        {
+          "headline": "Panarin hits 1,000 points as Kings hand Gallant his first Leafs loss",
+          "summary": "Artemi Panarin set up Alex Laferriere's goal for his 1,000th NHL point, the 105th player to get there. Joel Armia won it 3-2 in the third, the Kings' fourth straight win. Toronto was on the second night of a back-to-back, and Sergei Bobrovsky is 0-12-1 in his past 13.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/toronto-maple-leafs-los-angeles-kings-game-recap-december-30-2026"
+        },
+        {
+          "headline": "McDavid's point streak reaches 18 as Oilers win in Boston",
+          "summary": "Connor McDavid had two assists in a 4-1 win and has 34 points during the streak. He reached 60 assists in 42 games, the fastest since Mario Lemieux. Devon Levi made 27 saves for his 20th win, the fastest any Oilers goalie has gotten there.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/edmonton-oilers-boston-bruins-game-recap-december-30-2026"
+        },
+        {
+          "headline": "Panthers rally, beat Sabres in six-round shootout",
+          "summary": "A Florida defenseman scored on a penalty shot 23 seconds in, and the Panthers came back from 3-1 down. Matthew Tkachuk won it in the sixth round. Buffalo has lost two straight since its seven-game win streak ended.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/buffalo-sabres-florida-panthers-game-recap-december-30-2026"
+        },
+        {
+          "headline": "Winter Classic is tonight in Salt Lake City",
+          "summary": "The Mammoth host the Avalanche at Rice-Eccles Stadium on New Year's Eve, not Jan. 1. Gary Bettman said it would start late afternoon or early evening, prime time in the East.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/utah-mammoth-colorado-avalanche-2027-winter-classic-set-for-new-years-eve"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Capitals",
+          "awayScore": 4,
+          "home": "Islanders",
+          "homeScore": 2,
+          "note": ""
+        },
+        {
+          "away": "Sabres",
+          "awayScore": 3,
+          "home": "Panthers",
+          "homeScore": 4,
+          "note": "SO"
+        },
+        {
+          "away": "Oilers",
+          "awayScore": 4,
+          "home": "Bruins",
+          "homeScore": 1,
+          "note": ""
+        },
+        {
+          "away": "Kraken",
+          "awayScore": 1,
+          "home": "Canucks",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Maple Leafs",
+          "awayScore": 2,
+          "home": "Kings",
+          "homeScore": 3,
+          "note": "Close"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Pierre-Luc Dubois",
+          "team": "Capitals",
+          "line": "2 G · 1 A",
+          "note": "Scored the power-play go-ahead goal as Washington came back from 2-0 down for its fourth straight win."
+        },
+        {
+          "name": "Connor McDavid",
+          "team": "Oilers",
+          "line": "0 G · 2 A",
+          "note": "Stretched his point streak to 18 games."
+        },
+        {
+          "name": "Devon Levi",
+          "team": "Oilers",
+          "line": "27 SV",
+          "note": "Became the fastest Oilers goalie to 20 wins in a season."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Lightning suspended F Nikita Kucherov without pay until he is traded",
+          "url": "https://www.nhl.com/news/nikita-kucherov-suspended-by-tampa-bay-lightning"
+        },
+        {
+          "text": "Oilers F Max Jones cleared waivers, assigned to AHL Bakersfield",
+          "url": "https://www.yardbarker.com/nhl/articles/nhl_notebook_lightning_suspend_kucherov_until_a_suitable_trade_can_be_arranged_oilers_max_jones_clears_waivers/s1_15245_44779658"
+        },
+        {
+          "text": "Avalanche placed G Mackenzie Blackwood on IR, activated D Josh Manson from LTIR",
+          "url": "https://www.espn.com/nhl/transactions"
+        },
+        {
+          "text": "Lightning placed Yanni Gourde and Sam O'Reilly on IR; recalled Jakob Pelletier and Nick Abruzzese",
+          "url": "https://www.espn.com/nhl/transactions"
+        },
+        {
+          "text": "Red Wings placed F Viktor Arvidsson on IR, recalled Dylan James",
+          "url": "https://www.prohockeyrumors.com/2026/12/red-wings-recall-dylan-james-place-viktor-arvidsson-on-ir.html"
+        },
+        {
+          "text": "Sabres F Josh Norris out at least a month (lower body)",
+          "url": "https://www.prohockeyrumors.com/2026/12/sabres-josh-norris-to-miss-at-least-a-month.html"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Lockout on, talks on holiday break",
+      "stories": [
+        {
+          "headline": "Feb. 1 looms in the lockout: a court deadline and a bonus offer",
+          "summary": "The MLBPA has until early February to answer MLB's federal suit asking a court to declare the lockout legal. Feb. 1 is also when MLB's offered $285,000-per-player ratification bonus expires. Talks are on holiday break, with the sides far apart over the league's push for a salary cap.",
+          "source": "Front Office Sports",
+          "url": "https://frontofficesports.com/article/mlb-lockout-a-legal-deadline-and-300m-in-potential-bonuses-loom/"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Yankees agreed to a minor league deal with 1B Tyler Austin",
+          "url": "https://www.mlbtraderumors.com/2026/12/yankees-to-sign-tyler-austin-to-minor-league-deal.html"
+        },
+        {
+          "text": "Phillies re-signed RHP Casey Lawrence to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/phillies-re-sign-casey-lawrence-to-minor-league-deal.html"
+        },
+        {
+          "text": "White Sox named Nick Otte director of pitching",
+          "url": "https://www.mlbtraderumors.com/2026/12/white-sox-to-add-nick-otte-to-coaching-staff.html"
+        },
+        {
+          "text": "Astros hired Daniel Robertson to manage Triple-A Sugar Land",
+          "url": "https://www.mlbtraderumors.com/2026/12/astros-to-hire-daniel-robertson-as-minor-league-manager.html"
+        }
+      ]
+    }
+  ]
+}

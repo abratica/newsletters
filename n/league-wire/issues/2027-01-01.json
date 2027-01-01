@@ -1,0 +1,406 @@
+{
+  "date": "2027-01-01",
+  "headline": "Bengals beat Ravens 37-30 in OT to clinch the AFC North",
+  "ticker": [
+    "Bengals 37, Ravens 30 (OT)",
+    "Mammoth win Winter Classic",
+    "Davis trade official",
+    "Ovechkin 6 shy of Gretzky",
+    "Spurs 115, Hornets 93"
+  ],
+  "top": [
+    {
+      "league": "nfl",
+      "headline": "Bengals beat Ravens 37-30 in OT to clinch the AFC North",
+      "summary": "Joe Burrow threw for 410 yards and four touchdowns, the last an 8-yarder to Andrei Iosivas in overtime, and Ja'Marr Chase had 12 catches for 185 yards and three scores. Baltimore's shot at a winning field goal in regulation died when Jacoby Brissett fumbled a snap with 53 seconds left. At 11-5, Cincinnati has its first division title and playoff berth since 2022.",
+      "source": "ESPN (AP)",
+      "url": "https://www.espn.com.au/nfl/recap?gameId=401873156"
+    },
+    {
+      "league": "nhl",
+      "headline": "Mammoth steal the Winter Classic in the final minute",
+      "summary": "Utah trailed 1-0 until MacKenzie Weegar tied it at 14:55 of the third, then Vincent Trocheck tipped home the winner with 44 seconds left before 50,034 at Rice-Eccles Stadium. It was Utah's first outdoor game. Colorado fell to 1-3-0 outdoors and has never won one with fans in the stands.",
+      "source": "NHL.com",
+      "url": "https://www.nhl.com/news/topic/winter-classic/colorado-avalanche-utah-mammoth-nhl-winter-classic-game-recap-december-31-2026"
+    },
+    {
+      "league": "nba",
+      "headline": "Davis trade is official; Wizards cut two, will buy out Porzingis",
+      "summary": "The Warriors and Wizards finalized the Anthony Davis deal Thursday, with Washington waiving Anthony Gill and Tristan Vukcevic to make room. The Wizards are expected to buy out Kristaps Porzingis and are letting Draymond Green stay away while they look for a trade. Davis is expected to practice Friday and debut Saturday against Brooklyn.",
+      "source": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "The Bengals clinch the AFC North in overtime, the Falcons cut James Pearce Jr., and McCaffrey is expected to miss Week 17.",
+      "stories": [
+        {
+          "headline": "Bengals beat Ravens 37-30 in OT to clinch the AFC North",
+          "summary": "Joe Burrow threw for 410 yards and four touchdowns, the last an 8-yarder to Andrei Iosivas in overtime, and Ja'Marr Chase had 12 catches for 185 yards and three scores. Baltimore's shot at a winning field goal in regulation died when Jacoby Brissett fumbled a snap with 53 seconds left. At 11-5, Cincinnati has its first division title and playoff berth since 2022.",
+          "source": "ESPN (AP)",
+          "url": "https://www.espn.com.au/nfl/recap?gameId=401873156"
+        },
+        {
+          "headline": "Falcons cut James Pearce Jr. after fight with Za'Darius Smith",
+          "summary": "Atlanta waived the second-year edge rusher after his second altercation with teammate Za'Darius Smith, who said it started when Pearce tried to fight a position coach over playing time. Pearce led all rookies with 10.5 sacks last season. The Falcons are now thin on the edge for the final two weeks.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/12/falcons-to-waive-olb-james-pearce-jr"
+        },
+        {
+          "headline": "McCaffrey expected to miss Week 17 with a kidney issue",
+          "summary": "Christian McCaffrey missed Thursday's practice and is undergoing tests, per NFL Network's Ian Rapoport. The 13-2 49ers, chasing the NFC's top seed, are also expected to be without WRs Mike Evans and Deebo Samuel against the Eagles. Rookie Kaelon Black would lead the backfield.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/12/christian-mccaffrey-expected-to-miss-week-17-with-kidney-issue"
+        },
+        {
+          "headline": "Vikings waive Carson Wentz; Giants may kick the tires",
+          "summary": "Minnesota waived Wentz on Thursday, and the Giants, down J.J. McCarthy to a fractured thumb, will at least discuss adding him, per the New York Post. Wentz has a link to Giants OC Matt Nagy from 2024 in Kansas City. The 8-6-1 Giants lead the NFC East with two games left.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2026/12/giants-to-consider-adding-carson-wentz"
+        },
+        {
+          "headline": "Week 17 stakes: Bears-Lions for the North, Bills eye the AFC's top seed",
+          "summary": "Barring a tie, Bears-Lions decides the NFC North. The Bills clinch the bye and home-field advantage with a win or tie against Miami, or a Jaguars loss or tie. The Rams, Commanders, Browns and Packers could all be eliminated this weekend.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/nfl-week-17-playoff-scenarios-bengals-clinch-afc-north-bills-can-lock-down-afcs-no-1-seed-browns-in-must-win-mode-045037876.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Ravens",
+          "awayScore": 30,
+          "home": "Bengals",
+          "homeScore": 37,
+          "note": "OT"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Falcons waived OLB James Pearce Jr. following a fight with teammate Za'Darius Smith",
+          "url": "https://www.profootballrumors.com/2026/12/falcons-to-waive-olb-james-pearce-jr"
+        },
+        {
+          "text": "Vikings waived QB Carson Wentz",
+          "url": "https://www.profootballrumors.com/2026/12/giants-to-consider-adding-carson-wentz"
+        },
+        {
+          "text": "Colts placed LT Bernhard Raimann (hip) on season-ending IR",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-31-26"
+        },
+        {
+          "text": "Cowboys placed WR Jonathan Mingo, CB Shavon Revel and TE Luke Schoonmaker on IR; signed DT Tommy Dunn and TE Michael Trigg from the practice squad",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-31-26"
+        },
+        {
+          "text": "Eagles signed WR Emmanuel Henderson off the Seahawks' practice squad; placed S Marcus Epps on IR",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-31-26"
+        },
+        {
+          "text": "Broncos waived S Taylor Rapp",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-31-26"
+        },
+        {
+          "text": "Jaguars waived S Kaevon Merriweather",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-31-26"
+        },
+        {
+          "text": "Steelers CB Donte Kent reverted to season-ending IR",
+          "url": "https://www.profootballrumors.com/2026/12/minor-nfl-transactions-12-31-26"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "The Anthony Davis trade is official, Podziemski is out two weeks, and the Spurs hit 30-6.",
+      "stories": [
+        {
+          "headline": "Davis trade is official; Wizards cut two, will buy out Porzingis",
+          "summary": "The Warriors and Wizards finalized the Anthony Davis deal Thursday, with Washington waiving Anthony Gill and Tristan Vukcevic to make room. The Wizards are expected to buy out Kristaps Porzingis and are letting Draymond Green stay away while they look for a trade. Davis is expected to practice Friday and debut Saturday against Brooklyn.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html"
+        },
+        {
+          "headline": "Podziemski out at least two weeks with oblique strain",
+          "summary": "Brandin Podziemski, who scored 26 in Wednesday's one-point win over Houston before leaving, has a strained oblique, per ESPN. He had been averaging a career-best 17.3 points. Golden State gets Davis just as its backcourt thins out, with De'Anthony Melton out and Gary Payton II dealing with knee swelling.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/brandin-podziemski-to-undergo-mri-on-hip.html"
+        },
+        {
+          "headline": "Knicks fall to .500 in Phoenix as Dillon Brooks talk surfaces",
+          "summary": "Devin Booker had 37 points and 9 assists in a 121-102 Suns win that left the Knicks 17-17, wasting 24 and 20 from Karl-Anthony Towns. Before tipoff, Chris Haynes reported Brooks is on New York's trade board, though the teams haven't talked. Brooks can't be traded until Feb. 8.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/knicks-eyeing-suns-dillon-brooks.html"
+        },
+        {
+          "headline": "Spurs pull away in Charlotte, move to 30-6",
+          "summary": "San Antonio outscored Charlotte 60-35 after halftime in a 115-93 win. Victor Wembanyama had 31 points, 13 rebounds and 4 blocks, and Stephon Castle added 28 points and 14 assists. The Spurs are 17-2 on the road.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/boxscore/_/gameId/401910226"
+        },
+        {
+          "headline": "Kushner, Iger sign formal deal to buy the Lakers",
+          "summary": "Joshua Kushner and Bob Iger signed a purchase agreement for the Lakers, more than four months after agreeing to terms with Mark Walter. ESPN reports the full $12.5 billion; The Athletic hears it will land closer to $12.2 billion. The sale still needs Board of Governors approval and is expected to close in early 2027.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/kushner-iger-sign-purchase-agreement-to-buy-lakers.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Spurs",
+          "awayScore": 115,
+          "home": "Hornets",
+          "homeScore": 93,
+          "note": ""
+        },
+        {
+          "away": "Bucks",
+          "awayScore": 111,
+          "home": "Hawks",
+          "homeScore": 128,
+          "note": ""
+        },
+        {
+          "away": "Clippers",
+          "awayScore": 123,
+          "home": "Cavaliers",
+          "homeScore": 135,
+          "note": ""
+        },
+        {
+          "away": "Magic",
+          "awayScore": 135,
+          "home": "Pacers",
+          "homeScore": 110,
+          "note": ""
+        },
+        {
+          "away": "Nuggets",
+          "awayScore": 123,
+          "home": "Timberwolves",
+          "homeScore": 114,
+          "note": ""
+        },
+        {
+          "away": "Nets",
+          "awayScore": 129,
+          "home": "Kings",
+          "homeScore": 105,
+          "note": ""
+        },
+        {
+          "away": "Lakers",
+          "awayScore": 116,
+          "home": "Pelicans",
+          "homeScore": 111,
+          "note": "Close"
+        },
+        {
+          "away": "Heat",
+          "awayScore": 109,
+          "home": "Thunder",
+          "homeScore": 114,
+          "note": "Close"
+        },
+        {
+          "away": "Knicks",
+          "awayScore": 102,
+          "home": "Suns",
+          "homeScore": 121,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Donovan Mitchell",
+          "team": "Cavaliers",
+          "line": "42 PTS · 3 REB · 9 AST · 16-26 FG",
+          "note": "Carried Cleveland past the Clippers 135-123 and went 7-for-7 at the line."
+        },
+        {
+          "name": "Luka Doncic",
+          "team": "Lakers",
+          "line": "36 PTS · 8 REB · 11 AST",
+          "note": "The Lakers held off New Orleans 116-111 to go 26-8; Austin Reaves added 33."
+        },
+        {
+          "name": "Victor Wembanyama",
+          "team": "Spurs",
+          "line": "31 PTS · 13 REB · 4 BLK · 12-22 FG",
+          "note": "Did it in 28 minutes in a 115-93 rout at Charlotte."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Warriors-Wizards trade official: Anthony Davis to Golden State for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first; Washington waived Anthony Gill and Tristan Vukcevic",
+          "url": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html"
+        },
+        {
+          "text": "Wizards to buy out Kristaps Porzingis; Draymond Green excused from the team while Washington seeks a trade",
+          "url": "https://www.hoopsrumors.com/2026/12/wizards-to-buy-out-porzingis-green-away-from-team.html"
+        },
+        {
+          "text": "Warriors will retire Draymond Green's No. 23, owner Joe Lacob said",
+          "url": "https://www.hoopsrumors.com/2026/12/warriors-to-retire-draymond-greens-no-23-jersey.html"
+        },
+        {
+          "text": "Warriors G Brandin Podziemski (oblique) out at least two weeks",
+          "url": "https://www.hoopsrumors.com/2026/12/brandin-podziemski-to-undergo-mri-on-hip.html"
+        },
+        {
+          "text": "Pacers G Quenton Jackson diagnosed with a blood clot in his left calf",
+          "url": "https://www.hoopsrumors.com/2026/12/pacers-quenton-jackson-has-blood-clot-in-calf.html"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "Utah wins the Winter Classic with 44 seconds left, Ovechkin is six shy of Gretzky, and the Lightning lose a sixth straight.",
+      "stories": [
+        {
+          "headline": "Mammoth steal the Winter Classic in the final minute",
+          "summary": "Utah trailed 1-0 until MacKenzie Weegar tied it at 14:55 of the third, then Vincent Trocheck tipped home the winner with 44 seconds left before 50,034 at Rice-Eccles Stadium. It was Utah's first outdoor game. Colorado fell to 1-3-0 outdoors and has never won one with fans in the stands.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/topic/winter-classic/colorado-avalanche-utah-mammoth-nhl-winter-classic-game-recap-december-31-2026"
+        },
+        {
+          "headline": "Ovechkin closes to within six of Gretzky",
+          "summary": "Alex Ovechkin had a goal and an assist in Washington's 8-3 win at Columbus. It was his 933rd regular-season goal and 1,010th counting playoffs, six short of Wayne Gretzky's combined 1,016. The Capitals have won eight straight on the road.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/washington-capitals-columbus-blue-jackets-game-recap-december-31-2026"
+        },
+        {
+          "headline": "Lightning lose sixth straight in first game after Kucherov suspension",
+          "summary": "Montreal won 4-1 in Tampa the day after the Lightning suspended Nikita Kucherov until he's traded. Tampa Bay is 0-4-2 in its past six, outscored 25-10, and went 0-for-5 on the power play. Victor Hedman became the first Lightning player to reach 1,200 games.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/montreal-canadiens-tampa-bay-lightning-game-recap-december-31-2026"
+        },
+        {
+          "headline": "Hurricanes close a 76-win calendar year",
+          "summary": "Carolina beat Detroit 5-3 for its fourth straight win and is 31-6-3. The Hurricanes finished 2026 with 60 regular-season wins and 76 overall, including a 16-3 run to the Stanley Cup.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/carolina-hurricanes-detroit-red-wings-game-recap-december-31-2026"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Penguins",
+          "awayScore": 3,
+          "home": "Senators",
+          "homeScore": 6,
+          "note": ""
+        },
+        {
+          "away": "Hurricanes",
+          "awayScore": 5,
+          "home": "Red Wings",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Canadiens",
+          "awayScore": 4,
+          "home": "Lightning",
+          "homeScore": 1,
+          "note": ""
+        },
+        {
+          "away": "Capitals",
+          "awayScore": 8,
+          "home": "Blue Jackets",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Blues",
+          "awayScore": 4,
+          "home": "Golden Knights",
+          "homeScore": 2,
+          "note": ""
+        },
+        {
+          "away": "Avalanche",
+          "awayScore": 1,
+          "home": "Mammoth",
+          "homeScore": 2,
+          "note": "Close"
+        },
+        {
+          "away": "Jets",
+          "awayScore": 2,
+          "home": "Flames",
+          "homeScore": 5,
+          "note": ""
+        },
+        {
+          "away": "Rangers",
+          "awayScore": 5,
+          "home": "Stars",
+          "homeScore": 4,
+          "note": "Close"
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Dylan Strome",
+          "team": "Capitals",
+          "line": "2 G · 1 A",
+          "note": "Picked up his 300th career assist on Ovechkin's goal in the 8-3 rout."
+        },
+        {
+          "name": "MacKenzie Weegar",
+          "team": "Mammoth",
+          "line": "1 G · 1 A",
+          "note": "Scored the franchise's first outdoor goal to tie the Winter Classic, then took the shot Trocheck tipped in."
+        },
+        {
+          "name": "Mikael Backlund",
+          "team": "Flames",
+          "line": "2 G · 1 A",
+          "note": "Led a 5-2 win over Winnipeg, Calgary's third straight at home."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Golden Knights recalled F Tanner Laczynski and F Alexander Holtz from AHL Henderson",
+          "url": "https://www.nhl.com/news/st-louis-blues-vegas-golden-knights-game-recap-december-31-2026"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Lockout on, minor league deals only",
+      "stories": [
+        {
+          "headline": "Cubs' Hiromi Itoh heads to Japan for camp as lockout drags",
+          "summary": "Itoh, who signed a one-year, $8MM deal with Chicago in November, plans to join his old Nippon-Ham Fighters at their spring camp in Okinawa, per Forbes. MLB isn't barring players from working out with foreign teams during the lockout. It's a small sign players are preparing for a delayed MLB spring.",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/12/the-opener-itoh-perez-ramos.html"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Braves signed RHP Robinson Pina to a minor league deal",
+          "url": "https://www.mlbtraderumors.com/2026/12/braves-sign-robinson-pina-to-minor-league-deal.html"
+        },
+        {
+          "text": "Blue Jays agreed to a minor league deal with RHP Guillo Zuniga, pending a physical",
+          "url": "https://www.mlbtraderumors.com/2026/12/blue-jays-to-sign-guillo-zuniga-to-minor-league-deal.html"
+        },
+        {
+          "text": "RHP Jake Woodford signed a one-year deal with the KBO's NC Dinos",
+          "url": "https://www.mlbtraderumors.com/2026/12/kbo-leagues-nc-dinos-sign-jake-woodford.html"
+        }
+      ]
+    }
+  ]
+}

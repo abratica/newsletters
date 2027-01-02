@@ -1,10 +1,10 @@
 {
-  "date": "2027-01-01",
-  "weekendNote": "New Year's weekend",
+  "date": "2027-01-02",
+  "weekendNote": "First weekend of 2027",
   "events": [
     {
       "name": "Holiday Kingdom in Downtown (last days)",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "endDate": "2027-01-02",
       "time": "7 AM–10 PM",
       "startTime": "07:00",
@@ -22,840 +22,6 @@
       "linkLabel": "Info",
       "id": "2026-12-20-holiday-kingdom-in-downtown-last-days",
       "added": "2026-12-20"
-    },
-    {
-      "name": "L Street Brownies New Year's Day Polar Plunge",
-      "date": "2027-01-01",
-      "time": "9 AM",
-      "startTime": "09:00",
-      "venue": "M Street Beach, 1663 Columbia Rd",
-      "area": "South Boston",
-      "price": "Free",
-      "free": true,
-      "note": "Costumes encouraged; bring a towel if you swim.",
-      "tags": [
-        "outdoors"
-      ],
-      "why": "America's oldest polar bear club has plunged into Dorchester Bay every New Year's Day since 1904. Free to watch or join.",
-      "url": "https://www.bostoncentral.com/events/seasonalfun/p91053.php",
-      "linkLabel": "Info",
-      "id": "2027-01-01-l-street-brownies-new-year-s-day-polar-plunge",
-      "added": "2026-12-25"
-    },
-    {
-      "name": "The Art of Banksy",
-      "date": "2027-01-01",
-      "endDate": "2027-01-03",
-      "time": "10 AM–6 PM",
-      "startTime": "10:00",
-      "endTime": "18:00",
-      "venue": "Saunders Castle at Park Plaza, 130 Columbus Ave",
-      "area": "Boston",
-      "price": "From $34.50",
-      "note": "Unauthorized exhibit; not curated by Banksy",
-      "tags": [],
-      "why": "More than 150 Banksy works from private collections, including Flower Thrower and Girl with Balloon.",
-      "url": "https://feverup.com/m/833937",
-      "linkLabel": "Tickets",
-      "id": "2026-11-21-the-art-of-banksy",
-      "added": "2026-11-21"
-    },
-    {
-      "name": "First Day Hike at Walden Pond",
-      "date": "2027-01-01",
-      "time": "10 AM",
-      "startTime": "10:00",
-      "endTime": "14:00",
-      "venue": "Walden Pond State Reservation",
-      "area": "Concord",
-      "price": "Free",
-      "free": true,
-      "tags": [
-        "outdoors"
-      ],
-      "why": "New Year's Day hike that includes a walk to the site of Thoreau's house.",
-      "url": "https://secretboston.co/event/first-day-hike-at-walden-pond/",
-      "linkLabel": "Info",
-      "id": "2027-01-01-first-day-hike-at-walden-pond",
-      "added": "2026-12-31"
-    },
-    {
-      "name": "The Rink at the Tall Ship",
-      "date": "2027-01-01",
-      "endDate": "2027-02-28",
-      "time": "From 11 AM",
-      "startTime": "11:00",
-      "venue": "The Tall Ship",
-      "area": "Boston",
-      "tags": [
-        "outdoors",
-        "food"
-      ],
-      "why": "Waterfront skating with ice bumper cars and chalet lounges; opens Black Friday.",
-      "url": "https://do617.com/events/2026/11/27/the-rink-1795522201",
-      "linkLabel": "Info",
-      "id": "2026-11-27-the-rink-at-the-tall-ship",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "2027-01-01-gin-juice-nyd-brunch",
-      "name": "Gin & Juice New Year's Day Brunch",
-      "date": "2027-01-01",
-      "time": "11 AM",
-      "startTime": "11:00",
-      "venue": "Eastern Standard, 775 Beacon St",
-      "area": "Kenmore Square, Boston",
-      "tags": [
-        "food",
-        "djs"
-      ],
-      "why": "Eastern Standard's yearly New Year's Day brunch, with Jackson Cannon's gin cocktails, a full brunch menu and a live DJ.",
-      "url": "https://do617.com/events/2027/1/1/gin-juice-new-years-day-brunch-tickets",
-      "linkLabel": "Info",
-      "added": "2026-12-28",
-      "pick": true
-    },
-    {
-      "id": "2027-01-01-club-cafe-nyd-brunch-lynda-damour",
-      "name": "New Year's Day Brunch with Lynda D'Amour at Club Café",
-      "date": "2027-01-01",
-      "time": "11 AM–3 PM",
-      "startTime": "11:00",
-      "endTime": "15:00",
-      "venue": "Club Café, 209 Columbus Ave",
-      "area": "South End",
-      "tags": [
-        "food",
-        "music"
-      ],
-      "note": "No cover",
-      "why": "Brunch and mimosas with live cabaret in the Napoleon Room.",
-      "url": "https://secretboston.co/event/new-years-day-brunch-with-lynda-damour-at-club-cafe/",
-      "linkLabel": "Info",
-      "added": "2026-12-12"
-    },
-    {
-      "id": "2027-01-01-pulse-new-years-day-brunch",
-      "name": "Pulse: New Year's Day Brunch",
-      "date": "2027-01-01",
-      "time": "11 AM–6:30 PM",
-      "startTime": "11:00",
-      "endTime": "18:30",
-      "venue": "65 Causeway St",
-      "area": "Boston (West End)",
-      "note": "21+; Ten Productions / Greg Schneider",
-      "tags": [
-        "djs",
-        "food"
-      ],
-      "why": "An all-afternoon New Year's Day brunch dance party, the brunch-into-DJ format.",
-      "url": "https://posh.vip/e/pulse-new-years-day-brunch",
-      "linkLabel": "Tickets",
-      "added": "2026-12-21"
-    },
-    {
-      "name": "First Day Hike at Blue Hills Reservation",
-      "date": "2027-01-01",
-      "time": "11 AM–1 PM",
-      "startTime": "11:00",
-      "endTime": "13:00",
-      "venue": "Houghton's Pond, Blue Hills Reservation, 840 Hillside St",
-      "area": "Milton",
-      "price": "Free",
-      "free": true,
-      "note": "Some DCR sites need registration; hikes can be cancelled for snow or ice",
-      "tags": [
-        "outdoors"
-      ],
-      "why": "The state's free New Year's Day hike starts with a Mass Audubon live wildlife demo, then 1- or 2-hour guided treks, with hot chocolate after at most sites.",
-      "url": "https://www.mass.gov/news/healey-driscoll-administration-encourages-residents-and-visitors-to-step-into-2027-with-first-day-hikes-at-parks-across-massachusetts",
-      "linkLabel": "Info",
-      "id": "2027-01-01-first-day-hike-at-blue-hills-reservation",
-      "added": "2026-12-29"
-    },
-    {
-      "id": "2027-01-01-seafarers-island-holiday-boat-trip",
-      "name": "Seafarers' Island Holiday: New Year's Day Boat Trip",
-      "date": "2027-01-01",
-      "time": "11:30 AM–4:30 PM",
-      "startTime": "11:30",
-      "endTime": "16:30",
-      "venue": "Departs Rowes Wharf to Cathleen Stone Island",
-      "area": "Boston Harbor",
-      "tags": [
-        "outdoors"
-      ],
-      "note": "Bring a picnic; no food sold",
-      "why": "A New Year's Day boat out to the harbor island's meadows, beaches and salt marsh.",
-      "url": "https://secretboston.co/event/seafarers-island-holiday-fbhi-new-years-day-boat-trip/",
-      "linkLabel": "Info",
-      "added": "2026-12-12"
-    },
-    {
-      "name": "Sanctuary of Unquiet: The Feminine Divine",
-      "date": "2027-01-01",
-      "endDate": "2027-01-08",
-      "time": "12–6 PM",
-      "startTime": "12:00",
-      "endTime": "18:00",
-      "venue": "Mosesian Center for the Arts, 321 Arsenal St",
-      "area": "Watertown",
-      "tags": [],
-      "why": "An immersive installation exploring power, silence and voice, running alongside the exhibition Tan Vatan (Body and Homeland).",
-      "url": "https://www.mosesianarts.org/events/sanctuary-of-unquiet/",
-      "linkLabel": "Info",
-      "id": "2026-12-08-sanctuary-of-unquiet-the-feminine-divine",
-      "added": "2026-12-08"
-    },
-    {
-      "name": "Winter Oasis at View Boston",
-      "date": "2027-01-01",
-      "endDate": "2027-02-28",
-      "time": "12–10 PM",
-      "startTime": "12:00",
-      "endTime": "22:00",
-      "venue": "Stratus bar, View Boston (Prudential Tower)",
-      "area": "Boston",
-      "price": "$34",
-      "note": "Seating first come, first served",
-      "tags": [
-        "food"
-      ],
-      "why": "The bar atop the Pru is decked in icicles and lights, with holiday cocktails, small bites and city views.",
-      "url": "https://do617.com/events/2026/11/21/winter-oasis-at-view-boston-tickets",
-      "linkLabel": "Info",
-      "id": "2026-11-21-winter-oasis-at-view-boston",
-      "added": "2026-11-26"
-    },
-    {
-      "name": "251st Flag Raising at Prospect Hill",
-      "date": "2027-01-01",
-      "time": "12–1 PM (procession from City Hall 11:30 AM)",
-      "startTime": "12:00",
-      "endTime": "13:00",
-      "venue": "Prospect Hill",
-      "area": "Somerville",
-      "note": "Complimentary hot drinks",
-      "tags": [
-        "somerville",
-        "outdoors"
-      ],
-      "why": "New Year's Day ceremony marking the raising of the nation's first official flag, with historic tunes and reenactors.",
-      "url": "https://www.somervillemuseum.org/calendar-events/251st-flag-raising-at-prospect-hill",
-      "linkLabel": "Info",
-      "id": "2027-01-01-251st-flag-raising-at-prospect-hill",
-      "added": "2026-12-07"
-    },
-    {
-      "id": "2027-01-01-brattle-marx-brothers-marathon",
-      "name": "New Year's Day Marx Brothers Marathon",
-      "date": "2027-01-01",
-      "time": "12:45 PM",
-      "startTime": "12:45",
-      "venue": "Brattle Theatre, 40 Brattle St",
-      "area": "Cambridge",
-      "tags": [
-        "film"
-      ],
-      "note": "Animal Crackers 12:45, Duck Soup 3:00, A Night at the Opera 4:45, A Night in Casablanca 7:00",
-      "why": "Four Marx Brothers comedies back to back on New Year's Day.",
-      "url": "https://brattlefilm.org/coming-soon/",
-      "linkLabel": "Info",
-      "added": "2026-12-12",
-      "pick": true
-    },
-    {
-      "id": "2027-01-01-porter-square-books-nyd-sale",
-      "name": "Porter Square Books New Year's Day Sale",
-      "date": "2027-01-01",
-      "time": "1–5 PM",
-      "startTime": "13:00",
-      "endTime": "17:00",
-      "venue": "Porter Square Books (Cambridge and Boston Edition)",
-      "area": "Cambridge",
-      "price": "Free to attend",
-      "free": true,
-      "note": "20% off most items",
-      "tags": [],
-      "why": "A low-key free New Year's Day outing: 20% off most books at both stores.",
-      "url": "https://artsfuse.org/339209/coming-attractions-december-20-through-january-4-what-will-light-your-fire/",
-      "linkLabel": "Info",
-      "added": "2026-12-30"
-    },
-    {
-      "name": "Blitzen's at The Last Hurrah",
-      "date": "2027-01-01",
-      "endDate": "2027-01-11",
-      "time": "4 PM–midnight",
-      "startTime": "16:00",
-      "endTime": "23:59",
-      "venue": "The Last Hurrah, 60 School St",
-      "area": "Boston",
-      "note": "Daily",
-      "tags": [
-        "food"
-      ],
-      "why": "A holiday pop-up bar at the Omni Parker House's Last Hurrah.",
-      "url": "https://roamrecs.com/guide/best-christmas-bars-holiday-pop-ups-boston",
-      "linkLabel": "Info",
-      "id": "2026-12-08-blitzen-s-at-the-last-hurrah",
-      "added": "2026-12-08"
-    },
-    {
-      "name": "Night Lights at New England Botanic Garden",
-      "date": "2027-01-01",
-      "endDate": "2027-01-03",
-      "time": "4–10 PM",
-      "startTime": "16:00",
-      "endTime": "22:00",
-      "venue": "New England Botanic Garden at Tower Hill, Boylston",
-      "area": "Boylston",
-      "price": "$12–$29",
-      "tags": [
-        "outdoors"
-      ],
-      "why": "About half a million lights along the garden paths; open through Jan 3.",
-      "url": "https://www.thebostoncalendar.com/events/night-lights-fantastical-forest-at-new-england-botanic-garden",
-      "linkLabel": "Tickets",
-      "id": "2026-12-15-night-lights-at-new-england-botanic-garden",
-      "added": "2026-12-15"
-    },
-    {
-      "name": "ZooLights at Stone Zoo",
-      "date": "2027-01-01",
-      "endDate": "2027-01-03",
-      "time": "4–9:30 PM",
-      "startTime": "16:00",
-      "endTime": "21:30",
-      "venue": "Stone Zoo",
-      "area": "Stoneham",
-      "price": "Varies by date",
-      "note": "Nightly; closed Thanksgiving and Christmas",
-      "tags": [
-        "outdoors"
-      ],
-      "why": "The zoo's holiday light walk opens Nov 20.",
-      "url": "https://thrillzing.com/seasonal-events/zoolights-2026-stone-zoo/",
-      "linkLabel": "Info",
-      "id": "2026-11-20-zoolights-at-stone-zoo",
-      "added": "2026-11-05"
-    },
-    {
-      "id": "2027-01-01-new-years-day-experience",
-      "name": "New Years Day Experience (2 Rooms)",
-      "date": "2027-01-01",
-      "time": "4 PM",
-      "startTime": "16:00",
-      "venue": "Secret location",
-      "area": "Boston",
-      "tags": [
-        "house",
-        "djs"
-      ],
-      "why": "Two-room New Year's Day party from 4 PM with Andrés Garcil, Lufer, The Consciousness and Màrelle; daytime follow-up to the NYE Experience party.",
-      "url": "https://www.technoairlines.com/events/boston-us",
-      "linkLabel": "Info",
-      "added": "2026-12-23"
-    },
-    {
-      "name": "Winterlights at the Bradley Estate",
-      "date": "2027-01-01",
-      "endDate": "2027-01-02",
-      "time": "4:30–9 PM",
-      "startTime": "16:30",
-      "endTime": "21:00",
-      "venue": "Eleanor Cabot Bradley Estate, Canton",
-      "area": "Canton",
-      "price": "$32 adults ($25 value nights)",
-      "note": "Wed–Sun plus Dec 21–22 and 28–29; closed Dec 24–25. Timed tickets only.",
-      "tags": [
-        "outdoors"
-      ],
-      "why": "The Trustees' seasonal light walk, closing Jan 2.",
-      "url": "https://thetrustees.org/program/winterlights-massachusetts/",
-      "linkLabel": "Tickets",
-      "id": "2026-12-16-winterlights-at-the-bradley-estate",
-      "added": "2026-12-15"
-    },
-    {
-      "id": "2026-12-22-christmas-on-moore-street",
-      "name": "Christmas on Moore Street holiday light display",
-      "date": "2027-01-01",
-      "endDate": "2027-01-01",
-      "time": "5–11 PM nightly",
-      "startTime": "17:00",
-      "endTime": "23:00",
-      "venue": "35 Moore St, East Boston",
-      "area": "East Boston",
-      "price": "Free",
-      "free": true,
-      "tags": [
-        "outdoors"
-      ],
-      "why": "A family decorates its Moore Street 'castle' as a free 'Merry Grinchmas' light display, lit nightly through New Year's Day. Street parking is tight, so walk or take the T.",
-      "url": "https://www.thebostoncalendar.com/events/christmas-on-moore-street-2026-east-boston-holiday-light-display",
-      "linkLabel": "Info",
-      "added": "2026-12-22"
-    },
-    {
-      "id": "2026-12-31-boston-baroque-new-years-celebration",
-      "name": "Boston Baroque New Year's Celebration",
-      "date": "2027-01-01",
-      "endDate": "2027-01-01",
-      "time": "7:30 PM (Dec 31); 3 PM (Jan 1)",
-      "startTime": "19:30",
-      "venue": "Sanders Theatre, 45 Quincy St",
-      "area": "Cambridge",
-      "price": "$25–$125",
-      "note": "Thu Dec 31 at 7:30 PM, Fri Jan 1 at 3 PM",
-      "tags": [
-        "music"
-      ],
-      "why": "Boston Baroque's Mozart-and-Beethoven New Year's concerts at Harvard's Sanders Theatre.",
-      "url": "https://baroque.boston/new-years-celebration",
-      "linkLabel": "Tickets",
-      "added": "2026-12-22"
-    },
-    {
-      "id": "2027-01-01-no-static-aja-50th",
-      "name": "No Static: 50th Anniversary of Aja",
-      "date": "2027-01-01",
-      "endDate": "2027-01-02",
-      "time": "7:30 PM",
-      "startTime": "19:30",
-      "venue": "City Winery, 80 Beverly St",
-      "area": "West End, Boston",
-      "price": "$36",
-      "tags": [
-        "music"
-      ],
-      "why": "Boston's 10-piece Steely Dan tribute band marks 50 years of Aja.",
-      "url": "https://do617.com/events/2027/1/1/no-static-celebrating-the-50th-anniversary-of-aja-tickets",
-      "linkLabel": "Info",
-      "added": "2026-12-28"
-    },
-    {
-      "id": "2027-01-01-ward-hayden-hank-williams-nyd",
-      "name": "Ward Hayden & The Outliers New Year's Day Late Show (Hank Williams tribute)",
-      "date": "2027-01-01",
-      "time": "8 PM",
-      "startTime": "20:00",
-      "endTime": "22:30",
-      "venue": "Lizard Lounge",
-      "area": "Cambridge",
-      "price": "$35 + fees",
-      "tags": [
-        "music"
-      ],
-      "note": "21+. The 4 PM show is sold out.",
-      "why": "The 18th annual New Year's Day set of Hank Williams songs, then the band's own country originals.",
-      "url": "https://secretboston.co/event/ward-hayden-the-outliers-new-years-day-late-show/",
-      "linkLabel": "Info",
-      "added": "2026-12-12"
-    },
-    {
-      "id": "2027-01-01-day-one-cloud-spirits",
-      "name": "Day One (New Year's Day house party)",
-      "date": "2027-01-01",
-      "time": "9:30 PM",
-      "startTime": "21:30",
-      "venue": "Cloud & Spirits",
-      "price": "$20–$30",
-      "note": "21+; The Basement Project",
-      "tags": [
-        "house",
-        "djs"
-      ],
-      "why": "A New Year's Day progressive-house night from The Basement Project.",
-      "url": "https://ra.co/events/2607764",
-      "linkLabel": "Tickets",
-      "added": "2026-12-17"
-    },
-    {
-      "id": "2026-12-03-ebenezers-bar-parker-house",
-      "name": "Ebenezer's Bar (Dickens holiday pop-up)",
-      "date": "2027-01-01",
-      "endDate": "2027-01-03",
-      "venue": "Parker's Bar, Omni Parker House",
-      "area": "Boston",
-      "note": "Daily",
-      "tags": [
-        "food"
-      ],
-      "why": "A Dickens-themed holiday pop-up bar with Victorian decor and festive cocktails, in the hotel where Dickens read A Christmas Carol.",
-      "url": "https://www.meetboston.com/event/ebenezer%e2%80%99s-bar-at-parker%e2%80%99s-bar/94394/",
-      "linkLabel": "Info",
-      "added": "2026-12-03"
-    },
-    {
-      "name": "Jenna Gribbon: Entwined (closing)",
-      "date": "2027-01-01",
-      "endDate": "2027-01-03",
-      "venue": "Rose Art Museum, Brandeis University",
-      "area": "Waltham",
-      "tags": [],
-      "why": "The first major museum solo show of Jenna Gribbon's paintings: 40+ intimate figurative works. Closes Jan 3.",
-      "url": "https://www.brandeis.edu/rose/exhibitions/2026/jenna-gribbon.html",
-      "linkLabel": "Info",
-      "id": "2026-12-20-jenna-gribbon-entwined-closing",
-      "added": "2026-12-20"
-    },
-    {
-      "id": "2026-11-18-krampus-christmas-loyall",
-      "name": "Krampus Christmas pop-up",
-      "date": "2027-01-01",
-      "endDate": "2027-01-02",
-      "time": "Wed–Thu 6 PM–midnight; Fri–Sat 6 PM–1 AM",
-      "venue": "Loyall Counting Room, InterContinental Boston, 510 Atlantic Ave",
-      "area": "Boston",
-      "note": "Closed Sun–Tue. Reservations through Resy.",
-      "tags": [
-        "food"
-      ],
-      "why": "A holiday speakeasy pop-up built around the Krampus legend, with themed cocktails and holiday bites.",
-      "url": "https://www.thebostoncalendar.com/events/krampus-christmas",
-      "linkLabel": "Info",
-      "added": "2026-11-19"
-    },
-    {
-      "id": "2026-12-04-mexodus",
-      "name": "Mexodus (A.R.T.)",
-      "date": "2027-01-01",
-      "endDate": "2027-01-10",
-      "venue": "Loeb Drama Center, 64 Brattle St",
-      "area": "Cambridge",
-      "price": "$45–$131",
-      "tags": [
-        "music"
-      ],
-      "why": "Helen Hayes Award-winning hip-hop musical, built on live-looped music, about the Underground Railroad that ran south into Mexico.",
-      "url": "https://americanrepertorytheater.org/shows-events/mexodus/",
-      "linkLabel": "Tickets",
-      "added": "2026-11-24"
-    },
-    {
-      "id": "2026-11-06-naughty-list-lounge-88-club",
-      "name": "Naughty List Lounge holiday pop-up bar",
-      "date": "2027-01-01",
-      "endDate": "2027-01-03",
-      "time": "Thu–Fri 7 PM–1 AM; Sat 6 PM–1 AM; Sun 6:30–9 PM",
-      "venue": "The 88 Club, 50 Dalton St",
-      "area": "Boston",
-      "note": "Closed Mon–Wed.",
-      "tags": [
-        "food"
-      ],
-      "why": "Holiday pop-up bar with themed cocktails, live piano and singalongs.",
-      "url": "https://www.88club.boston/naughtylistlounge",
-      "linkLabel": "Info",
-      "added": "2026-11-19"
-    },
-    {
-      "id": "2027-01-02-oh-mary-colonial",
-      "name": "Oh, Mary!",
-      "date": "2027-01-01",
-      "venue": "Emerson Colonial Theatre, 106 Boylston St",
-      "area": "Boston",
-      "tags": [],
-      "why": "The Broadway comedy Oh, Mary! plays the Emerson Colonial Theatre through Jan 3.",
-      "url": "https://do617.com/events/2027/1/2/oh-mary-tickets",
-      "linkLabel": "Tickets",
-      "added": "2026-12-10",
-      "endDate": "2027-01-03",
-      "note": "Final weekend of the run; through Jan 3"
-    },
-    {
-      "name": "Rooftop Après at Deck 12",
-      "date": "2027-01-01",
-      "endDate": "2027-02-07",
-      "time": "From 5 PM; dates vary",
-      "venue": "Yotel (Deck 12), 65 Seaport Blvd",
-      "area": "Boston",
-      "tags": [
-        "food",
-        "outdoors"
-      ],
-      "why": "Ski-lodge rooftop series with skyline views, fondue and warm cocktails.",
-      "url": "https://do617.com/events/2026/11/13/rooftop-apres-tickets",
-      "linkLabel": "Info",
-      "id": "2026-11-17-rooftop-apr-s-at-deck-12",
-      "added": "2026-11-17"
-    },
-    {
-      "name": "Santa's Cantina at Loco Fenway",
-      "date": "2027-01-01",
-      "endDate": "2027-01-03",
-      "venue": "Loco Fenway",
-      "area": "Boston",
-      "tags": [
-        "food"
-      ],
-      "why": "A Santa-themed winter-wonderland makeover of a taqueria, with a holiday prix fixe lunch.",
-      "url": "https://www.thebostoncalendar.com/events/the-13-most-festive-bars-and-restaurants-in-boston-this-holiday-season",
-      "linkLabel": "Info",
-      "id": "2026-11-30-santa-s-cantina-at-loco-fenway",
-      "added": "2026-11-30"
-    },
-    {
-      "name": "Snowport Curling Lanes",
-      "date": "2027-01-01",
-      "endDate": "2027-02-28",
-      "venue": "111 Harbor Way, Seaport",
-      "area": "Boston",
-      "price": "Free",
-      "free": true,
-      "tags": [
-        "outdoors"
-      ],
-      "why": "Free curling lanes next to the Snowport market, all winter.",
-      "url": "https://www.bostonseaport.xyz/event/snowport-curling",
-      "linkLabel": "Info",
-      "id": "2026-11-10-snowport-curling-lanes",
-      "added": "2026-11-10"
-    },
-    {
-      "id": "2026-12-03-somerville-illuminations",
-      "name": "Somerville Illuminations 2026 (self-guided lights tour)",
-      "date": "2027-01-01",
-      "endDate": "2027-01-05",
-      "venue": "Houses around Somerville (online map)",
-      "area": "Somerville",
-      "free": true,
-      "note": "Houses can add themselves to the map until Dec 10. No trolley tours this year.",
-      "tags": [
-        "somerville",
-        "outdoors"
-      ],
-      "why": "A month of holiday light displays at Somerville homes, toured on your own with an online map. Free.",
-      "url": "https://www.thebostoncalendar.com/events/somerville-illuminations-2023",
-      "linkLabel": "Info",
-      "added": "2026-12-03"
-    },
-    {
-      "name": "Suzanne Jackson: What Is Love (final weeks)",
-      "date": "2027-01-01",
-      "endDate": "2027-01-18",
-      "venue": "MFA Boston, Linde Family Wing",
-      "area": "Boston (Fenway)",
-      "tags": [],
-      "why": "The first career retrospective of Suzanne Jackson, 60+ paintings and drawings including suspended works. Closes Jan 18.",
-      "url": "https://www.mfa.org/exhibition/suzanne-jackson-what-is-love",
-      "linkLabel": "Info",
-      "id": "2026-12-20-suzanne-jackson-what-is-love-final-weeks",
-      "added": "2026-12-20"
-    },
-    {
-      "name": "The Book of Esther in the Age of Rembrandt (closing)",
-      "date": "2027-01-01",
-      "endDate": "2027-01-18",
-      "venue": "Isabella Stewart Gardner Museum",
-      "area": "Boston (Fenway)",
-      "tags": [],
-      "why": "Dutch paintings, tapestries and Jewish ceremonial objects tracing the Esther story in 17th-century Holland. Closes Jan 18.",
-      "url": "https://www.gardnermuseum.org/node/54531",
-      "linkLabel": "Info",
-      "id": "2026-12-20-the-book-of-esther-in-the-age-of-rembrandt-closing",
-      "added": "2026-12-20"
-    },
-    {
-      "name": "The Slutcracker",
-      "date": "2027-01-01",
-      "endDate": "2027-01-03",
-      "time": "4 PM Sun; 8 PM Jan 1–2",
-      "venue": "Somerville Theatre",
-      "area": "Somerville",
-      "note": "Sun Dec 27 and Jan 3 at 4 PM; Jan 1 and 2 at 8 PM",
-      "tags": [
-        "somerville"
-      ],
-      "why": "Somerville's long-running burlesque take on The Nutcracker; worth booking ahead.",
-      "url": "https://www.somervilletheatre.com/production/the-slutcracker/",
-      "linkLabel": "Tickets",
-      "id": "2026-12-04-the-slutcracker",
-      "added": "2026-11-04"
-    },
-    {
-      "name": "Winter Wonder Lounge at Earls",
-      "date": "2027-01-01",
-      "endDate": "2027-01-03",
-      "venue": "Earls Kitchen + Bar, 800 Boylston St (Prudential Center)",
-      "area": "Boston",
-      "note": "Bookable for up to 12 via OpenTable",
-      "tags": [
-        "food"
-      ],
-      "why": "A wintry lounge set-up at Earls in the Pru, bookable for groups.",
-      "url": "https://www.opentable.com/r/earls-kitchen-and-bar-boston-prudential-center-boston",
-      "linkLabel": "Info",
-      "id": "2026-12-08-winter-wonder-lounge-at-earls",
-      "added": "2026-12-08"
-    },
-    {
-      "name": "Wusong Wonderland holiday tiki pop-up",
-      "date": "2027-01-01",
-      "endDate": "2027-01-15",
-      "venue": "Wusong Road, 112 Mt. Auburn St",
-      "area": "Cambridge",
-      "tags": [
-        "food"
-      ],
-      "why": "Harvard Square tiki bar goes full holiday, with seasonal tiki mugs, festive cocktails and a seasonal menu.",
-      "url": "https://www.thebostoncalendar.com/events/the-13-most-festive-bars-and-restaurants-in-boston-this-holiday-season",
-      "linkLabel": "Info",
-      "id": "2026-12-01-wusong-wonderland-holiday-tiki-pop-up",
-      "added": "2026-11-27"
-    },
-    {
-      "id": "2026-12-30-newbury-woods-lyrik",
-      "name": "Newbury Woods: LED winter forest at Lyrik",
-      "date": "2027-01-01",
-      "endDate": "2027-02-28",
-      "venue": "Lyrik Back Bay plaza, 400 Newbury St",
-      "area": "Boston (Back Bay)",
-      "price": "Free",
-      "free": true,
-      "tags": [
-        "outdoors"
-      ],
-      "why": "Free outdoor installation of 60,000 LED lights on the plaza where the Jan 17 After Brunch party happens.",
-      "url": "https://www.thebostoncalendar.com/events/newbury-woods-at-lyrik-back-bay",
-      "linkLabel": "Info",
-      "added": "2026-12-30"
-    },
-    {
-      "name": "Isamu Noguchi: \"I am not a designer\" (closing)",
-      "date": "2027-01-01",
-      "endDate": "2027-01-03",
-      "venue": "Peabody Essex Museum, 161 Essex St",
-      "area": "Salem",
-      "price": "$25",
-      "free": false,
-      "why": "Retrospective from Atlanta's High Museum spanning Noguchi's work across art and design, including his ties to Martha Graham and Buckminster Fuller. It closes Sunday.",
-      "url": "https://www.pem.org/exhibitions/isamu-noguchi-i-am-not-a-designer",
-      "linkLabel": "Info",
-      "id": "2026-12-31-isamu-noguchi-i-am-not-a-designer-closing",
-      "added": "2026-12-31"
-    },
-    {
-      "name": "On Location: Drawing the Outdoors (closing)",
-      "date": "2027-01-01",
-      "endDate": "2027-01-17",
-      "venue": "Harvard Art Museums, 32 Quincy St",
-      "area": "Cambridge (Harvard Square)",
-      "price": "Free",
-      "free": true,
-      "why": "Landscape drawings, pastels and watercolors by Turner, Courbet, Manet, Cezanne, van Gogh and others. It closes Jan 17.",
-      "url": "https://harvardartmuseums.org/exhibitions/6562/on-location-drawing-the-outdoors",
-      "linkLabel": "Info",
-      "id": "2026-12-31-on-location-drawing-the-outdoors-closing",
-      "added": "2026-12-31"
-    },
-    {
-      "name": "Leilah Babirye: Embaga ya Naki ne Naki (Wedding of Naki and Naki) (closing)",
-      "date": "2027-01-01",
-      "endDate": "2027-01-18",
-      "venue": "Institute of Contemporary Art, 25 Harbor Shore Dr",
-      "area": "Seaport",
-      "price": "$20",
-      "free": false,
-      "why": "Ceramic and wood sculptures built from bottlecaps, bicycle parts and copper wire that together form a queer wedding party, all premiering at the ICA. It closes Jan 18.",
-      "url": "https://www.icaboston.org/exhibitions/leilah-babirye/",
-      "linkLabel": "Info",
-      "id": "2026-12-31-leilah-babirye-embaga-ya-naki-ne-naki-wedding-of-n",
-      "added": "2026-12-31"
-    },
-    {
-      "name": "Cynthia Daignault: Valley (closing)",
-      "date": "2027-01-01",
-      "endDate": "2027-01-18",
-      "venue": "Institute of Contemporary Art, 25 Harbor Shore Dr",
-      "area": "Seaport",
-      "price": "$20",
-      "free": false,
-      "why": "A monumental painted installation of a Yosemite view, made for this show. It closes Jan 18, the same day as the Babirye show.",
-      "url": "https://www.icaboston.org/exhibitions/cynthia-daignault/",
-      "linkLabel": "Info",
-      "id": "2026-12-31-cynthia-daignault-valley-closing",
-      "added": "2026-12-31"
-    },
-    {
-      "name": "Picasso, Miró, Dalí: Unbound (closing)",
-      "date": "2027-01-01",
-      "endDate": "2027-01-24",
-      "venue": "Museum of Fine Arts, 465 Huntington Ave",
-      "area": "Fenway",
-      "price": "$30",
-      "free": false,
-      "why": "Artist books and other book projects by Picasso, Miró and Dalí, made with designers and publishers. It closes Jan 24.",
-      "url": "https://www.mfa.org/exhibition/picasso-miro-dali-unbound",
-      "linkLabel": "Info",
-      "id": "2026-12-31-picasso-mir-dal-unbound-closing",
-      "added": "2026-12-31"
-    },
-    {
-      "name": "May '68 in Posters: Art, Protest, and Ideas (closing)",
-      "date": "2027-01-01",
-      "endDate": "2027-01-28",
-      "venue": "French Library, 53 Marlborough St",
-      "area": "Back Bay",
-      "price": "Free",
-      "free": true,
-      "note": "Free during French Library opening hours",
-      "why": "Original posters made collectively at the Atelier Populaire during the 1968 French student protests and workers' strikes, with explanatory panels. It closes Jan 28.",
-      "url": "https://www.thebostoncalendar.com/events/may-68-in-posters-art-protest-and-ideas",
-      "linkLabel": "Info",
-      "id": "2026-12-31-may-68-in-posters-art-protest-and-ideas-closing",
-      "added": "2026-12-31"
-    },
-    {
-      "id": "2027-01-01-king-philips-head-apollinaire",
-      "name": "King Philip's Head Is Still on That Pike Just Down the Road (Apollinaire Theatre)",
-      "date": "2027-01-01",
-      "endDate": "2027-01-17",
-      "time": "Fri & Sat 8 PM, Sun 3 PM",
-      "venue": "Chelsea Theatre Works, 189 Winnisimmet St",
-      "area": "Chelsea",
-      "price": "$25–$65",
-      "note": "No shows Dec 21–31; resumes Jan 1. $25 tickets for students and patrons 30 and under.",
-      "tags": [],
-      "why": "Daniel Glenn's dark comedy has Plymouth Colony leaders arguing about right and wrong while Metacom's head is displayed on a pike, played by a gender-flipped cast. A reception with the actors follows performances.",
-      "url": "https://bostix.org/event/king-philips-head-is-still-on-that-pike-just-down-the-road-by-daniel-glenn/",
-      "linkLabel": "Tickets",
-      "added": "2026-12-18"
-    },
-    {
-      "id": "2027-01-01-the-devils-35mm-brattle",
-      "name": "The Devils (1971) in 35mm",
-      "date": "2027-01-01",
-      "endDate": "2027-01-07",
-      "venue": "Brattle Theatre, 40 Brattle St",
-      "area": "Cambridge",
-      "tags": [
-        "film"
-      ],
-      "why": "Ken Russell's notorious possessed-nuns film from a 35mm print of the new restoration, for a week.",
-      "url": "https://brattlefilm.org/coming-soon/",
-      "linkLabel": "Info",
-      "added": "2026-12-12",
-      "note": "Fri 9 PM; Sat–Sun 6:30 & 9 PM; Mon–Thu 6 & 8:30 PM"
-    },
-    {
-      "name": "Werwulf in 35mm",
-      "date": "2027-01-01",
-      "endDate": "2027-01-07",
-      "time": "Jan 2–3: 1:15, 4:15, 7:15 PM; Jan 4–7: 5:30, 8 PM",
-      "venue": "Somerville Theatre, 55 Davis Sq",
-      "area": "Davis Square, Somerville",
-      "note": "Rated R, 120 min. Last day is Jan 7.",
-      "tags": [
-        "film",
-        "somerville"
-      ],
-      "why": "Robert Eggers' new horror film, shown on a 35mm print. The theatre calls it a harrowing tale of devotion, damnation and the devil within.",
-      "url": "https://www.somervilletheatre.com/production/werwulf-in-35mm/",
-      "linkLabel": "Tickets",
-      "id": "2027-01-01-werwulf-in-35mm",
-      "added": "2027-01-01"
     },
     {
       "id": "2027-01-02-somerville-winter-farmers-market",
@@ -876,6 +42,42 @@
       "added": "2026-12-13"
     },
     {
+      "name": "The Art of Banksy",
+      "date": "2027-01-02",
+      "endDate": "2027-01-03",
+      "time": "10 AM–6 PM",
+      "startTime": "10:00",
+      "endTime": "18:00",
+      "venue": "Saunders Castle at Park Plaza, 130 Columbus Ave",
+      "area": "Boston",
+      "price": "From $34.50",
+      "note": "Unauthorized exhibit; not curated by Banksy",
+      "tags": [],
+      "why": "More than 150 Banksy works from private collections, including Flower Thrower and Girl with Balloon.",
+      "url": "https://feverup.com/m/833937",
+      "linkLabel": "Tickets",
+      "id": "2026-11-21-the-art-of-banksy",
+      "added": "2026-11-21"
+    },
+    {
+      "name": "The Rink at the Tall Ship",
+      "date": "2027-01-02",
+      "endDate": "2027-02-28",
+      "time": "From 11 AM",
+      "startTime": "11:00",
+      "venue": "The Tall Ship",
+      "area": "Boston",
+      "tags": [
+        "outdoors",
+        "food"
+      ],
+      "why": "Waterfront skating with ice bumper cars and chalet lounges; opens Black Friday.",
+      "url": "https://do617.com/events/2026/11/27/the-rink-1795522201",
+      "linkLabel": "Info",
+      "id": "2026-11-27-the-rink-at-the-tall-ship",
+      "added": "2026-11-25"
+    },
+    {
       "id": "2027-01-02-new-years-forest-therapy-arboretum",
       "name": "New Year's Forest Therapy",
       "date": "2027-01-02",
@@ -891,6 +93,42 @@
       "url": "https://www.thebostoncalendar.com/events/new-year-s-forest-therapy--2",
       "linkLabel": "Info",
       "added": "2026-12-30"
+    },
+    {
+      "name": "Sanctuary of Unquiet: The Feminine Divine",
+      "date": "2027-01-02",
+      "endDate": "2027-01-08",
+      "time": "12–6 PM",
+      "startTime": "12:00",
+      "endTime": "18:00",
+      "venue": "Mosesian Center for the Arts, 321 Arsenal St",
+      "area": "Watertown",
+      "tags": [],
+      "why": "An immersive installation exploring power, silence and voice, running alongside the exhibition Tan Vatan (Body and Homeland).",
+      "url": "https://www.mosesianarts.org/events/sanctuary-of-unquiet/",
+      "linkLabel": "Info",
+      "id": "2026-12-08-sanctuary-of-unquiet-the-feminine-divine",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "Winter Oasis at View Boston",
+      "date": "2027-01-02",
+      "endDate": "2027-02-28",
+      "time": "12–10 PM",
+      "startTime": "12:00",
+      "endTime": "22:00",
+      "venue": "Stratus bar, View Boston (Prudential Tower)",
+      "area": "Boston",
+      "price": "$34",
+      "note": "Seating first come, first served",
+      "tags": [
+        "food"
+      ],
+      "why": "The bar atop the Pru is decked in icicles and lights, with holiday cocktails, small bites and city views.",
+      "url": "https://do617.com/events/2026/11/21/winter-oasis-at-view-boston-tickets",
+      "linkLabel": "Info",
+      "id": "2026-11-21-winter-oasis-at-view-boston",
+      "added": "2026-11-26"
     },
     {
       "id": "2027-01-02-queen-at-sea-brattle",
@@ -928,6 +166,101 @@
       "url": "https://northendcurling.club/index.php/events/learn-to-curls/383-ltc-public-2027-01-02",
       "linkLabel": "Tickets",
       "added": "2026-12-28"
+    },
+    {
+      "name": "Guest Selects: Invasion of the Body Snatchers (1978)",
+      "date": "2027-01-02",
+      "time": "3:30 PM",
+      "startTime": "15:30",
+      "venue": "Alamo Drafthouse Seaport",
+      "area": "Boston",
+      "note": "Guest-picked repertory screening",
+      "tags": [
+        "film"
+      ],
+      "why": "Alamo's Boston calendar lists the 1978 Body Snatchers remake as a Guest Selects screening.",
+      "url": "https://drafthouse.com/boston?showCalendar=true",
+      "linkLabel": "Tickets",
+      "id": "2027-01-02-guest-selects-invasion-of-the-body-snatchers-1978",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "Blitzen's at The Last Hurrah",
+      "date": "2027-01-02",
+      "endDate": "2027-01-11",
+      "time": "4 PM–midnight",
+      "startTime": "16:00",
+      "endTime": "23:59",
+      "venue": "The Last Hurrah, 60 School St",
+      "area": "Boston",
+      "note": "Daily",
+      "tags": [
+        "food"
+      ],
+      "why": "A holiday pop-up bar at the Omni Parker House's Last Hurrah.",
+      "url": "https://roamrecs.com/guide/best-christmas-bars-holiday-pop-ups-boston",
+      "linkLabel": "Info",
+      "id": "2026-12-08-blitzen-s-at-the-last-hurrah",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "Night Lights at New England Botanic Garden",
+      "date": "2027-01-02",
+      "endDate": "2027-01-03",
+      "time": "4–10 PM",
+      "startTime": "16:00",
+      "endTime": "22:00",
+      "venue": "New England Botanic Garden at Tower Hill, Boylston",
+      "area": "Boylston",
+      "price": "$12–$29",
+      "tags": [
+        "outdoors"
+      ],
+      "why": "About half a million lights along the garden paths; open through Jan 3.",
+      "url": "https://www.thebostoncalendar.com/events/night-lights-fantastical-forest-at-new-england-botanic-garden",
+      "linkLabel": "Tickets",
+      "id": "2026-12-15-night-lights-at-new-england-botanic-garden",
+      "added": "2026-12-15"
+    },
+    {
+      "name": "ZooLights at Stone Zoo",
+      "date": "2027-01-02",
+      "endDate": "2027-01-03",
+      "time": "4–9:30 PM",
+      "startTime": "16:00",
+      "endTime": "21:30",
+      "venue": "Stone Zoo",
+      "area": "Stoneham",
+      "price": "Varies by date",
+      "note": "Nightly; closed Thanksgiving and Christmas",
+      "tags": [
+        "outdoors"
+      ],
+      "why": "The zoo's holiday light walk opens Nov 20.",
+      "url": "https://thrillzing.com/seasonal-events/zoolights-2026-stone-zoo/",
+      "linkLabel": "Info",
+      "id": "2026-11-20-zoolights-at-stone-zoo",
+      "added": "2026-11-05"
+    },
+    {
+      "name": "Winterlights at the Bradley Estate",
+      "date": "2027-01-02",
+      "endDate": "2027-01-02",
+      "time": "4:30–9 PM",
+      "startTime": "16:30",
+      "endTime": "21:00",
+      "venue": "Eleanor Cabot Bradley Estate, Canton",
+      "area": "Canton",
+      "price": "$32 adults ($25 value nights)",
+      "note": "Wed–Sun plus Dec 21–22 and 28–29; closed Dec 24–25. Timed tickets only.",
+      "tags": [
+        "outdoors"
+      ],
+      "why": "The Trustees' seasonal light walk, closing Jan 2.",
+      "url": "https://thetrustees.org/program/winterlights-massachusetts/",
+      "linkLabel": "Tickets",
+      "id": "2026-12-16-winterlights-at-the-bradley-estate",
+      "added": "2026-12-15"
     },
     {
       "name": "Winter Souk",
@@ -986,6 +319,24 @@
       "added": "2026-12-21"
     },
     {
+      "id": "2027-01-01-no-static-aja-50th",
+      "name": "No Static: 50th Anniversary of Aja",
+      "date": "2027-01-02",
+      "endDate": "2027-01-02",
+      "time": "7:30 PM",
+      "startTime": "19:30",
+      "venue": "City Winery, 80 Beverly St",
+      "area": "West End, Boston",
+      "price": "$36",
+      "tags": [
+        "music"
+      ],
+      "why": "Boston's 10-piece Steely Dan tribute band marks 50 years of Aja.",
+      "url": "https://do617.com/events/2027/1/1/no-static-celebrating-the-50th-anniversary-of-aja-tickets",
+      "linkLabel": "Info",
+      "added": "2026-12-28"
+    },
+    {
       "name": "Kabir Sen and Krush Factory",
       "date": "2027-01-02",
       "time": "8 PM",
@@ -1042,6 +393,27 @@
       "added": "2026-12-28"
     },
     {
+      "name": "Macdizzy + Mayday",
+      "date": "2027-01-02",
+      "time": "9:30 PM–2 AM",
+      "startTime": "21:30",
+      "endTime": "02:00",
+      "venue": "100 Stuart St",
+      "area": "Boston",
+      "price": "Free",
+      "free": true,
+      "note": "21+",
+      "tags": [
+        "house",
+        "djs"
+      ],
+      "why": "A free 21+ DJ night listed on Resident Advisor.",
+      "url": "https://ra.co/events/2619588",
+      "linkLabel": "Info",
+      "id": "2027-01-02-macdizzy-mayday",
+      "added": "2027-01-02"
+    },
+    {
       "id": "2027-01-02-sway-estella-3-floor-party",
       "name": "SWAY @ Estella – 3-Floor Party",
       "date": "2027-01-02",
@@ -1057,7 +429,8 @@
       "why": "A three-floor party on Bassline Boston's calendar, the first weekend of the new year.",
       "url": "https://www.basslineboston.com/allevents/sway-estella-boston-riddim-house-jan-2-2027-fy962",
       "linkLabel": "Tickets",
-      "added": "2026-12-06"
+      "added": "2026-12-06",
+      "pick": true
     },
     {
       "name": "Disco Fatale (DJ John Volitans & DJ James 808)",
@@ -1077,6 +450,393 @@
       "linkLabel": "Tickets",
       "id": "2027-01-02-disco-fatale-dj-john-volitans-dj-james-808",
       "added": "2026-12-31"
+    },
+    {
+      "id": "2026-12-03-ebenezers-bar-parker-house",
+      "name": "Ebenezer's Bar (Dickens holiday pop-up)",
+      "date": "2027-01-02",
+      "endDate": "2027-01-03",
+      "venue": "Parker's Bar, Omni Parker House",
+      "area": "Boston",
+      "note": "Daily",
+      "tags": [
+        "food"
+      ],
+      "why": "A Dickens-themed holiday pop-up bar with Victorian decor and festive cocktails, in the hotel where Dickens read A Christmas Carol.",
+      "url": "https://www.meetboston.com/event/ebenezer%e2%80%99s-bar-at-parker%e2%80%99s-bar/94394/",
+      "linkLabel": "Info",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "Jenna Gribbon: Entwined (closing)",
+      "date": "2027-01-02",
+      "endDate": "2027-01-03",
+      "venue": "Rose Art Museum, Brandeis University",
+      "area": "Waltham",
+      "tags": [],
+      "why": "The first major museum solo show of Jenna Gribbon's paintings: 40+ intimate figurative works. Closes Jan 3.",
+      "url": "https://www.brandeis.edu/rose/exhibitions/2026/jenna-gribbon.html",
+      "linkLabel": "Info",
+      "id": "2026-12-20-jenna-gribbon-entwined-closing",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "2026-11-18-krampus-christmas-loyall",
+      "name": "Krampus Christmas pop-up",
+      "date": "2027-01-02",
+      "endDate": "2027-01-02",
+      "time": "Wed–Thu 6 PM–midnight; Fri–Sat 6 PM–1 AM",
+      "venue": "Loyall Counting Room, InterContinental Boston, 510 Atlantic Ave",
+      "area": "Boston",
+      "note": "Closed Sun–Tue. Reservations through Resy.",
+      "tags": [
+        "food"
+      ],
+      "why": "A holiday speakeasy pop-up built around the Krampus legend, with themed cocktails and holiday bites.",
+      "url": "https://www.thebostoncalendar.com/events/krampus-christmas",
+      "linkLabel": "Info",
+      "added": "2026-11-19"
+    },
+    {
+      "id": "2026-12-04-mexodus",
+      "name": "Mexodus (A.R.T.)",
+      "date": "2027-01-02",
+      "endDate": "2027-01-10",
+      "venue": "Loeb Drama Center, 64 Brattle St",
+      "area": "Cambridge",
+      "price": "$45–$131",
+      "tags": [
+        "music"
+      ],
+      "why": "Helen Hayes Award-winning hip-hop musical, built on live-looped music, about the Underground Railroad that ran south into Mexico.",
+      "url": "https://americanrepertorytheater.org/shows-events/mexodus/",
+      "linkLabel": "Tickets",
+      "added": "2026-11-24"
+    },
+    {
+      "id": "2026-11-06-naughty-list-lounge-88-club",
+      "name": "Naughty List Lounge holiday pop-up bar",
+      "date": "2027-01-02",
+      "endDate": "2027-01-03",
+      "time": "Thu–Fri 7 PM–1 AM; Sat 6 PM–1 AM; Sun 6:30–9 PM",
+      "venue": "The 88 Club, 50 Dalton St",
+      "area": "Boston",
+      "note": "Closed Mon–Wed.",
+      "tags": [
+        "food"
+      ],
+      "why": "Holiday pop-up bar with themed cocktails, live piano and singalongs.",
+      "url": "https://www.88club.boston/naughtylistlounge",
+      "linkLabel": "Info",
+      "added": "2026-11-19"
+    },
+    {
+      "id": "2027-01-02-oh-mary-colonial",
+      "name": "Oh, Mary!",
+      "date": "2027-01-02",
+      "venue": "Emerson Colonial Theatre, 106 Boylston St",
+      "area": "Boston",
+      "tags": [],
+      "why": "The Broadway comedy Oh, Mary! plays the Emerson Colonial Theatre through Jan 3.",
+      "url": "https://do617.com/events/2027/1/2/oh-mary-tickets",
+      "linkLabel": "Tickets",
+      "added": "2026-12-10",
+      "endDate": "2027-01-03",
+      "note": "Final weekend of the run; through Jan 3"
+    },
+    {
+      "name": "Rooftop Après at Deck 12",
+      "date": "2027-01-02",
+      "endDate": "2027-02-07",
+      "time": "From 5 PM; dates vary",
+      "venue": "Yotel (Deck 12), 65 Seaport Blvd",
+      "area": "Boston",
+      "tags": [
+        "food",
+        "outdoors"
+      ],
+      "why": "Ski-lodge rooftop series with skyline views, fondue and warm cocktails.",
+      "url": "https://do617.com/events/2026/11/13/rooftop-apres-tickets",
+      "linkLabel": "Info",
+      "id": "2026-11-17-rooftop-apr-s-at-deck-12",
+      "added": "2026-11-17"
+    },
+    {
+      "name": "Santa's Cantina at Loco Fenway",
+      "date": "2027-01-02",
+      "endDate": "2027-01-03",
+      "venue": "Loco Fenway",
+      "area": "Boston",
+      "tags": [
+        "food"
+      ],
+      "why": "A Santa-themed winter-wonderland makeover of a taqueria, with a holiday prix fixe lunch.",
+      "url": "https://www.thebostoncalendar.com/events/the-13-most-festive-bars-and-restaurants-in-boston-this-holiday-season",
+      "linkLabel": "Info",
+      "id": "2026-11-30-santa-s-cantina-at-loco-fenway",
+      "added": "2026-11-30"
+    },
+    {
+      "name": "Snowport Curling Lanes",
+      "date": "2027-01-02",
+      "endDate": "2027-02-28",
+      "venue": "111 Harbor Way, Seaport",
+      "area": "Boston",
+      "price": "Free",
+      "free": true,
+      "tags": [
+        "outdoors"
+      ],
+      "why": "Free curling lanes next to the Snowport market, all winter.",
+      "url": "https://www.bostonseaport.xyz/event/snowport-curling",
+      "linkLabel": "Info",
+      "id": "2026-11-10-snowport-curling-lanes",
+      "added": "2026-11-10"
+    },
+    {
+      "id": "2026-12-03-somerville-illuminations",
+      "name": "Somerville Illuminations 2026 (self-guided lights tour)",
+      "date": "2027-01-02",
+      "endDate": "2027-01-05",
+      "venue": "Houses around Somerville (online map)",
+      "area": "Somerville",
+      "free": true,
+      "note": "Houses can add themselves to the map until Dec 10. No trolley tours this year.",
+      "tags": [
+        "somerville",
+        "outdoors"
+      ],
+      "why": "A month of holiday light displays at Somerville homes, toured on your own with an online map. Free.",
+      "url": "https://www.thebostoncalendar.com/events/somerville-illuminations-2023",
+      "linkLabel": "Info",
+      "added": "2026-12-03"
+    },
+    {
+      "name": "Suzanne Jackson: What Is Love (final weeks)",
+      "date": "2027-01-02",
+      "endDate": "2027-01-18",
+      "venue": "MFA Boston, Linde Family Wing",
+      "area": "Boston (Fenway)",
+      "tags": [],
+      "why": "The first career retrospective of Suzanne Jackson, 60+ paintings and drawings including suspended works. Closes Jan 18.",
+      "url": "https://www.mfa.org/exhibition/suzanne-jackson-what-is-love",
+      "linkLabel": "Info",
+      "id": "2026-12-20-suzanne-jackson-what-is-love-final-weeks",
+      "added": "2026-12-20"
+    },
+    {
+      "name": "The Book of Esther in the Age of Rembrandt (closing)",
+      "date": "2027-01-02",
+      "endDate": "2027-01-18",
+      "venue": "Isabella Stewart Gardner Museum",
+      "area": "Boston (Fenway)",
+      "tags": [],
+      "why": "Dutch paintings, tapestries and Jewish ceremonial objects tracing the Esther story in 17th-century Holland. Closes Jan 18.",
+      "url": "https://www.gardnermuseum.org/node/54531",
+      "linkLabel": "Info",
+      "id": "2026-12-20-the-book-of-esther-in-the-age-of-rembrandt-closing",
+      "added": "2026-12-20"
+    },
+    {
+      "name": "The Slutcracker",
+      "date": "2027-01-02",
+      "endDate": "2027-01-03",
+      "time": "4 PM Sun; 8 PM Jan 1–2",
+      "venue": "Somerville Theatre",
+      "area": "Somerville",
+      "note": "Sun Dec 27 and Jan 3 at 4 PM; Jan 1 and 2 at 8 PM",
+      "tags": [
+        "somerville"
+      ],
+      "why": "Somerville's long-running burlesque take on The Nutcracker; worth booking ahead.",
+      "url": "https://www.somervilletheatre.com/production/the-slutcracker/",
+      "linkLabel": "Tickets",
+      "id": "2026-12-04-the-slutcracker",
+      "added": "2026-11-04"
+    },
+    {
+      "name": "Winter Wonder Lounge at Earls",
+      "date": "2027-01-02",
+      "endDate": "2027-01-03",
+      "venue": "Earls Kitchen + Bar, 800 Boylston St (Prudential Center)",
+      "area": "Boston",
+      "note": "Bookable for up to 12 via OpenTable",
+      "tags": [
+        "food"
+      ],
+      "why": "A wintry lounge set-up at Earls in the Pru, bookable for groups.",
+      "url": "https://www.opentable.com/r/earls-kitchen-and-bar-boston-prudential-center-boston",
+      "linkLabel": "Info",
+      "id": "2026-12-08-winter-wonder-lounge-at-earls",
+      "added": "2026-12-08"
+    },
+    {
+      "name": "Wusong Wonderland holiday tiki pop-up",
+      "date": "2027-01-02",
+      "endDate": "2027-01-15",
+      "venue": "Wusong Road, 112 Mt. Auburn St",
+      "area": "Cambridge",
+      "tags": [
+        "food"
+      ],
+      "why": "Harvard Square tiki bar goes full holiday, with seasonal tiki mugs, festive cocktails and a seasonal menu.",
+      "url": "https://www.thebostoncalendar.com/events/the-13-most-festive-bars-and-restaurants-in-boston-this-holiday-season",
+      "linkLabel": "Info",
+      "id": "2026-12-01-wusong-wonderland-holiday-tiki-pop-up",
+      "added": "2026-11-27"
+    },
+    {
+      "id": "2026-12-30-newbury-woods-lyrik",
+      "name": "Newbury Woods: LED winter forest at Lyrik",
+      "date": "2027-01-02",
+      "endDate": "2027-02-28",
+      "venue": "Lyrik Back Bay plaza, 400 Newbury St",
+      "area": "Boston (Back Bay)",
+      "price": "Free",
+      "free": true,
+      "tags": [
+        "outdoors"
+      ],
+      "why": "Free outdoor installation of 60,000 LED lights on the plaza where the Jan 17 After Brunch party happens.",
+      "url": "https://www.thebostoncalendar.com/events/newbury-woods-at-lyrik-back-bay",
+      "linkLabel": "Info",
+      "added": "2026-12-30"
+    },
+    {
+      "name": "Isamu Noguchi: \"I am not a designer\" (closing)",
+      "date": "2027-01-02",
+      "endDate": "2027-01-03",
+      "venue": "Peabody Essex Museum, 161 Essex St",
+      "area": "Salem",
+      "price": "$25",
+      "free": false,
+      "why": "Retrospective from Atlanta's High Museum spanning Noguchi's work across art and design, including his ties to Martha Graham and Buckminster Fuller. It closes Sunday.",
+      "url": "https://www.pem.org/exhibitions/isamu-noguchi-i-am-not-a-designer",
+      "linkLabel": "Info",
+      "id": "2026-12-31-isamu-noguchi-i-am-not-a-designer-closing",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "On Location: Drawing the Outdoors (closing)",
+      "date": "2027-01-02",
+      "endDate": "2027-01-17",
+      "venue": "Harvard Art Museums, 32 Quincy St",
+      "area": "Cambridge (Harvard Square)",
+      "price": "Free",
+      "free": true,
+      "why": "Landscape drawings, pastels and watercolors by Turner, Courbet, Manet, Cezanne, van Gogh and others. It closes Jan 17.",
+      "url": "https://harvardartmuseums.org/exhibitions/6562/on-location-drawing-the-outdoors",
+      "linkLabel": "Info",
+      "id": "2026-12-31-on-location-drawing-the-outdoors-closing",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Leilah Babirye: Embaga ya Naki ne Naki (Wedding of Naki and Naki) (closing)",
+      "date": "2027-01-02",
+      "endDate": "2027-01-18",
+      "venue": "Institute of Contemporary Art, 25 Harbor Shore Dr",
+      "area": "Seaport",
+      "price": "$20",
+      "free": false,
+      "why": "Ceramic and wood sculptures built from bottlecaps, bicycle parts and copper wire that together form a queer wedding party, all premiering at the ICA. It closes Jan 18.",
+      "url": "https://www.icaboston.org/exhibitions/leilah-babirye/",
+      "linkLabel": "Info",
+      "id": "2026-12-31-leilah-babirye-embaga-ya-naki-ne-naki-wedding-of-n",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Cynthia Daignault: Valley (closing)",
+      "date": "2027-01-02",
+      "endDate": "2027-01-18",
+      "venue": "Institute of Contemporary Art, 25 Harbor Shore Dr",
+      "area": "Seaport",
+      "price": "$20",
+      "free": false,
+      "why": "A monumental painted installation of a Yosemite view, made for this show. It closes Jan 18, the same day as the Babirye show.",
+      "url": "https://www.icaboston.org/exhibitions/cynthia-daignault/",
+      "linkLabel": "Info",
+      "id": "2026-12-31-cynthia-daignault-valley-closing",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "Picasso, Miró, Dalí: Unbound (closing)",
+      "date": "2027-01-02",
+      "endDate": "2027-01-24",
+      "venue": "Museum of Fine Arts, 465 Huntington Ave",
+      "area": "Fenway",
+      "price": "$30",
+      "free": false,
+      "why": "Artist books and other book projects by Picasso, Miró and Dalí, made with designers and publishers. It closes Jan 24.",
+      "url": "https://www.mfa.org/exhibition/picasso-miro-dali-unbound",
+      "linkLabel": "Info",
+      "id": "2026-12-31-picasso-mir-dal-unbound-closing",
+      "added": "2026-12-31"
+    },
+    {
+      "name": "May '68 in Posters: Art, Protest, and Ideas (closing)",
+      "date": "2027-01-02",
+      "endDate": "2027-01-28",
+      "venue": "French Library, 53 Marlborough St",
+      "area": "Back Bay",
+      "price": "Free",
+      "free": true,
+      "note": "Free during French Library opening hours",
+      "why": "Original posters made collectively at the Atelier Populaire during the 1968 French student protests and workers' strikes, with explanatory panels. It closes Jan 28.",
+      "url": "https://www.thebostoncalendar.com/events/may-68-in-posters-art-protest-and-ideas",
+      "linkLabel": "Info",
+      "id": "2026-12-31-may-68-in-posters-art-protest-and-ideas-closing",
+      "added": "2026-12-31"
+    },
+    {
+      "id": "2027-01-01-king-philips-head-apollinaire",
+      "name": "King Philip's Head Is Still on That Pike Just Down the Road (Apollinaire Theatre)",
+      "date": "2027-01-02",
+      "endDate": "2027-01-17",
+      "time": "Fri & Sat 8 PM, Sun 3 PM",
+      "venue": "Chelsea Theatre Works, 189 Winnisimmet St",
+      "area": "Chelsea",
+      "price": "$25–$65",
+      "note": "No shows Dec 21–31; resumes Jan 1. $25 tickets for students and patrons 30 and under.",
+      "tags": [],
+      "why": "Daniel Glenn's dark comedy has Plymouth Colony leaders arguing about right and wrong while Metacom's head is displayed on a pike, played by a gender-flipped cast. A reception with the actors follows performances.",
+      "url": "https://bostix.org/event/king-philips-head-is-still-on-that-pike-just-down-the-road-by-daniel-glenn/",
+      "linkLabel": "Tickets",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "2027-01-01-the-devils-35mm-brattle",
+      "name": "The Devils (1971) in 35mm",
+      "date": "2027-01-02",
+      "endDate": "2027-01-07",
+      "venue": "Brattle Theatre, 40 Brattle St",
+      "area": "Cambridge",
+      "tags": [
+        "film"
+      ],
+      "why": "Ken Russell's notorious possessed-nuns film from a 35mm print of the new restoration, for a week.",
+      "url": "https://brattlefilm.org/coming-soon/",
+      "linkLabel": "Info",
+      "added": "2026-12-12",
+      "note": "Fri 9 PM; Sat–Sun 6:30 & 9 PM; Mon–Thu 6 & 8:30 PM",
+      "pick": true
+    },
+    {
+      "name": "Werwulf in 35mm",
+      "date": "2027-01-02",
+      "endDate": "2027-01-07",
+      "time": "Jan 2–3: 1:15, 4:15, 7:15 PM; Jan 4–7: 5:30, 8 PM",
+      "venue": "Somerville Theatre, 55 Davis Sq",
+      "area": "Davis Square, Somerville",
+      "note": "Rated R, 120 min. Last day is Jan 7.",
+      "tags": [
+        "film",
+        "somerville"
+      ],
+      "why": "Robert Eggers' new horror film, shown on a 35mm print. The theatre calls it a harrowing tale of devotion, damnation and the devil within.",
+      "url": "https://www.somervilletheatre.com/production/werwulf-in-35mm/",
+      "linkLabel": "Tickets",
+      "id": "2027-01-01-werwulf-in-35mm",
+      "added": "2027-01-01"
     },
     {
       "name": "Streets of Fire (1984) at Alamo Drafthouse",
@@ -1301,6 +1061,23 @@
       "added": "2026-12-28"
     },
     {
+      "name": "Perfect Blue (Satoshi Kon, subtitled)",
+      "date": "2027-01-03",
+      "time": "7:15 PM",
+      "startTime": "19:15",
+      "venue": "Alamo Drafthouse Seaport",
+      "area": "Boston",
+      "note": "Also Tue Jan 5 at 6:30 PM",
+      "tags": [
+        "film"
+      ],
+      "why": "Satoshi Kon's psychological-thriller anime on the big screen, subtitled.",
+      "url": "https://drafthouse.com/boston?showCalendar=true",
+      "linkLabel": "Tickets",
+      "id": "2027-01-03-perfect-blue-satoshi-kon-subtitled",
+      "added": "2027-01-02"
+    },
+    {
       "id": "2027-01-03-free-omni-sunday",
       "name": "Free Omni Theater films (first Sunday)",
       "date": "2027-01-03",
@@ -1345,7 +1122,9 @@
       "why": "An advance screening of Luca Guadagnino's Artificial with a livestreamed Q&A with Andrew Garfield and writer Simon Rich, ahead of the wide release.",
       "url": "https://artsfuse.org/339209/coming-attractions-december-20-through-january-4-what-will-light-your-fire/",
       "linkLabel": "Info",
-      "added": "2026-12-22"
+      "added": "2026-12-22",
+      "time": "8:30 PM",
+      "startTime": "20:30"
     },
     {
       "name": "The Wages of Fear (Big Screen Classics)",
@@ -1413,6 +1192,25 @@
       "added": "2026-12-29"
     },
     {
+      "name": "Jazz Night: Adventure Time Trio",
+      "date": "2027-01-07",
+      "time": "7:30–10:30 PM",
+      "startTime": "19:30",
+      "endTime": "22:30",
+      "venue": "Aeronaut Brewing, 14 Tyler St",
+      "area": "Somerville",
+      "tags": [
+        "somerville",
+        "music",
+        "food"
+      ],
+      "why": "Live jazz in the Aeronaut taproom.",
+      "url": "https://oazis.app/en/event/jazz-night-adventure-time-trio-somerville-2027-01-07",
+      "linkLabel": "Info",
+      "id": "2027-01-07-jazz-night-adventure-time-trio",
+      "added": "2027-01-02"
+    },
+    {
       "id": "2027-01-07-alignment-yoga-house-party",
       "name": "Alignment: Yoga and House Party",
       "date": "2027-01-07",
@@ -1460,6 +1258,22 @@
       "url": "https://dice.fm/event/eo6w7d-kiwi-jr-hallelujah-the-hills-7th-jan-deep-cuts-medford-tickets",
       "linkLabel": "Tickets",
       "added": "2026-12-13"
+    },
+    {
+      "name": "Ferris Wheel on the Greenway",
+      "date": "2027-01-07",
+      "price": "$4",
+      "note": "Thursdays–Sundays from Jan 7; sunset or evening is best",
+      "tags": [
+        "outdoors"
+      ],
+      "venue": "Rose Kennedy Greenway",
+      "area": "Boston",
+      "why": "$4 Ferris wheel rides with skyline views, from The Boston Calendar's January under-$10 list.",
+      "url": "https://www.thebostoncalendar.com/events/ferris-wheel-on-the-rose-kennedy-greenway",
+      "linkLabel": "Info",
+      "id": "2027-01-07-ferris-wheel-on-the-greenway",
+      "added": "2027-01-02"
     },
     {
       "id": "2027-01-08-brattle-bowie-80th-double",
@@ -1536,6 +1350,24 @@
       "added": "2026-12-29"
     },
     {
+      "name": "New Year's Vortex Ecstatic Dance – Reset",
+      "date": "2027-01-08",
+      "time": "7–10 PM",
+      "startTime": "19:00",
+      "endTime": "22:00",
+      "venue": "Arts at the Armory",
+      "area": "Somerville",
+      "tags": [
+        "somerville",
+        "djs"
+      ],
+      "why": "A New Year's ecstatic dance night on the Armory's events calendar.",
+      "url": "https://artsatthearmory.org/upcoming-events/",
+      "linkLabel": "Info",
+      "id": "2027-01-08-new-year-s-vortex-ecstatic-dance-reset",
+      "added": "2027-01-02"
+    },
+    {
       "name": "Martin McDonagh's The Pillowman",
       "date": "2027-01-08",
       "endDate": "2027-01-17",
@@ -1583,6 +1415,40 @@
       "linkLabel": "Tickets",
       "id": "2027-01-08-heated-dance-party-the-ultimate-rivalry-night",
       "added": "2026-12-27"
+    },
+    {
+      "name": "Xmortis Future Past",
+      "date": "2027-01-08",
+      "time": "9 PM",
+      "startTime": "21:00",
+      "venue": "Middle East Downstairs",
+      "area": "Cambridge",
+      "price": "$13 before 10 PM / $15",
+      "note": "18+. Goth/industrial/EBM dance night",
+      "tags": [
+        "djs",
+        "music"
+      ],
+      "url": "https://www.facebook.com/events/1584871967019399/",
+      "linkLabel": "Info",
+      "id": "2027-01-08-xmortis-future-past",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "Murder Party (cult horror-comedy)",
+      "date": "2027-01-08",
+      "time": "9:45 PM",
+      "startTime": "21:45",
+      "venue": "Alamo Drafthouse Seaport",
+      "area": "Boston",
+      "tags": [
+        "film"
+      ],
+      "why": "A late screening of Jeremy Saulnier's horror-comedy Murder Party.",
+      "url": "https://drafthouse.com/boston?showCalendar=true",
+      "linkLabel": "Tickets",
+      "id": "2027-01-08-murder-party-cult-horror-comedy",
+      "added": "2027-01-02"
     },
     {
       "id": "2027-01-08-unbound-secret-location",
@@ -3009,6 +2875,27 @@
       "added": "2026-12-29"
     },
     {
+      "name": "Culture Night",
+      "date": "2027-01-22",
+      "time": "7:30–10 PM",
+      "startTime": "19:30",
+      "endTime": "22:00",
+      "venue": "Warehouse XI",
+      "area": "Somerville",
+      "price": "$20",
+      "note": "Early-bird pricing through Jan 15",
+      "tags": [
+        "somerville",
+        "music",
+        "djs"
+      ],
+      "why": "A Boston Jazz Foundation jam-session night of live music, DJs, spoken word and visual art, with Seba & The Family Jam and DJ Mitchy Time.",
+      "url": "https://www.thebostoncalendar.com/events/culture-night",
+      "linkLabel": "Info",
+      "id": "2027-01-22-culture-night",
+      "added": "2027-01-02"
+    },
+    {
       "name": "Sertab Erener",
       "date": "2027-01-22",
       "time": "8 PM",
@@ -3390,9 +3277,89 @@
       "linkLabel": "Tickets",
       "id": "2027-01-29-infra-presents-perc-eoin-profiler",
       "added": "2027-01-01"
+    },
+    {
+      "name": "The Killer Nun (After Midnite)",
+      "date": "2027-01-29",
+      "time": "11:59 PM",
+      "startTime": "23:59",
+      "venue": "Coolidge Corner Theatre",
+      "area": "Brookline",
+      "tags": [
+        "film"
+      ],
+      "why": "A 1979 Italian nunsploitation cult film that closes the Coolidge's January midnight series.",
+      "url": "https://coolidge.org/programs/after-midnite",
+      "linkLabel": "Info",
+      "id": "2027-01-29-the-killer-nun-after-midnite",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "Don't Torture a Duckling (After Midnite)",
+      "date": "2027-01-30",
+      "venue": "Coolidge Corner Theatre",
+      "area": "Brookline",
+      "note": "Midnight series",
+      "tags": [
+        "film"
+      ],
+      "why": "Lucio Fulci's 1972 giallo in the After Midnite series.",
+      "url": "https://coolidge.org/programs/after-midnite",
+      "linkLabel": "Info",
+      "id": "2027-01-30-don-t-torture-a-duckling-after-midnite",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "Gluten-Free Festival at Boston Public Market",
+      "date": "2027-01-31",
+      "time": "10 AM–4 PM",
+      "startTime": "10:00",
+      "endTime": "16:00",
+      "venue": "Boston Public Market",
+      "area": "Boston",
+      "price": "Free",
+      "free": true,
+      "tags": [
+        "food",
+        "market"
+      ],
+      "why": "A free festival of New England gluten-free food producers.",
+      "url": "https://bostonpublicmarket.org/gluten-free-festival-at-boston-public-market/",
+      "linkLabel": "Info",
+      "id": "2027-01-31-gluten-free-festival-at-boston-public-market",
+      "added": "2027-01-02"
+    },
+    {
+      "name": "Boston Dance Theater: Unfurling",
+      "date": "2027-01-31",
+      "time": "6 PM (doors 5 PM)",
+      "startTime": "18:00",
+      "venue": "Arts at the Armory, 191 Highland Ave",
+      "area": "Somerville",
+      "price": "$35",
+      "note": "Free movement workshop at 1 PM (sign-up); talkback after",
+      "tags": [
+        "somerville"
+      ],
+      "why": "A site-responsive contemporary dance piece made with visual artist Kim Radochia, mixing movement, sound and sculpture.",
+      "url": "https://www.eventbrite.com/e/2000262016537/",
+      "linkLabel": "Tickets",
+      "id": "2027-01-31-boston-dance-theater-unfurling",
+      "added": "2027-01-02"
     }
   ],
   "djShows": [
+    {
+      "artist": "Nora En Pure",
+      "date": "2027-01-22",
+      "time": "10 PM",
+      "startTime": "22:00",
+      "venue": "Bijou Nightclub & Lounge",
+      "onSale": "On sale now",
+      "note": "21+; from $32",
+      "url": "https://posh.vip/e/nora-en-pure-10",
+      "added": "2027-01-02"
+    },
     {
       "artist": "Mau P",
       "date": "2027-05-07",
@@ -3401,7 +3368,8 @@
       "venue": "Roadrunner",
       "onSale": "On sale now",
       "url": "https://www.axs.com/events/1678589/mau-p-tickets",
-      "added": "2026-11-08"
+      "added": "2026-11-08",
+      "note": "Doors 8 PM; 18+"
     }
   ],
   "comedyShows": [
@@ -3597,15 +3565,16 @@
       "added": "2026-10-30"
     },
     {
-      "comedian": "Big Jay Oakerson",
-      "date": "2027-01-23",
-      "time": "7 PM",
-      "startTime": "19:00",
-      "venue": "The Wilbur",
-      "area": "Boston",
-      "note": "The Greatest Yapper Alive Tour",
-      "url": "https://thewilbur.com/event/big-jay-oakerson/",
-      "added": "2026-11-16"
+      "comedian": "Jimmie \"JJ\" Walker",
+      "date": "2027-01-22",
+      "time": "8 PM",
+      "startTime": "20:00",
+      "venue": "Giggles Comedy Club",
+      "area": "Saugus",
+      "onSale": "On sale now",
+      "note": "With Paul D'Angelo & Chris Pennie; also Sat Jan 23 at 7:30 PM",
+      "url": "https://eventbrite.com/o/giggles-comedy-club-30460267696",
+      "added": "2027-01-02"
     },
     {
       "comedian": "Bored Teachers: Is It Friday Yet?! Tour",
@@ -3625,6 +3594,17 @@
       "added": "2026-12-20"
     },
     {
+      "comedian": "Big Jay Oakerson",
+      "date": "2027-01-23",
+      "time": "7 PM",
+      "startTime": "19:00",
+      "venue": "The Wilbur",
+      "area": "Boston",
+      "note": "The Greatest Yapper Alive Tour",
+      "url": "https://thewilbur.com/event/big-jay-oakerson/",
+      "added": "2026-11-16"
+    },
+    {
       "comedian": "Michelle Collins",
       "date": "2027-01-26",
       "time": "7:30 PM",
@@ -3637,6 +3617,16 @@
       "onSale": "Sold out"
     },
     {
+      "comedian": "Syd and Olivia Talk Sh*t (live podcast)",
+      "date": "2027-01-28",
+      "venue": "Laugh Boston",
+      "area": "Seaport",
+      "onSale": "On sale now",
+      "note": "Live podcast taping",
+      "url": "https://www.tixr.com/groups/laughboston/events/syd-olivia-talk-s-t-live-204862",
+      "added": "2026-12-13"
+    },
+    {
       "comedian": "Jenny Tian",
       "date": "2027-01-28",
       "time": "7:30 PM",
@@ -3646,16 +3636,6 @@
       "onSale": "Sold out",
       "url": "https://seatgeek.com/jenny-tian-tickets/comedy/2027-01-28-7-30-pm/18825111",
       "added": "2026-11-25"
-    },
-    {
-      "comedian": "Syd and Olivia Talk Sh*t (live podcast)",
-      "date": "2027-01-28",
-      "venue": "Laugh Boston",
-      "area": "Seaport",
-      "onSale": "On sale now",
-      "note": "Live podcast taping",
-      "url": "https://www.tixr.com/groups/laughboston/events/syd-olivia-talk-s-t-live-204862",
-      "added": "2026-12-13"
     },
     {
       "comedian": "Leslie Jones",
@@ -3705,6 +3685,16 @@
       "added": "2026-11-23"
     },
     {
+      "comedian": "Giggly Squad (Hannah Berner & Paige DeSorbo)",
+      "date": "2027-01-31",
+      "venue": "Chevalier Theatre",
+      "area": "Medford",
+      "note": "The Gehls Gehl Tour; sold out",
+      "url": "https://chevaliertheatre.com/event/giggly-squad-the-gehls-gehl-tour/",
+      "added": "2026-11-27",
+      "onSale": "Sold out"
+    },
+    {
       "comedian": "The Portuguese Kids",
       "date": "2027-01-31",
       "time": "6 PM",
@@ -3716,16 +3706,6 @@
       "note": "No Recipe Needed! tour",
       "url": "https://www.tixr.com/groups/laughboston/events/no-recipe-needed-the-portuguese-kids-214325",
       "added": "2026-11-25"
-    },
-    {
-      "comedian": "Giggly Squad (Hannah Berner & Paige DeSorbo)",
-      "date": "2027-01-31",
-      "venue": "Chevalier Theatre",
-      "area": "Medford",
-      "note": "The Gehls Gehl Tour; sold out",
-      "url": "https://chevaliertheatre.com/event/giggly-squad-the-gehls-gehl-tour/",
-      "added": "2026-11-27",
-      "onSale": "Sold out"
     },
     {
       "comedian": "Charles McBee",
@@ -3751,16 +3731,6 @@
       "added": "2026-12-10"
     },
     {
-      "comedian": "Jiaoying Summers",
-      "date": "2027-02-05",
-      "time": "7:30 PM",
-      "startTime": "19:30",
-      "venue": "The Wilbur",
-      "area": "Boston",
-      "url": "https://thewilbur.com/event/",
-      "added": "2026-11-04"
-    },
-    {
       "comedian": "Chris Tucker",
       "date": "2027-02-05",
       "venue": "Emerson Colonial Theatre",
@@ -3779,16 +3749,14 @@
       "added": "2026-11-09"
     },
     {
-      "comedian": "Brendan Sagalow",
-      "date": "2027-02-06",
-      "time": "6:30 PM",
-      "startTime": "18:30",
-      "venue": "Laugh Boston",
-      "area": "Boston (Seaport)",
-      "price": "$33",
-      "note": "2 shows (6:30 PM & 9 PM)",
-      "url": "https://www.tixr.com/groups/laughboston/events/brendan-sagalow-218892",
-      "added": "2026-12-29"
+      "comedian": "Jiaoying Summers",
+      "date": "2027-02-05",
+      "time": "7:30 PM",
+      "startTime": "19:30",
+      "venue": "The Wilbur",
+      "area": "Boston",
+      "url": "https://thewilbur.com/event/",
+      "added": "2026-11-04"
     },
     {
       "comedian": "Marcus D. Wiley",
@@ -3809,6 +3777,18 @@
       "note": "2 shows, 18+",
       "url": "https://www.thecomedystudio.com/events",
       "added": "2026-11-26"
+    },
+    {
+      "comedian": "Brendan Sagalow",
+      "date": "2027-02-06",
+      "time": "6:30 PM",
+      "startTime": "18:30",
+      "venue": "Laugh Boston",
+      "area": "Boston (Seaport)",
+      "price": "$33",
+      "note": "2 shows (6:30 PM & 9 PM)",
+      "url": "https://www.tixr.com/groups/laughboston/events/brendan-sagalow-218892",
+      "added": "2026-12-29"
     },
     {
       "comedian": "Kev Adams",
@@ -3880,6 +3860,16 @@
       "added": "2026-11-11"
     },
     {
+      "comedian": "Ted Alexandro",
+      "date": "2027-02-13",
+      "venue": "The Comedy Studio",
+      "area": "Cambridge",
+      "onSale": "On sale now",
+      "note": "Feb 13–14, 3 shows, 18+",
+      "url": "https://www.thecomedystudio.com/events",
+      "added": "2026-11-26"
+    },
+    {
       "comedian": "Anthony Rodia",
       "date": "2027-02-13",
       "time": "7 PM",
@@ -3892,13 +3882,12 @@
     },
     {
       "comedian": "Ted Alexandro",
-      "date": "2027-02-13",
+      "date": "2027-02-14",
       "venue": "The Comedy Studio",
       "area": "Cambridge",
-      "onSale": "On sale now",
-      "note": "Feb 13–14, 3 shows, 18+",
+      "note": "Valentine's Weekend run Feb 13-14 (3 shows total)",
       "url": "https://www.thecomedystudio.com/events",
-      "added": "2026-11-26"
+      "added": "2026-11-27"
     },
     {
       "comedian": "Maxim Galkin",
@@ -3912,15 +3901,6 @@
       "added": "2026-11-25"
     },
     {
-      "comedian": "Ted Alexandro",
-      "date": "2027-02-14",
-      "venue": "The Comedy Studio",
-      "area": "Cambridge",
-      "note": "Valentine's Weekend run Feb 13-14 (3 shows total)",
-      "url": "https://www.thecomedystudio.com/events",
-      "added": "2026-11-27"
-    },
-    {
       "comedian": "Ms. Pat",
       "date": "2027-02-19",
       "time": "7:30 PM",
@@ -3931,6 +3911,18 @@
       "note": "Raising Chaos Tour",
       "url": "https://thewilbur.com/event/ms-pat-the-raising-chaos-tour/",
       "added": "2026-11-14"
+    },
+    {
+      "comedian": "Joe DeRosa",
+      "date": "2027-02-19",
+      "time": "8 PM (doors 7 PM)",
+      "startTime": "20:00",
+      "venue": "Arts at the Armory",
+      "area": "Somerville",
+      "price": "$45.28",
+      "onSale": "On sale now",
+      "url": "https://www.eventbrite.com/e/joe-derosa-tickets-2004492894206",
+      "added": "2027-01-02"
     },
     {
       "comedian": "Rachel Feinstein",
@@ -3964,7 +3956,7 @@
       "area": "Boston",
       "url": "https://nightout.com/events/v/nish-kumar-laugh-boston-boston-2027-02-21/tickets",
       "added": "2026-12-04",
-      "onSale": "Sold out",
+      "onSale": "6 PM sold out; 8:30 PM on sale",
       "note": "2 shows (6 & 8:30 PM)"
     },
     {
@@ -4048,6 +4040,16 @@
       "note": "Feb 26 7:30 PM and Feb 27 7 PM"
     },
     {
+      "comedian": "Adam Cayton-Holland",
+      "date": "2027-02-27",
+      "venue": "The Comedy Studio",
+      "area": "Cambridge",
+      "onSale": "On sale now",
+      "note": "2 shows, 18+",
+      "url": "https://www.thecomedystudio.com/events",
+      "added": "2026-11-26"
+    },
+    {
       "comedian": "Steve Byrne",
       "date": "2027-02-27",
       "time": "6:30 PM",
@@ -4069,14 +4071,13 @@
       "added": "2026-11-27"
     },
     {
-      "comedian": "Adam Cayton-Holland",
-      "date": "2027-02-27",
-      "venue": "The Comedy Studio",
-      "area": "Cambridge",
-      "onSale": "On sale now",
-      "note": "2 shows, 18+",
-      "url": "https://www.thecomedystudio.com/events",
-      "added": "2026-11-26"
+      "comedian": "Liz Miele",
+      "date": "2027-03-04",
+      "venue": "The Rockwell",
+      "area": "Somerville",
+      "price": "$25–$30",
+      "url": "https://therockwell.org/calendar/",
+      "added": "2026-12-03"
     },
     {
       "comedian": "Tracy Morgan",
@@ -4092,13 +4093,13 @@
       "added": "2026-12-15"
     },
     {
-      "comedian": "Liz Miele",
-      "date": "2027-03-04",
-      "venue": "The Rockwell",
-      "area": "Somerville",
-      "price": "$25–$30",
-      "url": "https://therockwell.org/calendar/",
-      "added": "2026-12-03"
+      "comedian": "Nurse Blake",
+      "date": "2027-03-05",
+      "venue": "Chevalier Theatre",
+      "area": "Medford",
+      "note": "But Did You Die? Comedy Tour",
+      "url": "https://chevaliertheatre.com/event/nurse-blake-but-did-you-die-comedy-tour-chevalier/",
+      "added": "2026-12-01"
     },
     {
       "comedian": "Paula Poundstone",
@@ -4110,15 +4111,6 @@
       "price": "$37–$47",
       "url": "https://thewilbur.com/event/paula-poundstone/",
       "added": "2026-11-22"
-    },
-    {
-      "comedian": "Nurse Blake",
-      "date": "2027-03-05",
-      "venue": "Chevalier Theatre",
-      "area": "Medford",
-      "note": "But Did You Die? Comedy Tour",
-      "url": "https://chevaliertheatre.com/event/nurse-blake-but-did-you-die-comedy-tour-chevalier/",
-      "added": "2026-12-01"
     },
     {
       "comedian": "Dusty Slay",
@@ -4145,6 +4137,15 @@
       "added": "2026-12-02"
     },
     {
+      "comedian": "Darcy & Jer",
+      "date": "2027-03-07",
+      "venue": "Shubert Theatre",
+      "area": "Boston",
+      "note": "Average At Best Tour",
+      "url": "https://www.bochcenter.org/events/detail/darcyandjer",
+      "added": "2026-12-03"
+    },
+    {
       "comedian": "Jordan, Jesse, Go! (live podcast)",
       "date": "2027-03-07",
       "time": "5 PM",
@@ -4167,15 +4168,6 @@
       "note": "The Misery Loves Tour return date (December run sold out)",
       "url": "https://thewilbur.com/calendar/",
       "added": "2026-12-02"
-    },
-    {
-      "comedian": "Darcy & Jer",
-      "date": "2027-03-07",
-      "venue": "Shubert Theatre",
-      "area": "Boston",
-      "note": "Average At Best Tour",
-      "url": "https://www.bochcenter.org/events/detail/darcyandjer",
-      "added": "2026-12-03"
     },
     {
       "comedian": "Conor Moore",
@@ -4378,6 +4370,18 @@
       "added": "2027-01-01"
     },
     {
+      "comedian": "Jim Florentine",
+      "date": "2027-04-03",
+      "time": "6:30 PM",
+      "startTime": "18:30",
+      "venue": "Laugh Boston",
+      "area": "Boston",
+      "price": "From $33",
+      "onSale": "On sale now",
+      "url": "https://www.tixr.com/groups/laughboston/events/jim-florentine-219361",
+      "added": "2027-01-02"
+    },
+    {
       "comedian": "Dara Ó Briain",
       "date": "2027-04-07",
       "time": "7:30 PM",
@@ -4429,8 +4433,8 @@
   ],
   "comedianWatchlist": [],
   "ticker": [
-    "Marx Bros marathon, Fri",
-    "DJ brunch, Eastern Std, Fri",
+    "New: Nora En Pure, Bijou, Jan 22",
+    "The Devils 35mm, Brattle, Sat",
     "Free: SoWa Sundays"
   ]
 }

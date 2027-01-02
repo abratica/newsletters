@@ -1,0 +1,367 @@
+{
+  "date": "2027-01-02",
+  "headline": "LeBron, 42, becomes the oldest player ever to post a triple-double",
+  "ticker": [
+    "LeBron, 42: triple-double",
+    "Giants claim Wentz",
+    "Kucherov grievance filed",
+    "Raptors 130, Clippers 95",
+    "Red Wings waive Gibson"
+  ],
+  "top": [
+    {
+      "league": "nba",
+      "headline": "LeBron, 42, becomes the oldest player ever to post a triple-double",
+      "summary": "LeBron James had 17 points, 11 rebounds and 11 assists in Philadelphia's 113-101 win at Milwaukee on New Year's Day. At 42, he is the oldest player in NBA history to record a triple-double. The Sixers moved to 23-12; the Bucks fell to 5-31.",
+      "source": "Yardbarker",
+      "url": "https://yardbarker.com/nba/articles/76ers_lebron_james_accomplishes_nba_first_on_first_day_of_2027/s1_13132_44788133"
+    },
+    {
+      "league": "nhl",
+      "headline": "NHLPA files grievance over Kucherov's unpaid suspension",
+      "summary": "The Players' Association filed a grievance Friday for Nikita Kucherov, whom the Lightning suspended indefinitely without pay until they can trade him. The league has 10 days to respond in writing, and the case can go to an arbitrator. Kucherov has a modified no-trade clause with 10 approved destinations and becomes a UFA this summer.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nhl/story/_/id/50941911/nhlpa-files-grievance-behalf-lightning-star-kucherov"
+    },
+    {
+      "league": "nfl",
+      "headline": "Giants claim Carson Wentz, put J.J. McCarthy on IR",
+      "summary": "The Giants claimed Wentz off waivers Friday, a day after the Vikings let him go, and put McCarthy (fractured throwing thumb) on injured reserve. Jameis Winston starts Sunday at Dallas with the NFC East on the line. McCarthy could return no earlier than the NFC Championship Game.",
+      "source": "ESPN",
+      "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
+    }
+  ],
+  "leagues": [
+    {
+      "id": "nfl",
+      "name": "NFL",
+      "status": "in-season",
+      "summary": "No games Friday. The Giants grab Wentz, and Saturday's doubleheader has the Chiefs trying to clinch and the Jaguars chasing a perfect home season.",
+      "stories": [
+        {
+          "headline": "Giants claim Carson Wentz, put J.J. McCarthy on IR",
+          "summary": "The Giants claimed Wentz off waivers Friday, a day after the Vikings let him go, and put McCarthy (fractured throwing thumb) on injured reserve. Jameis Winston starts Sunday at Dallas with the NFC East on the line. McCarthy could return no earlier than the NFC Championship Game.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
+        },
+        {
+          "headline": "Chiefs can clinch a playoff berth Saturday night at the Chargers",
+          "summary": "Kansas City (10-5) visits the 3-12 Chargers tonight on Peacock and is in with a win. The AFC West is still alive: the Chiefs take it by beating the Chargers and Raiders if Denver (11-4) loses to the Chargers in Week 18. The Chargers put DL Teair Tart (hamstring) on IR.",
+          "source": "Field Level Media",
+          "url": "https://www.newstribune.com/news/2026/dec/31/chiefs-can-clinch-playoff-berth-with-win-saturday-against-chargers/"
+        },
+        {
+          "headline": "Jaguars go for their first perfect home season against Washington",
+          "summary": "The AFC South champion Jaguars (11-4) host the Commanders (7-7-1) at 4:30 p.m. on NBC, favored by 6 1/2. They've won nine straight at home, each by 17 or more, per the AP. Washington is out of the NFC East race with a loss and a Giants win Sunday.",
+          "source": "AP via CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/jaguars-chase-first-perfect-home-season-against-commanders/"
+        },
+        {
+          "headline": "Rams rule out Myles Garrett for Week 17",
+          "summary": "Garrett's knee swelled after the loss to Seattle, and he'll miss Sunday at Tampa Bay. He had arthroscopic knee surgery earlier this season. The 8-7 Rams are two games out of the last wild-card spot and need a win plus help.",
+          "source": "Pro Football Rumors",
+          "url": "https://www.profootballrumors.com/2027/01/rams-rule-out-olb-myles-garrett-for-week-17"
+        }
+      ],
+      "moves": [
+        {
+          "text": "Giants claimed QB Carson Wentz off waivers from the Vikings; placed QB J.J. McCarthy (thumb) on IR",
+          "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings"
+        },
+        {
+          "text": "Chiefs signed CB D'Arco Perkins-McAllister from the practice squad; placed DT Omarr Norman-Lott on IR",
+          "url": "https://www.profootballrumors.com/2027/01/minor-nfl-transactions-1-1-27"
+        },
+        {
+          "text": "Texans placed WR Nikko Remigio and DT Tommy Togiai on IR",
+          "url": "https://www.profootballrumors.com/2027/01/minor-nfl-transactions-1-1-27"
+        },
+        {
+          "text": "Jaguars signed CB Keith Taylor from the practice squad",
+          "url": "https://www.profootballrumors.com/2027/01/minor-nfl-transactions-1-1-27"
+        },
+        {
+          "text": "Seahawks waived LS Jacob Bobenmoyer and DT Deven Eastern",
+          "url": "https://www.profootballrumors.com/2027/01/minor-nfl-transactions-1-1-27"
+        },
+        {
+          "text": "Chargers placed DL Teair Tart (hamstring) on IR",
+          "url": "https://www.newstribune.com/news/2026/dec/31/chiefs-can-clinch-playoff-berth-with-win-saturday-against-chargers/"
+        },
+        {
+          "text": "Broncos re-signed S Taylor Rapp to the practice squad after waiving him",
+          "url": "https://www.profootballrumors.com/2027/01/nfl-practice-squad-updates-1-1-27"
+        }
+      ]
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "status": "in-season",
+      "summary": "LeBron becomes the oldest player with a triple-double, Curry reacts to the Draymond trade, and Dunleavy and Porzingis trade shots.",
+      "stories": [
+        {
+          "headline": "LeBron, 42, becomes the oldest player ever to post a triple-double",
+          "summary": "LeBron James had 17 points, 11 rebounds and 11 assists in Philadelphia's 113-101 win at Milwaukee on New Year's Day. At 42, he is the oldest player in NBA history to record a triple-double. The Sixers moved to 23-12; the Bucks fell to 5-31.",
+          "source": "Yardbarker",
+          "url": "https://yardbarker.com/nba/articles/76ers_lebron_james_accomplishes_nba_first_on_first_day_of_2027/s1_13132_44788133"
+        },
+        {
+          "headline": "Curry calls Draymond trade 'a shock'; Davis to start at center vs. Nets",
+          "summary": "Speaking for the first time since the deal, Stephen Curry said GM Mike Dunleavy Jr. told him Tuesday, just before the news broke. Steve Kerr said Anthony Davis starts at center Saturday. Curry, out two games with a knee injury, practiced Friday and expects to play; Dunleavy said the team plans to keep Jimmy Butler through the deadline.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2027/01/warriors-notes-green-curry-kerr-davis-butler-moody.html"
+        },
+        {
+          "headline": "Dunleavy says Porzingis left Warriors 'high and dry'; Porzingis fires back",
+          "summary": "Dunleavy called Kristaps Porzingis' failure to honor his two-year, $40MM extension 'a pretty lowbrow move.' Porzingis replied that he 'did not expect this at all' and that his health wasn't where it needed to be. He's expected to give back nearly his full $20MM salary in a buyout with Washington.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2027/01/dunleavy-says-porzingis-left-warriors-high-and-dry.html"
+        },
+        {
+          "headline": "Kris Dunn suspended one game for shoving Gobert",
+          "summary": "The league suspended the Nuggets guard without pay for shoving Rudy Gobert in the face during Thursday's win at Minnesota, a play that drew only a flagrant 1. Dunn sits Saturday against the Knicks and loses $32,671. The Denver-Minnesota rivalry keeps getting nastier.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2027/01/nuggets-kris-dunn-suspended-one-game-by-nba.html"
+        },
+        {
+          "headline": "Knicks kick the tires on Herb Jones and Dillon Brooks",
+          "summary": "HoopsHype reports the Knicks and Pelicans have had 'exploratory' talks about Jones, and Brooks is on New York's board, though no talks with Phoenix yet. The Knicks are $809K under the second apron. Landing either likely means moving Anunoby, Bridges or Hart.",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2027/01/knicks-pelicans-held-exploratory-talks-about-herb-jones.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Spurs",
+          "awayScore": 120,
+          "home": "Wizards",
+          "homeScore": 101,
+          "note": ""
+        },
+        {
+          "away": "Magic",
+          "awayScore": 104,
+          "home": "Pistons",
+          "homeScore": 119,
+          "note": ""
+        },
+        {
+          "away": "Clippers",
+          "awayScore": 95,
+          "home": "Raptors",
+          "homeScore": 130,
+          "note": ""
+        },
+        {
+          "away": "76ers",
+          "awayScore": 113,
+          "home": "Bucks",
+          "homeScore": 101,
+          "note": ""
+        },
+        {
+          "away": "Mavericks",
+          "awayScore": 114,
+          "home": "Rockets",
+          "homeScore": 104,
+          "note": ""
+        },
+        {
+          "away": "Celtics",
+          "awayScore": 121,
+          "home": "Jazz",
+          "homeScore": 107,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Collin Murray-Boyles",
+          "team": "Raptors",
+          "line": "28 PTS · 5 REB · 2 AST · 11-15 FG",
+          "note": "Added 9 steals in 29 minutes as Toronto routed the Clippers by 35."
+        },
+        {
+          "name": "LeBron James",
+          "team": "76ers",
+          "line": "17 PTS · 11 REB · 11 AST",
+          "note": "The oldest triple-double in NBA history, at 42."
+        },
+        {
+          "name": "Dylan Harper",
+          "team": "Spurs",
+          "line": "21 PTS · 9 REB · 12 AST · 7-12 FG",
+          "note": "One rebound shy of a triple-double as San Antonio won at Washington to reach 31-6."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Wizards to finalize a Kristaps Porzingis buyout in the coming days; Draymond Green stays away from the team while Washington seeks a trade",
+          "url": "https://www.hoopsrumors.com/2026/12/wizards-to-buy-out-porzingis-green-away-from-team.html"
+        },
+        {
+          "text": "Warriors G Brandin Podziemski has a torn oblique; to be reevaluated in two weeks",
+          "url": "https://www.hoopsrumors.com/2027/01/brandin-podziemski-to-undergo-mri-on-hip.html"
+        },
+        {
+          "text": "Nuggets G Kris Dunn suspended one game without pay for shoving Rudy Gobert",
+          "url": "https://www.hoopsrumors.com/2027/01/nuggets-kris-dunn-suspended-one-game-by-nba.html"
+        },
+        {
+          "text": "Grizzlies rookie Karim Lopez had season-ending hamstring surgery",
+          "url": "https://www.hoopsrumors.com/2027/01/karim-lopez-to-undergo-hamstring-surgery.html"
+        },
+        {
+          "text": "Magic's Paolo Banchero and Franz Wagner reportedly expected back next week",
+          "url": "https://www.hoopsrumors.com/2027/01/magics-banchero-wagner-reportedly-expected-to-return-next-week.html"
+        },
+        {
+          "text": "Devin Booker's foul on VJ Edgecombe upgraded to a flagrant 2",
+          "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html"
+        }
+      ]
+    },
+    {
+      "id": "nhl",
+      "name": "NHL",
+      "status": "in-season",
+      "summary": "The NHLPA grieves Kucherov's suspension, Detroit waives John Gibson, and the Devils lose a sixth straight.",
+      "stories": [
+        {
+          "headline": "NHLPA files grievance over Kucherov's unpaid suspension",
+          "summary": "The Players' Association filed a grievance Friday for Nikita Kucherov, whom the Lightning suspended indefinitely without pay until they can trade him. The league has 10 days to respond in writing, and the case can go to an arbitrator. Kucherov has a modified no-trade clause with 10 approved destinations and becomes a UFA this summer.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50941911/nhlpa-files-grievance-behalf-lightning-star-kucherov"
+        },
+        {
+          "headline": "Red Wings place John Gibson on waivers",
+          "summary": "Detroit waived Gibson on Friday and recalled Samuel Montembeault from a conditioning loan in Grand Rapids. Gibson is 5-11-1 with an .856 save percentage and had lost starts to Michal Postava and Daniil Tarasov. He's in the last year of a deal paying $6.4 million a season, on a 15-21-5 team.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/john-gibson-placed-on-waivers-by-detroit-red-wings"
+        },
+        {
+          "headline": "Devils lose sixth straight, and Mantha is hurt",
+          "summary": "Anaheim scored three times in the third to beat New Jersey 3-1. The Devils haven't won since Dec. 20, right after a 12-1-0 run. Anthony Mantha left late with a leg injury, and Sheldon Keefe expects him to miss considerable time.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/recap?gameId=401893044"
+        },
+        {
+          "headline": "Malkin scratched for missing a meeting as Penguins slide",
+          "summary": "Evgeni Malkin sat out a 5-2 loss to Minnesota after missing a team meeting; Dan Muse said he'll be back next game. Pittsburgh (15-23-3) has lost five straight in regulation and allowed 30 goals in that stretch.",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/minnesota-wild-pittsburgh-penguins-game-recap-january-1-2027"
+        },
+        {
+          "headline": "Lightning's Hagel could miss the rest of the season",
+          "summary": "Brandon Hagel's lower-body injury flared up again, and Jon Cooper said he \"could be out for the year.\" With Kucherov suspended, Tampa Bay is without its top two scorers by points per game.",
+          "source": "Pro Hockey Rumors",
+          "url": "https://www.prohockeyrumors.com/2027/01/brandon-hagel-facing-more-injury-uncertainty.html"
+        }
+      ],
+      "scores": [
+        {
+          "away": "Panthers",
+          "awayScore": 3,
+          "home": "Predators",
+          "homeScore": 4,
+          "note": "SO"
+        },
+        {
+          "away": "Bruins",
+          "awayScore": 2,
+          "home": "Blackhawks",
+          "homeScore": 3,
+          "note": "Close"
+        },
+        {
+          "away": "Devils",
+          "awayScore": 1,
+          "home": "Ducks",
+          "homeScore": 3,
+          "note": ""
+        },
+        {
+          "away": "Flyers",
+          "awayScore": 2,
+          "home": "Sharks",
+          "homeScore": 1,
+          "note": "Close"
+        },
+        {
+          "away": "Wild",
+          "awayScore": 5,
+          "home": "Penguins",
+          "homeScore": 2,
+          "note": ""
+        }
+      ],
+      "standouts": [
+        {
+          "name": "Quinn Hughes",
+          "team": "Wild",
+          "line": "2 G · 1 A",
+          "note": "Extended his point streak to eight games in the win at Pittsburgh."
+        },
+        {
+          "name": "Laurent Brossoit",
+          "team": "Ducks",
+          "line": "31 SV · .969",
+          "note": "Won his first start since Dec. 1."
+        },
+        {
+          "name": "Justus Annunen",
+          "team": "Predators",
+          "line": "35 SV · .921",
+          "note": "Stopped four of five in the shootout; Nashville's point streak is at seven."
+        }
+      ],
+      "moves": [
+        {
+          "text": "Red Wings waived G John Gibson; recalled G Samuel Montembeault from a conditioning loan",
+          "url": "https://www.nhl.com/news/john-gibson-placed-on-waivers-by-detroit-red-wings"
+        },
+        {
+          "text": "Maple Leafs placed F Nick Paul (lower body) on IR; recalled F Aatu Raty",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-janaury-1-2027"
+        },
+        {
+          "text": "Sharks activated G Yaroslav Askarov (hand) from IR; assigned G Eric Comrie to the AHL",
+          "url": "https://www.prohockeyrumors.com/2027/01/sharks-activate-yaroslav-askarov-assign-eric-comrie-to-ahl.html"
+        },
+        {
+          "text": "Rangers signed F Joe Veleno to a two-year contract",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-janaury-1-2027"
+        },
+        {
+          "text": "Flames signed W Alex Gallant to a one-year, two-way deal; placed W Adam Klapka on IR",
+          "url": "https://www.prohockeyrumors.com/2027/01/flames-sign-alex-gallant-place-adam-klapka-on-ir.html"
+        },
+        {
+          "text": "Islanders placed D Ryan Pulock (shoulder) and D Ben Hutton on IR; recalled Liam Foudy and Isaiah George",
+          "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-janaury-1-2027"
+        }
+      ]
+    },
+    {
+      "id": "mlb",
+      "name": "MLB",
+      "status": "offseason",
+      "summary": "Offseason · Lockout continues, no bargaining date set",
+      "stories": [
+        {
+          "headline": "Snell stays out of lockout talk as sides remain split on a cap",
+          "summary": "Blake Snell said he's 'just trusting the union and the owners to figure it out.' MLB and the union have met twice since the lockout began in early December and still disagree over a possible salary cap. Talks resume in the new year.",
+          "source": "Dodger Blue",
+          "url": "https://dodgerblue.com/blake-snell-trusting-the-union-and-the-owners-during-mlb-lockout/2027/01/01"
+        }
+      ],
+      "moves": [
+        {
+          "text": "RHP Carl Edwards Jr. signed with the CPBL's Uni-President Lions",
+          "url": "https://www.mlbtraderumors.com/2027/01/cpbls-uni-president-lions-sign-carl-edwards-jr.html"
+        }
+      ]
+    }
+  ]
+}
